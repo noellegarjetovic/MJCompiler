@@ -1,0 +1,292 @@
+INFO  00:18:58,865 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJCompiler\test\program.mj
+INFO  00:18:58,949 - #2 program
+INFO  00:18:58,949 - #42 test301
+INFO  00:18:58,949 - #3 const
+INFO  00:18:58,952 - #42 int
+INFO  00:18:58,952 - #42 nula
+INFO  00:18:58,953 - #14 =
+INFO  00:18:58,953 - #43 0
+INFO  00:18:58,953 - #17 ;
+INFO  00:18:58,955 - #3 const
+INFO  00:18:58,956 - #42 int
+INFO  00:18:58,958 - #42 jedan
+INFO  00:18:58,958 - #14 =
+INFO  00:18:58,958 - #43 1
+INFO  00:18:58,958 - #17 ;
+INFO  00:18:58,958 - #3 const
+INFO  00:18:58,959 - #42 int
+INFO  00:18:58,959 - #42 pet
+INFO  00:18:58,959 - #14 =
+INFO  00:18:58,959 - #43 5
+INFO  00:18:58,959 - #17 ;
+INFO  00:18:58,959 - #42 int
+INFO  00:18:58,966 - #42 niz
+INFO  00:18:58,966 - #22 [
+INFO  00:18:58,966 - #23 ]
+INFO  00:18:58,966 - #17 ;
+INFO  00:18:58,968 - #42 char
+INFO  00:18:58,970 - #42 nizch
+INFO  00:18:58,970 - #22 [
+INFO  00:18:58,970 - #23 ]
+INFO  00:18:58,970 - #17 ;
+INFO  00:18:58,970 - #42 int
+INFO  00:18:58,970 - #42 a
+INFO  00:18:58,970 - #17 ;
+INFO  00:18:58,970 - #42 set
+INFO  00:18:58,970 - #42 s1
+INFO  00:18:58,970 - #18 ,
+INFO  00:18:58,971 - #42 s2
+INFO  00:18:58,971 - #18 ,
+INFO  00:18:58,971 - #42 s3
+INFO  00:18:58,971 - #17 ;
+INFO  00:18:58,971 - #24 {
+INFO  00:18:58,971 - #7 void
+INFO  00:18:58,973 - #42 main
+INFO  00:18:58,974 - #20 (
+INFO  00:18:58,974 - #21 )
+INFO  00:18:58,975 - #24 {
+INFO  00:18:58,977 - #25 }
+INFO  00:18:58,978 - #42 int
+INFO  00:18:58,980 - #42 pop
+INFO  00:18:58,980 - #20 (
+INFO  00:18:58,980 - #21 )
+INFO  00:18:58,980 - #24 {
+INFO  00:18:58,980 - #29 return
+INFO  00:18:58,980 - #42 nizch
+INFO  00:18:58,982 - #22 [
+INFO  00:18:58,982 - #43 7
+INFO  00:18:58,983 - #23 ]
+INFO  00:18:58,984 - #17 ;
+INFO  00:18:58,985 - #25 }
+INFO  00:18:58,985 - #42 int
+INFO  00:18:58,985 - #42 popi
+INFO  00:18:58,985 - #20 (
+INFO  00:18:58,985 - #42 int
+INFO  00:18:58,985 - #42 c
+INFO  00:18:58,985 - #18 ,
+INFO  00:18:58,986 - #42 int
+INFO  00:18:58,986 - #42 niz
+INFO  00:18:58,986 - #22 [
+INFO  00:18:58,986 - #23 ]
+INFO  00:18:58,986 - #21 )
+INFO  00:18:58,987 - #24 {
+INFO  00:18:58,987 - #25 }
+INFO  00:18:58,987 - #25 }
+INFO  00:18:58,990 - Program(
+  ProgramI(
+   test301
+  ) [ProgramI]
+  ConVarV(
+    ConVarV(
+      ConVarV(
+        ConVarV(
+          ConVarC(
+            ConVarC(
+              ConVarC(
+                ConVarE(
+                ) [ConVarE]
+                ConC(
+                  ConCC(
+                    Type(
+                     int
+                    ) [Type]
+                   nula
+                    NumCharBoolN(
+                     0
+                    ) [NumCharBoolN]
+                  ) [ConCC]
+                  ConEndE(
+                  ) [ConEndE]
+                ) [ConC]
+              ) [ConVarC]
+              ConC(
+                ConCC(
+                  Type(
+                   int
+                  ) [Type]
+                 jedan
+                  NumCharBoolN(
+                   1
+                  ) [NumCharBoolN]
+                ) [ConCC]
+                ConEndE(
+                ) [ConEndE]
+              ) [ConC]
+            ) [ConVarC]
+            ConC(
+              ConCC(
+                Type(
+                 int
+                ) [Type]
+               pet
+                NumCharBoolN(
+                 5
+                ) [NumCharBoolN]
+              ) [ConCC]
+              ConEndE(
+              ) [ConEndE]
+            ) [ConC]
+          ) [ConVarC]
+          Var(
+            VarG1A(
+              Type(
+               int
+              ) [Type]
+             niz
+            ) [VarG1A]
+            VarEndE(
+            ) [VarEndE]
+          ) [Var]
+        ) [ConVarV]
+        Var(
+          VarG1A(
+            Type(
+             char
+            ) [Type]
+           nizch
+          ) [VarG1A]
+          VarEndE(
+          ) [VarEndE]
+        ) [Var]
+      ) [ConVarV]
+      Var(
+        VarG1V(
+          Type(
+           int
+          ) [Type]
+         a
+        ) [VarG1V]
+        VarEndE(
+        ) [VarEndE]
+      ) [Var]
+    ) [ConVarV]
+    Var(
+      VarG1V(
+        Type(
+         set
+        ) [Type]
+       s1
+      ) [VarG1V]
+      VarEndR(
+        VarEndR(
+          VarEndE(
+          ) [VarEndE]
+          VarVG(
+           s2
+          ) [VarVG]
+        ) [VarEndR]
+        VarVG(
+         s3
+        ) [VarVG]
+      ) [VarEndR]
+    ) [Var]
+  ) [ConVarV]
+  MethodDeclR(
+    MethodDeclR(
+      MethodDeclR(
+        MethodDeclE(
+        ) [MethodDeclE]
+        MethodDecl(
+          MethodSignature(
+            MethodSignatureV(
+             main
+            ) [MethodSignatureV]
+            FormParsMSE(
+            ) [FormParsMSE]
+          ) [MethodSignature]
+          VarMDE(
+          ) [VarMDE]
+          StatementMDE(
+          ) [StatementMDE]
+        ) [MethodDecl]
+      ) [MethodDeclR]
+      MethodDecl(
+        MethodSignature(
+          MethodSignatureT(
+            Type(
+             int
+            ) [Type]
+           pop
+          ) [MethodSignatureT]
+          FormParsMSE(
+          ) [FormParsMSE]
+        ) [MethodSignature]
+        VarMDE(
+        ) [VarMDE]
+        StatementMDR(
+          StatementMDE(
+          ) [StatementMDE]
+          StatementReturnExpr(
+            Expr1(
+              AddopTermT(
+                Term(
+                  MulopFactorF(
+                    FactorE(
+                      FactorDes(
+                        DesignatorA(
+                          DesignatorAN(
+                           nizch
+                          ) [DesignatorAN]
+                          Expr1(
+                            AddopTermT(
+                              Term(
+                                MulopFactorF(
+                                  FactorE(
+                                    FactorNum(
+                                     7
+                                    ) [FactorNum]
+                                  ) [FactorE]
+                                ) [MulopFactorF]
+                              ) [Term]
+                            ) [AddopTermT]
+                          ) [Expr1]
+                        ) [DesignatorA]
+                      ) [FactorDes]
+                    ) [FactorE]
+                  ) [MulopFactorF]
+                ) [Term]
+              ) [AddopTermT]
+            ) [Expr1]
+          ) [StatementReturnExpr]
+        ) [StatementMDR]
+      ) [MethodDecl]
+    ) [MethodDeclR]
+    MethodDecl(
+      MethodSignature(
+        MethodSignatureT(
+          Type(
+           int
+          ) [Type]
+         popi
+        ) [MethodSignatureT]
+        FormParsMSFP(
+          FormParsR(
+            FormParsE(
+              FormParsHelpV(
+                Type(
+                 int
+                ) [Type]
+               c
+              ) [FormParsHelpV]
+            ) [FormParsE]
+            FormParsHelpA(
+              Type(
+               int
+              ) [Type]
+             niz
+            ) [FormParsHelpA]
+          ) [FormParsR]
+        ) [FormParsMSFP]
+      ) [MethodSignature]
+      VarMDE(
+      ) [VarMDE]
+      StatementMDE(
+      ) [StatementMDE]
+    ) [MethodDecl]
+  ) [MethodDeclR]
+) [Program]
+INFO  00:18:58,991 - =====================================================================
+ERROR 00:18:59,006 - Return ne vraca ispravan tip vrednosti u metodi pop na liniji 18
+ERROR 00:18:59,006 - Metoda popi nema return iskaz na liniji 19
+INFO  00:18:59,007 - =====================================================================
+INFO  00:18:59,007 - Generisanje NIJE uspesno zavrseno

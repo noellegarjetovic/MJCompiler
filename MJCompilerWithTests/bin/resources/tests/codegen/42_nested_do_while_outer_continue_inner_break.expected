@@ -1,0 +1,67 @@
+enter 0 0
+const_5
+newarray 1
+putstatic 2
+const_0
+putstatic 0
+const_0
+putstatic 1
+getstatic 1
+const_1
+jne 6
+jmp 6
+jmp 6
+jmp 57
+getstatic 2
+getstatic 1
+getstatic 0
+getstatic 1
+add
+astore
+getstatic 2
+getstatic 1
+aload
+const_0
+print
+getstatic 1
+const_1
+add
+putstatic 1
+getstatic 1
+const_3
+jge 13 
+getstatic 0
+const_2
+jge 6
+jmp 6
+jmp 6
+jmp -67
+getstatic 0
+const_0
+jne 6 
+jmp 6 
+jmp 14
+getstatic 0
+const_1
+add
+putstatic 0
+jmp 16
+getstatic 0
+const_0
+print
+getstatic 0
+const_1
+add
+putstatic 0
+getstatic 0
+const_3
+jge 6 
+jmp 6 
+jmp 14
+getstatic 0
+const_1
+add
+putstatic 0
+jmp -132
+exit
+return

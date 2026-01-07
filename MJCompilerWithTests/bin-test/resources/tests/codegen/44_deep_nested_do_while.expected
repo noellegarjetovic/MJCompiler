@@ -1,0 +1,96 @@
+enter 0 0
+const_0
+putstatic 0
+const_0
+putstatic 1
+const_0
+putstatic 2
+getstatic 2
+const_1
+jne 6 
+jmp 6 
+jmp 14
+getstatic 2
+const_1
+add
+putstatic 2
+jmp 66
+getstatic 0
+const 100
+mul
+getstatic 1
+const 10
+mul
+add
+getstatic 2
+add
+const_0
+print
+getstatic 0
+const_1
+jne 20
+getstatic 1
+const_1
+jne 13
+getstatic 2
+const_2
+jne 6 
+jmp 6 
+jmp 6 
+jmp 35
+getstatic 2
+const_1
+add
+putstatic 2
+getstatic 2
+const_4
+jge 6 
+jmp 6 
+jmp 14
+getstatic 2
+const_1
+add
+putstatic 2
+jmp -108
+getstatic 1
+const_2
+jne 6 
+jmp 6 
+jmp 6 
+jmp 37
+getstatic 1
+const_1
+add
+putstatic 1
+getstatic 1
+const_3
+jge 6 
+jmp 16
+getstatic 0
+const_1
+jge 6 
+jmp 6 
+jmp 6 
+jmp -162
+getstatic 0
+const_1
+jne 6 
+jmp 6 
+jmp 6 
+jmp 11
+getstatic 0
+const_1
+add
+putstatic 0
+getstatic 0
+const_3
+jge 6 
+jmp 6 
+jmp 14
+getstatic 0
+const_1
+add
+putstatic 0
+jmp -214
+exit
+return

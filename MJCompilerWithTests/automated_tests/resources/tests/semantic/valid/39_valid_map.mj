@@ -1,0 +1,12 @@
+program test 
+int x[], t;
+{
+    int f(int x) {
+        return 5;
+    }
+    
+    void main() { 
+        x = new int[10];
+        t = f map x;
+    }
+}

@@ -1,0 +1,78 @@
+enter 0 5
+const -2
+putstatic 0
+new 16
+dup
+const_0
+putfield 0
+store_0
+const_3
+newarray 1
+store_1
+const_0
+store_2
+load_0
+read
+putfield 1
+load_0
+bread
+putfield 2
+load_0
+read
+putfield 3
+bread
+store_3
+read
+store 4
+load_1
+load_2
+read
+astore
+load_2
+const_1
+add
+store_2
+load_2
+const_3
+jge 6
+jmp 6
+jmp 6
+jmp -19
+load_0
+getfield 3
+const_1
+jne 12
+load 4
+const_1
+jne 6 
+jmp 6 
+jmp 18
+load_0
+getfield 1
+const_0
+print
+load_0
+getfield 2
+const_0
+bprint
+jmp 6 
+load_3
+const_0
+bprint
+load_1
+const_0
+aload
+const_0
+print
+load_1
+const_1
+aload
+const_0
+print
+load_1
+const_2
+aload
+const_0
+print
+exit
+return

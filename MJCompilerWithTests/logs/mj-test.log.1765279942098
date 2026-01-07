@@ -1,0 +1,72 @@
+INFO  23:25:10,281 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJCompilerC\test\program.mj
+INFO  23:25:10,324 - #2 program
+INFO  23:25:10,324 - #45 p
+INFO  23:25:10,324 - #24 {
+INFO  23:25:10,325 - #7 void
+INFO  23:25:10,325 - #45 f
+INFO  23:25:10,325 - #20 (
+INFO  23:25:10,325 - #21 )
+INFO  23:25:10,326 - #24 {
+INFO  23:25:10,328 - #25 }
+INFO  23:25:10,328 - #7 void
+INFO  23:25:10,328 - #45 main
+INFO  23:25:10,328 - #20 (
+INFO  23:25:10,328 - #21 )
+INFO  23:25:10,329 - #24 {
+INFO  23:25:10,329 - #45 f
+INFO  23:25:10,329 - #16 --
+INFO  23:25:10,329 - #17 ;
+INFO  23:25:10,329 - #25 }
+INFO  23:25:10,329 - #25 }
+INFO  23:25:10,329 - Program(
+  ProgramName(
+   p
+  ) [ProgramName]
+  ConVarE(
+  ) [ConVarE]
+  MethodDeclR(
+    MethodDeclR(
+      MethodDeclE(
+      ) [MethodDeclE]
+      MethodDecl(
+        MethodSignature(
+          MethodSignatureV(
+           f
+          ) [MethodSignatureV]
+          FormParsMSE(
+          ) [FormParsMSE]
+        ) [MethodSignature]
+        VarMDE(
+        ) [VarMDE]
+        StatementMDE(
+        ) [StatementMDE]
+      ) [MethodDecl]
+    ) [MethodDeclR]
+    MethodDecl(
+      MethodSignature(
+        MethodSignatureV(
+         main
+        ) [MethodSignatureV]
+        FormParsMSE(
+        ) [FormParsMSE]
+      ) [MethodSignature]
+      VarMDE(
+      ) [VarMDE]
+      StatementMDR(
+        StatementMDE(
+        ) [StatementMDE]
+        StatementDS(
+          DesignatorStDec(
+            DesignatorV(
+             f
+            ) [DesignatorV]
+          ) [DesignatorStDec]
+        ) [StatementDS]
+      ) [StatementMDR]
+    ) [MethodDecl]
+  ) [MethodDeclR]
+) [Program]
+INFO  23:25:10,336 - =====================================================================
+ERROR 23:25:10,343 - Neodgovarajuci pomenljiva pri pokusaju dekrementiranja f na liniji 4
+INFO  23:25:10,343 - =====================================================================
+INFO  23:25:10,343 - Generisanje NIJE uspesno zavrseno

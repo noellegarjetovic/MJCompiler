@@ -1,0 +1,43 @@
+enter 0 1
+const_3
+newarray 1
+store_0
+load_0
+const_0
+const_1
+astore
+load_0
+const_1
+const_2
+astore
+load_0
+const_2
+const_3
+astore
+load_0
+const_0
+aload
+const_1
+jne 13 
+load_0
+const_1
+aload
+const_5
+jne 6 
+jmp 16
+load_0
+const_2
+aload
+const_3
+jne 6 
+jmp 6 
+jmp 9 
+const_1
+const_0
+print
+jmp 6 
+const_0
+const_0
+print
+exit
+return

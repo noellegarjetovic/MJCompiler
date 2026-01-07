@@ -1,0 +1,13 @@
+program p 
+int r;
+{
+    int f(int x) { return x * 2; }
+    int g(int x) { return x + 3; }
+
+    void main() {
+        
+        r = f(g(f(4)));    
+        print(r);
+        print(f(1) + g(2)); 
+    }
+}

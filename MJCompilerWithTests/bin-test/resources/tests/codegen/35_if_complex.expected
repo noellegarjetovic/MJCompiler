@@ -1,0 +1,81 @@
+enter 1 1
+load_0
+const_1
+sub
+exit
+return
+exit
+return
+enter 0 2
+const_3
+newarray 1
+store_0
+load_0
+const_0
+const_5
+astore
+load_0
+const_1
+const_2
+astore
+load_0
+const_2
+const_5
+neg
+astore
+const_4
+store_1
+load_0
+const_2
+aload
+const_0
+jle 6
+jmp 6
+jmp 9
+const_0
+const_0
+print
+jmp 84
+load_0
+const_0
+aload
+const_3
+neg
+jne 6 
+jmp 28
+load_0
+const_1
+aload
+call -65
+const_1
+jne 15
+load_1
+const 99
+jne 6
+jmp 6
+jmp 9
+const_1
+const_0
+print
+jmp 42
+load_1
+const 10
+jle 6 
+jmp 21
+load_0
+const_2
+aload
+const 10
+neg
+jle 6
+jmp 6
+jmp 9
+const_2
+const_0
+print
+jmp 6
+const_3
+const_0
+print
+exit
+return

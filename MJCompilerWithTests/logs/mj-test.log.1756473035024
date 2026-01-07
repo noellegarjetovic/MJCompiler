@@ -1,0 +1,293 @@
+INFO  15:09:57,643 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJCompiler\test\program.mj
+INFO  15:09:57,714 - #2 program
+INFO  15:09:57,714 - #42 test301
+INFO  15:09:57,714 - #3 const
+INFO  15:09:57,717 - #42 int
+INFO  15:09:57,717 - #42 nula
+INFO  15:09:57,718 - #14 =
+INFO  15:09:57,718 - #43 0
+INFO  15:09:57,718 - #17 ;
+INFO  15:09:57,721 - #3 const
+INFO  15:09:57,722 - #42 int
+INFO  15:09:57,723 - #42 jedan
+INFO  15:09:57,723 - #14 =
+INFO  15:09:57,723 - #43 1
+INFO  15:09:57,723 - #17 ;
+INFO  15:09:57,723 - #3 const
+INFO  15:09:57,723 - #42 int
+INFO  15:09:57,723 - #42 pet
+INFO  15:09:57,725 - #14 =
+INFO  15:09:57,725 - #43 5
+INFO  15:09:57,725 - #17 ;
+INFO  15:09:57,725 - #42 int
+INFO  15:09:57,731 - #42 niz
+INFO  15:09:57,732 - #22 [
+INFO  15:09:57,732 - #23 ]
+INFO  15:09:57,732 - #17 ;
+INFO  15:09:57,733 - #42 int
+INFO  15:09:57,735 - #42 arr
+INFO  15:09:57,735 - #22 [
+INFO  15:09:57,735 - #23 ]
+INFO  15:09:57,736 - #17 ;
+INFO  15:09:57,736 - #42 char
+INFO  15:09:57,736 - #42 nizch
+INFO  15:09:57,736 - #22 [
+INFO  15:09:57,736 - #23 ]
+INFO  15:09:57,736 - #17 ;
+INFO  15:09:57,736 - #42 int
+INFO  15:09:57,736 - #42 a
+INFO  15:09:57,736 - #17 ;
+INFO  15:09:57,736 - #42 set
+INFO  15:09:57,736 - #42 s1
+INFO  15:09:57,736 - #18 ,
+INFO  15:09:57,737 - #42 s2
+INFO  15:09:57,737 - #18 ,
+INFO  15:09:57,737 - #42 s3
+INFO  15:09:57,738 - #17 ;
+INFO  15:09:57,738 - #24 {
+INFO  15:09:57,738 - #42 int
+INFO  15:09:57,740 - #42 pop
+INFO  15:09:57,740 - #20 (
+INFO  15:09:57,740 - #42 int
+INFO  15:09:57,740 - #42 k
+INFO  15:09:57,740 - #21 )
+INFO  15:09:57,740 - #24 {
+INFO  15:09:57,742 - #29 return
+INFO  15:09:57,743 - #42 k
+INFO  15:09:57,743 - #17 ;
+INFO  15:09:57,746 - #25 }
+INFO  15:09:57,746 - #7 void
+INFO  15:09:57,747 - #42 main
+INFO  15:09:57,747 - #20 (
+INFO  15:09:57,748 - #21 )
+INFO  15:09:57,748 - #42 int
+INFO  15:09:57,749 - #42 i
+INFO  15:09:57,749 - #17 ;
+INFO  15:09:57,750 - #24 {
+INFO  15:09:57,752 - #42 i
+INFO  15:09:57,752 - #14 =
+INFO  15:09:57,752 - #42 pop
+INFO  15:09:57,754 - #33 map
+INFO  15:09:57,754 - #42 niz
+INFO  15:09:57,754 - #17 ;
+INFO  15:09:57,754 - #25 }
+INFO  15:09:57,755 - #25 }
+INFO  15:09:57,758 - Program(
+  ProgramI(
+   test301
+  ) [ProgramI]
+  ConVarV(
+    ConVarV(
+      ConVarV(
+        ConVarV(
+          ConVarV(
+            ConVarC(
+              ConVarC(
+                ConVarC(
+                  ConVarE(
+                  ) [ConVarE]
+                  ConC(
+                    ConCC(
+                      Type(
+                       int
+                      ) [Type]
+                     nula
+                      NumCharBoolN(
+                       0
+                      ) [NumCharBoolN]
+                    ) [ConCC]
+                    ConEndE(
+                    ) [ConEndE]
+                  ) [ConC]
+                ) [ConVarC]
+                ConC(
+                  ConCC(
+                    Type(
+                     int
+                    ) [Type]
+                   jedan
+                    NumCharBoolN(
+                     1
+                    ) [NumCharBoolN]
+                  ) [ConCC]
+                  ConEndE(
+                  ) [ConEndE]
+                ) [ConC]
+              ) [ConVarC]
+              ConC(
+                ConCC(
+                  Type(
+                   int
+                  ) [Type]
+                 pet
+                  NumCharBoolN(
+                   5
+                  ) [NumCharBoolN]
+                ) [ConCC]
+                ConEndE(
+                ) [ConEndE]
+              ) [ConC]
+            ) [ConVarC]
+            Var(
+              VarG1A(
+                Type(
+                 int
+                ) [Type]
+               niz
+              ) [VarG1A]
+              VarEndE(
+              ) [VarEndE]
+            ) [Var]
+          ) [ConVarV]
+          Var(
+            VarG1A(
+              Type(
+               int
+              ) [Type]
+             arr
+            ) [VarG1A]
+            VarEndE(
+            ) [VarEndE]
+          ) [Var]
+        ) [ConVarV]
+        Var(
+          VarG1A(
+            Type(
+             char
+            ) [Type]
+           nizch
+          ) [VarG1A]
+          VarEndE(
+          ) [VarEndE]
+        ) [Var]
+      ) [ConVarV]
+      Var(
+        VarG1V(
+          Type(
+           int
+          ) [Type]
+         a
+        ) [VarG1V]
+        VarEndE(
+        ) [VarEndE]
+      ) [Var]
+    ) [ConVarV]
+    Var(
+      VarG1V(
+        Type(
+         set
+        ) [Type]
+       s1
+      ) [VarG1V]
+      VarEndR(
+        VarEndR(
+          VarEndE(
+          ) [VarEndE]
+          VarVG(
+           s2
+          ) [VarVG]
+        ) [VarEndR]
+        VarVG(
+         s3
+        ) [VarVG]
+      ) [VarEndR]
+    ) [Var]
+  ) [ConVarV]
+  MethodDeclR(
+    MethodDeclR(
+      MethodDeclE(
+      ) [MethodDeclE]
+      MethodDecl(
+        MethodSignature(
+          MethodSignatureT(
+            Type(
+             int
+            ) [Type]
+           pop
+          ) [MethodSignatureT]
+          FormParsMSFP(
+            FormParsE(
+              FormParsHelpV(
+                Type(
+                 int
+                ) [Type]
+               k
+              ) [FormParsHelpV]
+            ) [FormParsE]
+          ) [FormParsMSFP]
+        ) [MethodSignature]
+        VarMDE(
+        ) [VarMDE]
+        StatementMDR(
+          StatementMDE(
+          ) [StatementMDE]
+          StatementReturnExpr(
+            Expr1(
+              AddopTermT(
+                Term(
+                  MulopFactorF(
+                    FactorE(
+                      FactorDes(
+                        DesignatorV(
+                         k
+                        ) [DesignatorV]
+                      ) [FactorDes]
+                    ) [FactorE]
+                  ) [MulopFactorF]
+                ) [Term]
+              ) [AddopTermT]
+            ) [Expr1]
+          ) [StatementReturnExpr]
+        ) [StatementMDR]
+      ) [MethodDecl]
+    ) [MethodDeclR]
+    MethodDecl(
+      MethodSignature(
+        MethodSignatureV(
+         main
+        ) [MethodSignatureV]
+        FormParsMSE(
+        ) [FormParsMSE]
+      ) [MethodSignature]
+      VarMDR(
+        VarMDE(
+        ) [VarMDE]
+        VarL(
+          Type(
+           int
+          ) [Type]
+          VarVL(
+           i
+          ) [VarVL]
+          VarEndEL(
+          ) [VarEndEL]
+        ) [VarL]
+      ) [VarMDR]
+      StatementMDR(
+        StatementMDE(
+        ) [StatementMDE]
+        StatementDS(
+          DesignatorStAAE(
+            DesignatorV(
+             i
+            ) [DesignatorV]
+            Assignop(
+            ) [Assignop]
+            DesignatorStA(
+              Expr2(
+                DesignatorV(
+                 pop
+                ) [DesignatorV]
+                DesignatorV(
+                 niz
+                ) [DesignatorV]
+              ) [Expr2]
+            ) [DesignatorStA]
+          ) [DesignatorStAAE]
+        ) [StatementDS]
+      ) [StatementMDR]
+    ) [MethodDecl]
+  ) [MethodDeclR]
+) [Program]
+INFO  15:09:57,758 - =====================================================================
+ERROR 15:09:57,769 - Neodgovarajuci niz pri pozivu MAP: niz na liniji 22

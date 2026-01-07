@@ -1,0 +1,110 @@
+INFO  22:59:24,324 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJCompilerC\test\program.mj
+INFO  22:59:24,372 - #2 program
+INFO  22:59:24,372 - #45 p
+INFO  22:59:24,372 - #42 class
+INFO  22:59:24,373 - #45 Test
+INFO  22:59:24,373 - #24 {
+INFO  22:59:24,392 - #25 }
+INFO  22:59:24,393 - #24 {
+INFO  22:59:24,395 - #7 void
+INFO  22:59:24,395 - #45 main
+INFO  22:59:24,395 - #20 (
+INFO  22:59:24,395 - #21 )
+INFO  22:59:24,396 - #45 Test
+INFO  22:59:24,396 - #45 obj
+INFO  22:59:24,397 - #17 ;
+INFO  22:59:24,398 - #24 {
+INFO  22:59:24,398 - #45 obj
+INFO  22:59:24,399 - #14 =
+INFO  22:59:24,399 - #4 new
+INFO  22:59:24,400 - #45 UndeclaredType
+INFO  22:59:24,400 - #20 (
+INFO  22:59:24,400 - #21 )
+INFO  22:59:24,410 - #17 ;
+INFO  22:59:24,411 - #25 }
+INFO  22:59:24,411 - #25 }
+INFO  22:59:24,414 - Program(
+  ProgramName(
+   p
+  ) [ProgramName]
+  ConVarClass(
+    ConVarE(
+    ) [ConVarE]
+    ClassDeclNM(
+      ClassName(
+       Test
+        ExtendsE(
+        ) [ExtendsE]
+      ) [ClassName]
+      VarMDE(
+      ) [VarMDE]
+      CloseBraceDerived1(
+      ) [CloseBraceDerived1]
+    ) [ClassDeclNM]
+  ) [ConVarClass]
+  MethodDeclR(
+    MethodDeclE(
+    ) [MethodDeclE]
+    MethodDecl(
+      MethodSignature(
+        MethodSignatureV(
+         main
+        ) [MethodSignatureV]
+        FormParsMSE(
+        ) [FormParsMSE]
+      ) [MethodSignature]
+      VarMDR(
+        VarMDE(
+        ) [VarMDE]
+        VarL(
+          Type(
+           Test
+          ) [Type]
+          VarVL(
+           obj
+          ) [VarVL]
+          VarEndEL(
+          ) [VarEndEL]
+        ) [VarL]
+      ) [VarMDR]
+      StatementMDR(
+        StatementMDE(
+        ) [StatementMDE]
+        StatementDS(
+          DesignatorStAAE(
+            DesignatorV(
+             obj
+            ) [DesignatorV]
+            Assignop(
+            ) [Assignop]
+            DesignatorStA(
+              Expr1(
+                AddopTermT(
+                  Term(
+                    MulopFactorF(
+                      FactorE(
+                        FactorNewObject(
+                          Type(
+                           UndeclaredType
+                          ) [Type]
+                          ActParsDSE(
+                          ) [ActParsDSE]
+                        ) [FactorNewObject]
+                      ) [FactorE]
+                    ) [MulopFactorF]
+                  ) [Term]
+                ) [AddopTermT]
+              ) [Expr1]
+            ) [DesignatorStA]
+          ) [DesignatorStAAE]
+        ) [StatementDS]
+      ) [StatementMDR]
+    ) [MethodDecl]
+  ) [MethodDeclR]
+) [Program]
+INFO  22:59:24,414 - =====================================================================
+ERROR 22:59:24,421 - Ne postojeci tip podatka :UndeclaredType na liniji 5
+ERROR 22:59:24,421 - Nije ispravna vrednost tipa za kreiranje novog objekta na liniji 5
+ERROR 22:59:24,421 - Pokusaj dodele neodgovarajucem tipu obj na liniji 5
+INFO  22:59:24,421 - =====================================================================
+INFO  22:59:24,421 - Generisanje NIJE uspesno zavrseno

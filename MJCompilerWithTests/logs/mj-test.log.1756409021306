@@ -1,0 +1,172 @@
+INFO  21:23:33,119 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJCompiler\test\program.mj
+INFO  21:23:33,193 - #2 program
+INFO  21:23:33,194 - #42 test301
+INFO  21:23:33,194 - #3 const
+INFO  21:23:33,196 - #42 int
+INFO  21:23:33,197 - #42 nula
+INFO  21:23:33,198 - #14 =
+INFO  21:23:33,199 - #43 0
+INFO  21:23:33,199 - #17 ;
+INFO  21:23:33,201 - #3 const
+INFO  21:23:33,203 - #42 int
+INFO  21:23:33,203 - #42 jedan
+INFO  21:23:33,203 - #14 =
+INFO  21:23:33,203 - #43 1
+INFO  21:23:33,204 - #17 ;
+INFO  21:23:33,204 - #3 const
+INFO  21:23:33,204 - #42 int
+INFO  21:23:33,204 - #42 pet
+INFO  21:23:33,204 - #14 =
+INFO  21:23:33,204 - #43 5
+INFO  21:23:33,204 - #17 ;
+INFO  21:23:33,204 - #42 int
+INFO  21:23:33,212 - #42 niz
+INFO  21:23:33,212 - #22 [
+INFO  21:23:33,213 - #23 ]
+INFO  21:23:33,213 - #17 ;
+INFO  21:23:33,215 - #42 char
+INFO  21:23:33,216 - #42 nizch
+INFO  21:23:33,216 - #22 [
+INFO  21:23:33,217 - #23 ]
+INFO  21:23:33,217 - #17 ;
+INFO  21:23:33,217 - #42 int
+INFO  21:23:33,217 - #42 a
+INFO  21:23:33,217 - #17 ;
+INFO  21:23:33,217 - #42 set
+INFO  21:23:33,217 - #42 s1
+INFO  21:23:33,217 - #18 ,
+INFO  21:23:33,217 - #42 s2
+INFO  21:23:33,217 - #18 ,
+INFO  21:23:33,218 - #42 s3
+INFO  21:23:33,218 - #17 ;
+INFO  21:23:33,218 - #24 {
+INFO  21:23:33,218 - #7 void
+INFO  21:23:33,219 - #42 mainn
+INFO  21:23:33,219 - #20 (
+INFO  21:23:33,219 - #21 )
+INFO  21:23:33,219 - #24 {
+INFO  21:23:33,221 - #25 }
+INFO  21:23:33,222 - #25 }
+INFO  21:23:33,225 - Program(
+  ProgramI(
+   test301
+  ) [ProgramI]
+  ConVarV(
+    ConVarV(
+      ConVarV(
+        ConVarV(
+          ConVarC(
+            ConVarC(
+              ConVarC(
+                ConVarE(
+                ) [ConVarE]
+                ConC(
+                  ConCC(
+                    Type(
+                     int
+                    ) [Type]
+                   nula
+                    NumCharBoolN(
+                     0
+                    ) [NumCharBoolN]
+                  ) [ConCC]
+                  ConEndE(
+                  ) [ConEndE]
+                ) [ConC]
+              ) [ConVarC]
+              ConC(
+                ConCC(
+                  Type(
+                   int
+                  ) [Type]
+                 jedan
+                  NumCharBoolN(
+                   1
+                  ) [NumCharBoolN]
+                ) [ConCC]
+                ConEndE(
+                ) [ConEndE]
+              ) [ConC]
+            ) [ConVarC]
+            ConC(
+              ConCC(
+                Type(
+                 int
+                ) [Type]
+               pet
+                NumCharBoolN(
+                 5
+                ) [NumCharBoolN]
+              ) [ConCC]
+              ConEndE(
+              ) [ConEndE]
+            ) [ConC]
+          ) [ConVarC]
+          Var(
+            VarG1A(
+              Type(
+               int
+              ) [Type]
+             niz
+            ) [VarG1A]
+            VarEndE(
+            ) [VarEndE]
+          ) [Var]
+        ) [ConVarV]
+        Var(
+          VarG1A(
+            Type(
+             char
+            ) [Type]
+           nizch
+          ) [VarG1A]
+          VarEndE(
+          ) [VarEndE]
+        ) [Var]
+      ) [ConVarV]
+      Var(
+        VarG1V(
+          Type(
+           int
+          ) [Type]
+         a
+        ) [VarG1V]
+        VarEndE(
+        ) [VarEndE]
+      ) [Var]
+    ) [ConVarV]
+    Var(
+      VarG1V(
+        Type(
+         set
+        ) [Type]
+       s1
+      ) [VarG1V]
+      VarEndR(
+        VarEndR(
+          VarEndE(
+          ) [VarEndE]
+          VarVG(
+           s2
+          ) [VarVG]
+        ) [VarEndR]
+        VarVG(
+         s3
+        ) [VarVG]
+      ) [VarEndR]
+    ) [Var]
+  ) [ConVarV]
+  MethodDecl(
+    MethodSignatureV(
+     mainn
+    ) [MethodSignatureV]
+    VarMDE(
+    ) [VarMDE]
+    StatementMDE(
+    ) [StatementMDE]
+  ) [MethodDecl]
+) [Program]
+INFO  21:23:33,226 - =====================================================================
+ERROR 21:23:33,239 - Neadekvatno definisana metoda: mainn na liniji 17
+INFO  21:23:33,239 - =====================================================================
+INFO  21:23:33,240 - Generisanje NIJE uspesno zavrseno

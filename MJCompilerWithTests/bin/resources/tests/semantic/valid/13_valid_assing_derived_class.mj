@@ -1,0 +1,8 @@
+program p 
+class Base {}
+class Derived extends Base {}
+{
+    void main() Base b;{ 
+        b = new Derived(); 
+    }
+}

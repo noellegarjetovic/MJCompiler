@@ -1,0 +1,36 @@
+enter 0 3
+const_5
+neg
+store_0
+load_0
+const_0
+print
+const_3
+const_2
+neg
+sub
+store_1
+load_1
+const_0
+print
+load_0
+ neg
+ load_1
+ const_2
+ mul
+ add
+ store_2
+ load_2
+ const_0
+ print
+ const_3
+ neg
+ const_2
+ neg
+ mul
+ store_1
+ load_1
+ const_0
+ print
+ exit
+ return

@@ -1,0 +1,175 @@
+INFO  22:30:39,564 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJCompiler\test\program.mj
+INFO  22:30:39,635 - #2 program
+INFO  22:30:39,635 - #42 test302
+INFO  22:30:39,635 - #42 int
+INFO  22:30:39,637 - #42 i
+INFO  22:30:39,638 - #17 ;
+INFO  22:30:39,640 - #42 bool
+INFO  22:30:39,640 - #42 ibool
+INFO  22:30:39,641 - #17 ;
+INFO  22:30:39,641 - #42 int
+INFO  22:30:39,641 - #42 niz2
+INFO  22:30:39,641 - #17 ;
+INFO  22:30:39,641 - #42 int
+INFO  22:30:39,641 - #42 niz
+INFO  22:30:39,641 - #22 [
+INFO  22:30:39,641 - #23 ]
+INFO  22:30:39,641 - #17 ;
+INFO  22:30:39,642 - #42 int
+INFO  22:30:39,642 - #42 a
+INFO  22:30:39,642 - #17 ;
+INFO  22:30:39,642 - #24 {
+INFO  22:30:39,642 - #7 void
+INFO  22:30:39,643 - #42 main
+INFO  22:30:39,645 - #20 (
+INFO  22:30:39,645 - #21 )
+INFO  22:30:39,646 - #24 {
+INFO  22:30:39,648 - #28 if
+INFO  22:30:39,649 - #20 (
+INFO  22:30:39,649 - #42 ibool
+INFO  22:30:39,649 - #40 &&
+INFO  22:30:39,651 - #44 1
+INFO  22:30:39,651 - #21 )
+INFO  22:30:39,654 - #24 {
+INFO  22:30:39,654 - #25 }
+INFO  22:30:39,654 - #25 }
+INFO  22:30:39,655 - #25 }
+INFO  22:30:39,657 - Program(
+  ProgramI(
+   test302
+  ) [ProgramI]
+  ConVarV(
+    ConVarV(
+      ConVarV(
+        ConVarV(
+          ConVarV(
+            ConVarE(
+            ) [ConVarE]
+            Var(
+              VarG1V(
+                Type(
+                 int
+                ) [Type]
+               i
+              ) [VarG1V]
+              VarEndE(
+              ) [VarEndE]
+            ) [Var]
+          ) [ConVarV]
+          Var(
+            VarG1V(
+              Type(
+               bool
+              ) [Type]
+             ibool
+            ) [VarG1V]
+            VarEndE(
+            ) [VarEndE]
+          ) [Var]
+        ) [ConVarV]
+        Var(
+          VarG1V(
+            Type(
+             int
+            ) [Type]
+           niz2
+          ) [VarG1V]
+          VarEndE(
+          ) [VarEndE]
+        ) [Var]
+      ) [ConVarV]
+      Var(
+        VarG1A(
+          Type(
+           int
+          ) [Type]
+         niz
+        ) [VarG1A]
+        VarEndE(
+        ) [VarEndE]
+      ) [Var]
+    ) [ConVarV]
+    Var(
+      VarG1V(
+        Type(
+         int
+        ) [Type]
+       a
+      ) [VarG1V]
+      VarEndE(
+      ) [VarEndE]
+    ) [Var]
+  ) [ConVarV]
+  MethodDeclR(
+    MethodDeclE(
+    ) [MethodDeclE]
+    MethodDecl(
+      MethodSignature(
+        MethodSignatureV(
+         main
+        ) [MethodSignatureV]
+        FormParsMSE(
+        ) [FormParsMSE]
+      ) [MethodSignature]
+      VarMDE(
+      ) [VarMDE]
+      StatementMDR(
+        StatementMDE(
+        ) [StatementMDE]
+        StatementIfElse(
+          Condition(
+            ConditionEndE(
+              CondTerm(
+                CondTermEndR(
+                  CondTermEndE(
+                    CondFactE(
+                      Expr1(
+                        AddopTermT(
+                          Term(
+                            MulopFactorF(
+                              FactorE(
+                                FactorDes(
+                                  DesignatorV(
+                                   ibool
+                                  ) [DesignatorV]
+                                ) [FactorDes]
+                              ) [FactorE]
+                            ) [MulopFactorF]
+                          ) [Term]
+                        ) [AddopTermT]
+                      ) [Expr1]
+                    ) [CondFactE]
+                  ) [CondTermEndE]
+                  CondFactE(
+                    Expr1(
+                      AddopTermT(
+                        Term(
+                          MulopFactorF(
+                            FactorE(
+                              FactorBool(
+                               1
+                              ) [FactorBool]
+                            ) [FactorE]
+                          ) [MulopFactorF]
+                        ) [Term]
+                      ) [AddopTermT]
+                    ) [Expr1]
+                  ) [CondFactE]
+                ) [CondTermEndR]
+              ) [CondTerm]
+            ) [ConditionEndE]
+          ) [Condition]
+          StatementBrace(
+            StatementMDE(
+            ) [StatementMDE]
+          ) [StatementBrace]
+          ElseStE(
+          ) [ElseStE]
+        ) [StatementIfElse]
+      ) [StatementMDR]
+    ) [MethodDecl]
+  ) [MethodDeclR]
+) [Program]
+INFO  22:30:39,658 - =====================================================================
+INFO  22:30:39,670 - =====================================================================
+INFO  22:30:39,677 - Generisanje uspesno zavrseno

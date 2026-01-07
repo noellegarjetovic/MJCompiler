@@ -1,0 +1,10 @@
+program p {
+    void helper() {
+        break;  
+    }
+    void main() { 
+        do {
+            helper();  
+        } while (true);
+    }
+}

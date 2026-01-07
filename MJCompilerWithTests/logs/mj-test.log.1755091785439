@@ -1,0 +1,139 @@
+INFO  15:29:39,661 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJProject\test\program.mj
+INFO  15:29:39,704 - #2 program
+INFO  15:29:39,704 - #26 test301
+INFO  15:29:39,704 - #3 const
+INFO  15:29:39,705 - #26 int
+INFO  15:29:39,705 - #26 pi
+INFO  15:29:39,706 - #14 =
+INFO  15:29:39,706 - #27 3
+INFO  15:29:39,706 - #17 ;
+INFO  15:29:39,707 - #26 int
+INFO  15:29:39,708 - #26 x
+INFO  15:29:39,708 - #18 ,
+INFO  15:29:39,709 - #26 y
+INFO  15:29:39,709 - #22 [
+INFO  15:29:39,709 - #23 ]
+INFO  15:29:39,709 - #17 ;
+INFO  15:29:39,709 - #24 {
+INFO  15:29:39,710 - #7 void
+INFO  15:29:39,710 - #26 main
+INFO  15:29:39,710 - #20 (
+INFO  15:29:39,710 - #21 )
+INFO  15:29:39,710 - #26 int
+INFO  15:29:39,712 - #26 a
+INFO  15:29:39,712 - #18 ,
+INFO  15:29:39,713 - #26 b
+INFO  15:29:39,713 - #17 ;
+INFO  15:29:39,713 - #26 char
+INFO  15:29:39,714 - #26 carr
+INFO  15:29:39,714 - #22 [
+INFO  15:29:39,714 - #23 ]
+INFO  15:29:39,714 - #17 ;
+INFO  15:29:39,714 - #24 {
+INFO  15:29:39,714 - #5 print
+INFO  15:29:39,716 - #20 (
+INFO  15:29:39,716 - #26 carr
+INFO  15:29:39,716 - #21 )
+INFO  15:29:39,718 - #17 ;
+INFO  15:29:39,718 - #25 }
+INFO  15:29:39,719 - #25 }
+INFO  15:29:39,721 - Program(
+  ProgramI(
+   test301
+  ) [ProgramI]
+  ConVarV(
+    ConVarC(
+      ConVarE(
+      ) [ConVarE]
+      ConC(
+        ConCC(
+          Type(
+           int
+          ) [Type]
+         pi
+          NumCharBoolN(
+           3
+          ) [NumCharBoolN]
+        ) [ConCC]
+        ConEndE(
+        ) [ConEndE]
+      ) [ConC]
+    ) [ConVarC]
+    Var(
+      VarG1V(
+        Type(
+         int
+        ) [Type]
+       x
+      ) [VarG1V]
+      VarEndR(
+        VarEndE(
+        ) [VarEndE]
+        VarAG(
+         y
+        ) [VarAG]
+      ) [VarEndR]
+    ) [Var]
+  ) [ConVarV]
+  MethodDecl(
+    MethodSignature(
+     main
+    ) [MethodSignature]
+    VarMDR(
+      VarMDR(
+        VarMDE(
+        ) [VarMDE]
+        VarL(
+          Type(
+           int
+          ) [Type]
+          VarVL(
+           a
+          ) [VarVL]
+          VarEndRL(
+            VarEndEL(
+            ) [VarEndEL]
+            VarVL(
+             b
+            ) [VarVL]
+          ) [VarEndRL]
+        ) [VarL]
+      ) [VarMDR]
+      VarL(
+        Type(
+         char
+        ) [Type]
+        VarAL(
+         carr
+        ) [VarAL]
+        VarEndEL(
+        ) [VarEndEL]
+      ) [VarL]
+    ) [VarMDR]
+    StatementMDR(
+      StatementMDE(
+      ) [StatementMDE]
+      StatementPrint1(
+        Expr(
+          AddopTermT(
+            Term(
+              MulopFactorF(
+                FactorE(
+                  FactorDes(
+                    DesignatorV(
+                     carr
+                    ) [DesignatorV]
+                  ) [FactorDes]
+                ) [FactorE]
+              ) [MulopFactorF]
+            ) [Term]
+          ) [AddopTermT]
+        ) [Expr]
+      ) [StatementPrint1]
+    ) [StatementMDR]
+  ) [MethodDecl]
+) [Program]
+INFO  15:29:39,722 - =====================================================================
+ERROR 15:29:39,732 - Izraz nije odgovaarajuceg tipa za print operaciju  na liniji 9
+INFO  15:29:39,732 - =====================================================================
+INFO  15:29:39,734 - Generisanje NIJE uspesno zavrseno

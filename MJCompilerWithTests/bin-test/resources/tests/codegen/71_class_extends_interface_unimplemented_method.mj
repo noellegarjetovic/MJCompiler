@@ -1,0 +1,25 @@
+program p
+
+interface I {
+    int f();
+}
+
+class A extends I {{
+    int f() {
+        return 1;
+    }
+
+    int g() {
+        return 2;
+    }}
+}
+
+{
+    void main() A a;{
+        
+        a = new A();
+
+        print(a.f());
+        print(a.g());
+    }
+}

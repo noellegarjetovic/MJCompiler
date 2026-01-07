@@ -1,0 +1,12 @@
+program p 
+int i;
+int j;
+{
+    void main() { 
+        do {
+            do {
+            	continue;
+            } while (j < 5);
+        } while (i < 3);
+    }
+}

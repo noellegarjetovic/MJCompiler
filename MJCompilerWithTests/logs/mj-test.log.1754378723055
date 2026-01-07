@@ -1,0 +1,83 @@
+INFO  09:20:22,915 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJProject\test\program.mj
+INFO  09:20:22,980 - #2 program
+INFO  09:20:22,980 - #26 test
+INFO  09:20:22,980 - #3 const
+INFO  09:20:22,983 - #26 char
+INFO  09:20:22,983 - #26 k
+INFO  09:20:22,984 - #14 =
+INFO  09:20:22,985 - #29 j
+INFO  09:20:22,985 - #17 ;
+INFO  09:20:22,988 - #24 {
+INFO  09:20:22,989 - #7 void
+INFO  09:20:22,990 - #26 main
+INFO  09:20:22,990 - #20 (
+INFO  09:20:22,990 - #21 )
+INFO  09:20:22,990 - #24 {
+INFO  09:20:22,993 - #26 x
+INFO  09:20:22,994 - #14 =
+INFO  09:20:22,998 - #27 5
+INFO  09:20:22,999 - #17 ;
+INFO  09:20:23,004 - #25 }
+INFO  09:20:23,004 - #25 }
+INFO  09:20:23,008 - Program(
+  ProgramI(
+   test
+  ) [ProgramI]
+  ConVarC(
+    ConVarE(
+    ) [ConVarE]
+    ConC(
+      ConCC(
+        Type(
+         char
+        ) [Type]
+       k
+        NumCharBoolC(
+         j
+        ) [NumCharBoolC]
+      ) [ConCC]
+      ConEndE(
+      ) [ConEndE]
+    ) [ConC]
+  ) [ConVarC]
+  MethodDecl(
+    MethodSignature(
+     main
+    ) [MethodSignature]
+    VarMDE(
+    ) [VarMDE]
+    StatementMDR(
+      StatementMDE(
+      ) [StatementMDE]
+      StatementDS(
+        DesignatorStatementP(
+          Designator(
+           x
+            DesignatorEndE(
+            ) [DesignatorEndE]
+          ) [Designator]
+          DesignatorStPEndAE(
+            Assignop(
+            ) [Assignop]
+            Expr(
+              Term(
+                FactorE(
+                  FactorNum(
+                   5
+                  ) [FactorNum]
+                ) [FactorE]
+                MulopFactorE(
+                ) [MulopFactorE]
+              ) [Term]
+              AddopTermE(
+              ) [AddopTermE]
+            ) [Expr]
+          ) [DesignatorStPEndAE]
+        ) [DesignatorStatementP]
+      ) [StatementDS]
+    ) [StatementMDR]
+  ) [MethodDecl]
+) [Program]
+INFO  09:20:23,016 - =====================================================================
+INFO  09:20:23,028 - =====================================================================
+INFO  09:20:23,029 - Parsiranje uspesno zavrseno

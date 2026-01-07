@@ -1,0 +1,100 @@
+INFO  23:07:40,460 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJProject\test\program.mj
+INFO  23:07:40,507 - #2 program
+INFO  23:07:40,507 - #26 test301
+INFO  23:07:40,507 - #3 const
+INFO  23:07:40,509 - #26 int
+INFO  23:07:40,509 - #26 nula
+INFO  23:07:40,510 - #14 =
+INFO  23:07:40,510 - #27 6
+INFO  23:07:40,510 - #17 ;
+INFO  23:07:40,511 - #26 int
+INFO  23:07:40,512 - #26 nina
+INFO  23:07:40,513 - #18 ,
+INFO  23:07:40,514 - #26 petar
+INFO  23:07:40,514 - #22 [
+INFO  23:07:40,514 - #23 ]
+INFO  23:07:40,514 - #18 ,
+INFO  23:07:40,514 - #26 janko
+INFO  23:07:40,516 - #17 ;
+INFO  23:07:40,516 - #26 char
+INFO  23:07:40,517 - #26 bosko
+INFO  23:07:40,517 - #17 ;
+INFO  23:07:40,517 - #24 {
+INFO  23:07:40,518 - #7 void
+INFO  23:07:40,519 - #26 main
+INFO  23:07:40,519 - #20 (
+INFO  23:07:40,519 - #21 )
+INFO  23:07:40,519 - #24 {
+INFO  23:07:40,521 - #25 }
+INFO  23:07:40,523 - #25 }
+INFO  23:07:40,525 - Program(
+  ProgramI(
+   test301
+  ) [ProgramI]
+  ConVarV(
+    ConVarV(
+      ConVarC(
+        ConVarE(
+        ) [ConVarE]
+        ConC(
+          Type(
+           int
+          ) [Type]
+         nula
+          NumCharBoolN(
+           6
+          ) [NumCharBoolN]
+          ConEndE(
+          ) [ConEndE]
+        ) [ConC]
+      ) [ConVarC]
+      Var(
+        Type(
+         int
+        ) [Type]
+        VarV(
+         nina
+        ) [VarV]
+        VarEndR(
+          VarEndR(
+            VarEndE(
+            ) [VarEndE]
+            VarA(
+             petar
+            ) [VarA]
+          ) [VarEndR]
+          VarV(
+           janko
+          ) [VarV]
+        ) [VarEndR]
+      ) [Var]
+    ) [ConVarV]
+    Var(
+      Type(
+       char
+      ) [Type]
+      VarV(
+       bosko
+      ) [VarV]
+      VarEndE(
+      ) [VarEndE]
+    ) [Var]
+  ) [ConVarV]
+  MethodDeclPR(
+    MethodDeclE(
+    ) [MethodDeclE]
+    MethodDecl(
+      MethodSignature(
+       main
+      ) [MethodSignature]
+      VarMDE(
+      ) [VarMDE]
+      StatementMDE(
+      ) [StatementMDE]
+    ) [MethodDecl]
+  ) [MethodDeclPR]
+) [Program]
+INFO  23:07:40,525 - =====================================================================
+ERROR 23:07:40,537 - Neadekvatno definisana metoda: main na liniji 11
+INFO  23:07:40,537 - =====================================================================
+INFO  23:07:40,537 - Parsiranje NIJE uspesno zavrsseno

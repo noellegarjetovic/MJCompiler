@@ -1,0 +1,54 @@
+INFO  21:02:36,108 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJProject\test\program.mj
+INFO  21:02:36,127 - #2 program
+INFO  21:02:36,127 - #26 test301
+INFO  21:02:36,127 - #3 const
+INFO  21:02:36,129 - #26 int
+INFO  21:02:36,129 - #26 nula
+INFO  21:02:36,130 - #14 =
+INFO  21:02:36,130 - #29 j
+INFO  21:02:36,130 - #17 ;
+INFO  21:02:36,131 - #24 {
+INFO  21:02:36,131 - #7 void
+INFO  21:02:36,132 - #26 main
+INFO  21:02:36,132 - #20 (
+INFO  21:02:36,132 - #21 )
+INFO  21:02:36,132 - #24 {
+INFO  21:02:36,133 - #25 }
+INFO  21:02:36,133 - #25 }
+INFO  21:02:36,134 - Program(
+  ProgramI(
+   test301
+  ) [ProgramI]
+  ConVarC(
+    ConVarE(
+    ) [ConVarE]
+    ConC(
+      Type(
+       int
+      ) [Type]
+     nula
+      NumCharBoolC(
+       j
+      ) [NumCharBoolC]
+      ConEndE(
+      ) [ConEndE]
+    ) [ConC]
+  ) [ConVarC]
+  MethodDeclPR(
+    MethodDeclE(
+    ) [MethodDeclE]
+    MethodDecl(
+      MethodSignature(
+       main
+      ) [MethodSignature]
+      VarMDE(
+      ) [VarMDE]
+      StatementMDE(
+      ) [StatementMDE]
+    ) [MethodDecl]
+  ) [MethodDeclPR]
+) [Program]
+INFO  21:02:36,135 - =====================================================================
+ERROR 21:02:36,140 - Neadekvatna dodela konstanti: nula na liniji 5
+INFO  21:02:36,141 - =====================================================================
+INFO  21:02:36,141 - Parsiranje NIJE uspesno zavrsseno

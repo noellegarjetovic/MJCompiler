@@ -1,0 +1,104 @@
+INFO  21:14:37,894 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJCompilerC\test\program.mj
+INFO  21:14:37,936 - #2 program
+INFO  21:14:37,936 - #45 p
+INFO  21:14:37,936 - #44 interface
+INFO  21:14:37,937 - #45 I
+INFO  21:14:37,937 - #24 {
+INFO  21:14:37,937 - #7 void
+INFO  21:14:37,939 - #45 method
+INFO  21:14:37,939 - #20 (
+INFO  21:14:37,939 - #21 )
+INFO  21:14:37,939 - #17 ;
+INFO  21:14:37,940 - #25 }
+INFO  21:14:37,940 - #42 class
+INFO  21:14:37,941 - #45 A
+INFO  21:14:37,941 - #43 extends
+INFO  21:14:37,941 - #45 I
+INFO  21:14:37,941 - #24 {
+INFO  21:14:37,942 - #45 int
+INFO  21:14:37,942 - #45 x
+INFO  21:14:37,942 - #17 ;
+INFO  21:14:37,943 - #25 }
+INFO  21:14:37,944 - #24 {
+INFO  21:14:37,946 - #7 void
+INFO  21:14:37,946 - #45 main
+INFO  21:14:37,946 - #20 (
+INFO  21:14:37,946 - #21 )
+INFO  21:14:37,947 - #24 {
+INFO  21:14:37,947 - #25 }
+INFO  21:14:37,947 - #25 }
+INFO  21:14:37,949 - Program(
+  ProgramName(
+   p
+  ) [ProgramName]
+  ConVarClass(
+    ConVarI(
+      ConVarE(
+      ) [ConVarE]
+      InterfaceDecl(
+        InterfaceName(
+         I
+        ) [InterfaceName]
+        MethodInterfaceSign(
+          MethodInterfaceE(
+          ) [MethodInterfaceE]
+          MethodSignature(
+            MethodSignatureV(
+             method
+            ) [MethodSignatureV]
+            FormParsMSE(
+            ) [FormParsMSE]
+          ) [MethodSignature]
+          CloseScope(
+          ) [CloseScope]
+        ) [MethodInterfaceSign]
+      ) [InterfaceDecl]
+    ) [ConVarI]
+    ClassDeclNM(
+      ClassName(
+       A
+        ExtendsT(
+          Type(
+           I
+          ) [Type]
+        ) [ExtendsT]
+      ) [ClassName]
+      VarMDR(
+        VarMDE(
+        ) [VarMDE]
+        VarL(
+          Type(
+           int
+          ) [Type]
+          VarVL(
+           x
+          ) [VarVL]
+          VarEndEL(
+          ) [VarEndEL]
+        ) [VarL]
+      ) [VarMDR]
+      CloseBraceDerived1(
+      ) [CloseBraceDerived1]
+    ) [ClassDeclNM]
+  ) [ConVarClass]
+  MethodDeclR(
+    MethodDeclE(
+    ) [MethodDeclE]
+    MethodDecl(
+      MethodSignature(
+        MethodSignatureV(
+         main
+        ) [MethodSignatureV]
+        FormParsMSE(
+        ) [FormParsMSE]
+      ) [MethodSignature]
+      VarMDE(
+      ) [VarMDE]
+      StatementMDE(
+      ) [StatementMDE]
+    ) [MethodDecl]
+  ) [MethodDeclR]
+) [Program]
+INFO  21:14:37,949 - =====================================================================
+INFO  21:14:37,957 - =====================================================================
+INFO  21:14:37,961 - Generisanje uspesno zavrseno

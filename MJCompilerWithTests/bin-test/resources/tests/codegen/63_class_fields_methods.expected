@@ -1,0 +1,128 @@
+enter 3 3
+load_0
+load_1
+putfield 1
+load_0
+load_2
+putfield 2
+exit
+return
+enter 1 1
+load_0
+getfield 1
+const_0
+print
+load_0
+getfield 2
+const_0
+print
+exit
+return
+enter 1 1
+const_2
+load_0
+getfield 1
+load_0
+getfield 2
+add
+mul
+exit
+return
+exit
+return
+enter 0 2
+const 112
+putstatic 0
+const 111
+putstatic 1
+const 115
+putstatic 2
+const 116
+putstatic 3
+const 97
+putstatic 4
+const 118
+putstatic 5
+const 105
+putstatic 6
+const 68
+putstatic 7
+const 105
+putstatic 8
+const 109
+putstatic 9
+const 101
+putstatic 10
+const 110
+putstatic 11
+const 122
+putstatic 12
+const 105
+putstatic 13
+const 106
+putstatic 14
+const 101
+putstatic 15
+const_m1
+putstatic 16
+const 82
+putstatic 17
+const 105
+putstatic 18
+const 115
+putstatic 19
+const 112
+putstatic 20
+const 105
+putstatic 21
+const 115
+putstatic 22
+const 105
+putstatic 23
+const_m1
+putstatic 24
+const 97
+putstatic 25
+const 111
+putstatic 26
+const 98
+putstatic 27
+const 105
+putstatic 28
+const 109
+putstatic 29
+const_m1
+putstatic 30
+const 114
+putstatic 31
+const -2
+putstatic 32
+new 12
+dup
+const_0
+putfield 0
+store_0
+load_0
+dup
+const 10
+dup_x1
+pop
+const 20
+dup_x1
+pop
+getfield 0
+invokevirtual postaviDimenzije
+load_0
+dup
+getfield 0
+invokevirtual ispisi
+load_0
+dup
+getfield 0
+invokevirtual obim
+store_1
+load_1
+const_0
+print
+exit
+return

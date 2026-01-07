@@ -1,0 +1,107 @@
+INFO  01:45:41,794 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJCompilerWithTest\MJCompilerWithTests\test\program.mj
+INFO  01:45:41,849 - #2 program
+INFO  01:45:41,849 - #45 p
+INFO  01:45:41,849 - #42 class
+INFO  01:45:41,850 - #45 A
+INFO  01:45:41,850 - #24 {
+INFO  01:45:41,851 - #25 }
+INFO  01:45:41,852 - #24 {
+INFO  01:45:41,852 - #7 void
+INFO  01:45:41,853 - #45 main
+INFO  01:45:41,853 - #20 (
+INFO  01:45:41,853 - #21 )
+INFO  01:45:41,854 - #45 A
+INFO  01:45:41,855 - #45 a
+INFO  01:45:41,856 - #17 ;
+INFO  01:45:41,856 - #24 {
+INFO  01:45:41,858 - #45 a
+INFO  01:45:41,858 - #14 =
+INFO  01:45:41,858 - #4 new
+INFO  01:45:41,859 - #45 A
+INFO  01:45:41,859 - #20 (
+INFO  01:45:41,859 - #21 )
+INFO  01:45:41,861 - #17 ;
+INFO  01:45:41,862 - #25 }
+INFO  01:45:41,863 - #25 }
+INFO  01:45:41,865 - Program(
+  ProgramName(
+   p
+  ) [ProgramName]
+  ConVarClass(
+    ConVarE(
+    ) [ConVarE]
+    ClassDeclNM(
+      ClassName(
+       A
+        ExtendsE(
+        ) [ExtendsE]
+      ) [ClassName]
+      VarMDE(
+      ) [VarMDE]
+      CloseBrace(
+      ) [CloseBrace]
+    ) [ClassDeclNM]
+  ) [ConVarClass]
+  MethodDeclR(
+    MethodDeclE(
+    ) [MethodDeclE]
+    MethodDecl(
+      MethodSignature(
+        MethodSignatureV(
+         main
+        ) [MethodSignatureV]
+        FormParsMSE(
+        ) [FormParsMSE]
+      ) [MethodSignature]
+      VarMDR(
+        VarMDE(
+        ) [VarMDE]
+        VarL(
+          Type(
+           A
+          ) [Type]
+          VarVL(
+           a
+          ) [VarVL]
+          VarEndEL(
+          ) [VarEndEL]
+        ) [VarL]
+      ) [VarMDR]
+      StatementMDR(
+        StatementMDE(
+        ) [StatementMDE]
+        StatementDS(
+          DesignatorStAAE(
+            DesignatorV(
+             a
+            ) [DesignatorV]
+            Assignop(
+            ) [Assignop]
+            DesignatorStA(
+              Expr1(
+                AddopTermT(
+                  Term(
+                    MulopFactorF(
+                      FactorE(
+                        FactorNewObject(
+                          Type(
+                           A
+                          ) [Type]
+                          ActParsDSE(
+                          ) [ActParsDSE]
+                        ) [FactorNewObject]
+                      ) [FactorE]
+                    ) [MulopFactorF]
+                  ) [Term]
+                ) [AddopTermT]
+              ) [Expr1]
+            ) [DesignatorStA]
+          ) [DesignatorStAAE]
+        ) [StatementDS]
+      ) [StatementMDR]
+    ) [MethodDecl]
+  ) [MethodDeclR]
+) [Program]
+INFO  01:45:41,865 - =====================================================================
+INFO  01:45:41,873 - =====================================================================
+INFO  01:45:41,876 - Generisanje uspesno zavrseno

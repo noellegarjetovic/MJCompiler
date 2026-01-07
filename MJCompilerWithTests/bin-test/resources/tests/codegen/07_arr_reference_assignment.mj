@@ -1,0 +1,9 @@
+program p {
+    void main() int a[], b[];{
+        a = new int[2];
+        
+        a[0] = 99;
+        b = a;
+        print(b[0]);
+    }
+}

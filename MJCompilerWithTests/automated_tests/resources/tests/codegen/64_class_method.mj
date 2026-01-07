@@ -1,0 +1,19 @@
+program test
+
+class A {
+    int x;
+	{
+    int getX() {
+        return x;
+    }
+    }
+}
+
+{
+    void main() A a;{
+        
+        a = new A();
+        a.x = 10;
+        print(a.getX());
+    }
+}

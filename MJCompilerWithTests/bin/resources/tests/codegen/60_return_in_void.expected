@@ -1,0 +1,21 @@
+enter 1 1
+load_0
+const 10
+jle 6 (=97)
+jmp 6 (=100)
+jmp 12 (=109)
+const 99
+const_0
+print
+exit
+return
+load_0
+const_0
+print
+exit
+return
+enter 0 1
+load_0
+call -36 (=82)
+exit
+return

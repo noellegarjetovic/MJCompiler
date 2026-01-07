@@ -1,0 +1,19 @@
+program p {
+    int inc(int x) {
+        return x + 1;
+    }
+
+    int doubleX(int x) {
+        return x * 2;
+    }
+
+    int compute(int v) {
+        return doubleX(inc(v));  
+    }
+
+    void main() int r;{
+        
+        r = compute(5);   
+        print(r);
+    }
+}

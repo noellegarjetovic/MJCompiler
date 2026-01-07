@@ -1,0 +1,197 @@
+INFO  21:01:13,934 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJProject\test\program.mj
+INFO  21:01:13,983 - #2 program
+INFO  21:01:13,983 - #26 test
+INFO  21:01:13,984 - #3 const
+INFO  21:01:13,986 - #26 int
+INFO  21:01:13,986 - #26 ll
+INFO  21:01:13,987 - #14 =
+INFO  21:01:13,987 - #27 5
+INFO  21:01:13,987 - #17 ;
+INFO  21:01:13,989 - #26 int
+INFO  21:01:13,991 - #26 x
+INFO  21:01:13,991 - #18 ,
+INFO  21:01:13,992 - #26 y
+INFO  21:01:13,993 - #17 ;
+INFO  21:01:13,993 - #26 int
+INFO  21:01:13,994 - #26 a
+INFO  21:01:13,994 - #18 ,
+INFO  21:01:13,994 - #26 n
+INFO  21:01:13,994 - #17 ;
+INFO  21:01:13,994 - #26 char
+INFO  21:01:13,995 - #26 p
+INFO  21:01:13,995 - #17 ;
+INFO  21:01:13,995 - #24 {
+INFO  21:01:13,995 - #7 void
+INFO  21:01:13,995 - #26 main
+INFO  21:01:13,995 - #20 (
+INFO  21:01:13,996 - #21 )
+INFO  21:01:13,996 - #26 int
+INFO  21:01:13,998 - #26 c
+INFO  21:01:13,998 - #22 [
+INFO  21:01:13,998 - #23 ]
+INFO  21:01:13,998 - #17 ;
+INFO  21:01:14,000 - #26 int
+INFO  21:01:14,001 - #26 k
+INFO  21:01:14,001 - #17 ;
+INFO  21:01:14,001 - #24 {
+INFO  21:01:14,001 - #26 add
+INFO  21:01:14,003 - #20 (
+INFO  21:01:14,003 - #26 p
+INFO  21:01:14,003 - #18 ,
+INFO  21:01:14,006 - #26 k
+INFO  21:01:14,007 - #21 )
+INFO  21:01:14,008 - #17 ;
+INFO  21:01:14,008 - #25 }
+INFO  21:01:14,009 - #25 }
+INFO  21:01:14,013 - Program(
+  ProgramI(
+   test
+  ) [ProgramI]
+  ConVarV(
+    ConVarV(
+      ConVarV(
+        ConVarC(
+          ConVarE(
+          ) [ConVarE]
+          ConC(
+            ConCC(
+              Type(
+               int
+              ) [Type]
+             ll
+              NumCharBoolN(
+               5
+              ) [NumCharBoolN]
+            ) [ConCC]
+            ConEndE(
+            ) [ConEndE]
+          ) [ConC]
+        ) [ConVarC]
+        Var(
+          VarG1V(
+            Type(
+             int
+            ) [Type]
+           x
+          ) [VarG1V]
+          VarEndR(
+            VarEndE(
+            ) [VarEndE]
+            VarVG(
+             y
+            ) [VarVG]
+          ) [VarEndR]
+        ) [Var]
+      ) [ConVarV]
+      Var(
+        VarG1V(
+          Type(
+           int
+          ) [Type]
+         a
+        ) [VarG1V]
+        VarEndR(
+          VarEndE(
+          ) [VarEndE]
+          VarVG(
+           n
+          ) [VarVG]
+        ) [VarEndR]
+      ) [Var]
+    ) [ConVarV]
+    Var(
+      VarG1V(
+        Type(
+         char
+        ) [Type]
+       p
+      ) [VarG1V]
+      VarEndE(
+      ) [VarEndE]
+    ) [Var]
+  ) [ConVarV]
+  MethodDecl(
+    MethodSignature(
+     main
+    ) [MethodSignature]
+    VarMDR(
+      VarMDR(
+        VarMDE(
+        ) [VarMDE]
+        VarL(
+          Type(
+           int
+          ) [Type]
+          VarAL(
+           c
+          ) [VarAL]
+          VarEndEL(
+          ) [VarEndEL]
+        ) [VarL]
+      ) [VarMDR]
+      VarL(
+        Type(
+         int
+        ) [Type]
+        VarVL(
+         k
+        ) [VarVL]
+        VarEndEL(
+        ) [VarEndEL]
+      ) [VarL]
+    ) [VarMDR]
+    StatementMDR(
+      StatementMDE(
+      ) [StatementMDE]
+      StatementDS(
+        DesignatorStMeth(
+          DesignatorV(
+           add
+          ) [DesignatorV]
+          ActParsDSAP(
+            ActPars(
+              Expr(
+                AddopTermT(
+                  Term(
+                    MulopFactorF(
+                      FactorE(
+                        FactorDes(
+                          DesignatorV(
+                           p
+                          ) [DesignatorV]
+                        ) [FactorDes]
+                      ) [FactorE]
+                    ) [MulopFactorF]
+                  ) [Term]
+                ) [AddopTermT]
+              ) [Expr]
+              ExprEndR(
+                ExprEndE(
+                ) [ExprEndE]
+                Expr(
+                  AddopTermT(
+                    Term(
+                      MulopFactorF(
+                        FactorE(
+                          FactorDes(
+                            DesignatorV(
+                             k
+                            ) [DesignatorV]
+                          ) [FactorDes]
+                        ) [FactorE]
+                      ) [MulopFactorF]
+                    ) [Term]
+                  ) [AddopTermT]
+                ) [Expr]
+              ) [ExprEndR]
+            ) [ActPars]
+          ) [ActParsDSAP]
+        ) [DesignatorStMeth]
+      ) [StatementDS]
+    ) [StatementMDR]
+  ) [MethodDecl]
+) [Program]
+INFO  21:01:14,013 - =====================================================================
+ERROR 21:01:14,023 - Pogresan tip argumenata u funkciji add na liniji 8
+INFO  21:01:14,023 - =====================================================================
+INFO  21:01:14,023 - Parsiranje NIJE uspesno zavrsseno

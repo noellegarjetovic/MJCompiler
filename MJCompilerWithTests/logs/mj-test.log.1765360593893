@@ -1,0 +1,100 @@
+INFO  10:48:56,349 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJCompilerC\test\program.mj
+INFO  10:48:56,412 - #2 program
+INFO  10:48:56,412 - #45 p
+INFO  10:48:56,412 - #24 {
+INFO  10:48:56,413 - #7 void
+INFO  10:48:56,413 - #45 main
+INFO  10:48:56,414 - #20 (
+INFO  10:48:56,414 - #21 )
+INFO  10:48:56,415 - #45 char
+INFO  10:48:56,416 - #45 x
+INFO  10:48:56,418 - #17 ;
+INFO  10:48:56,419 - #24 {
+INFO  10:48:56,420 - #31 do
+INFO  10:48:56,421 - #24 {
+INFO  10:48:56,422 - #25 }
+INFO  10:48:56,422 - #32 while
+INFO  10:48:56,422 - #20 (
+INFO  10:48:56,422 - #45 x
+INFO  10:48:56,424 - #21 )
+INFO  10:48:56,426 - #17 ;
+INFO  10:48:56,426 - #25 }
+INFO  10:48:56,426 - #25 }
+INFO  10:48:56,428 - Program(
+  ProgramName(
+   p
+  ) [ProgramName]
+  ConVarE(
+  ) [ConVarE]
+  MethodDeclR(
+    MethodDeclE(
+    ) [MethodDeclE]
+    MethodDecl(
+      MethodSignature(
+        MethodSignatureV(
+         main
+        ) [MethodSignatureV]
+        FormParsMSE(
+        ) [FormParsMSE]
+      ) [MethodSignature]
+      VarMDR(
+        VarMDE(
+        ) [VarMDE]
+        VarL(
+          Type(
+           char
+          ) [Type]
+          VarVL(
+           x
+          ) [VarVL]
+          VarEndEL(
+          ) [VarEndEL]
+        ) [VarL]
+      ) [VarMDR]
+      StatementMDR(
+        StatementMDE(
+        ) [StatementMDE]
+        StatementDoWhileCon(
+          DoSt(
+          ) [DoSt]
+          StatementBrace(
+            StatementMDE(
+            ) [StatementMDE]
+          ) [StatementBrace]
+          While(
+          ) [While]
+          DoWhileC(
+            Condition(
+              ConditionEndE(
+                CondTerm(
+                  CondTermEndE(
+                    CondFactE(
+                      Expr1(
+                        AddopTermT(
+                          Term(
+                            MulopFactorF(
+                              FactorE(
+                                FactorDes(
+                                  DesignatorV(
+                                   x
+                                  ) [DesignatorV]
+                                ) [FactorDes]
+                              ) [FactorE]
+                            ) [MulopFactorF]
+                          ) [Term]
+                        ) [AddopTermT]
+                      ) [Expr1]
+                    ) [CondFactE]
+                  ) [CondTermEndE]
+                ) [CondTerm]
+              ) [ConditionEndE]
+            ) [Condition]
+          ) [DoWhileC]
+        ) [StatementDoWhileCon]
+      ) [StatementMDR]
+    ) [MethodDecl]
+  ) [MethodDeclR]
+) [Program]
+INFO  10:48:56,428 - =====================================================================
+INFO  10:48:56,437 - =====================================================================
+INFO  10:48:56,441 - Generisanje uspesno zavrseno

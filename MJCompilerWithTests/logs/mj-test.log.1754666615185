@@ -1,0 +1,189 @@
+INFO  17:10:20,648 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJProject\test\program.mj
+INFO  17:10:20,693 - #2 program
+INFO  17:10:20,693 - #26 test
+INFO  17:10:20,693 - #3 const
+INFO  17:10:20,694 - #26 int
+INFO  17:10:20,694 - #26 ll
+INFO  17:10:20,695 - #14 =
+INFO  17:10:20,695 - #27 5
+INFO  17:10:20,695 - #17 ;
+INFO  17:10:20,698 - #26 int
+INFO  17:10:20,699 - #26 x
+INFO  17:10:20,699 - #18 ,
+INFO  17:10:20,700 - #26 y
+INFO  17:10:20,700 - #17 ;
+INFO  17:10:20,701 - #26 int
+INFO  17:10:20,703 - #26 a
+INFO  17:10:20,703 - #18 ,
+INFO  17:10:20,703 - #26 n
+INFO  17:10:20,703 - #17 ;
+INFO  17:10:20,703 - #26 char
+INFO  17:10:20,704 - #26 p
+INFO  17:10:20,704 - #17 ;
+INFO  17:10:20,711 - #24 {
+INFO  17:10:20,711 - #7 void
+INFO  17:10:20,711 - #26 main
+INFO  17:10:20,711 - #20 (
+INFO  17:10:20,711 - #21 )
+INFO  17:10:20,712 - #26 int
+INFO  17:10:20,713 - #26 c
+INFO  17:10:20,713 - #22 [
+INFO  17:10:20,713 - #23 ]
+INFO  17:10:20,715 - #17 ;
+INFO  17:10:20,715 - #26 int
+INFO  17:10:20,716 - #26 k
+INFO  17:10:20,716 - #17 ;
+INFO  17:10:20,716 - #24 {
+INFO  17:10:20,716 - #26 c
+INFO  17:10:20,718 - #14 =
+INFO  17:10:20,718 - #4 new
+INFO  17:10:20,719 - #26 int
+INFO  17:10:20,719 - #22 [
+INFO  17:10:20,719 - #27 5
+INFO  17:10:20,719 - #23 ]
+INFO  17:10:20,722 - #17 ;
+INFO  17:10:20,722 - #25 }
+INFO  17:10:20,723 - #25 }
+INFO  17:10:20,726 - Program(
+  ProgramI(
+   test
+  ) [ProgramI]
+  ConVarV(
+    ConVarV(
+      ConVarV(
+        ConVarC(
+          ConVarE(
+          ) [ConVarE]
+          ConC(
+            ConCC(
+              Type(
+               int
+              ) [Type]
+             ll
+              NumCharBoolN(
+               5
+              ) [NumCharBoolN]
+            ) [ConCC]
+            ConEndE(
+            ) [ConEndE]
+          ) [ConC]
+        ) [ConVarC]
+        Var(
+          VarG1V(
+            Type(
+             int
+            ) [Type]
+           x
+          ) [VarG1V]
+          VarEndR(
+            VarEndE(
+            ) [VarEndE]
+            VarVG(
+             y
+            ) [VarVG]
+          ) [VarEndR]
+        ) [Var]
+      ) [ConVarV]
+      Var(
+        VarG1V(
+          Type(
+           int
+          ) [Type]
+         a
+        ) [VarG1V]
+        VarEndR(
+          VarEndE(
+          ) [VarEndE]
+          VarVG(
+           n
+          ) [VarVG]
+        ) [VarEndR]
+      ) [Var]
+    ) [ConVarV]
+    Var(
+      VarG1V(
+        Type(
+         char
+        ) [Type]
+       p
+      ) [VarG1V]
+      VarEndE(
+      ) [VarEndE]
+    ) [Var]
+  ) [ConVarV]
+  MethodDecl(
+    MethodSignature(
+     main
+    ) [MethodSignature]
+    VarMDR(
+      VarMDR(
+        VarMDE(
+        ) [VarMDE]
+        VarL(
+          Type(
+           int
+          ) [Type]
+          VarAL(
+           c
+          ) [VarAL]
+          VarEndEL(
+          ) [VarEndEL]
+        ) [VarL]
+      ) [VarMDR]
+      VarL(
+        Type(
+         int
+        ) [Type]
+        VarVL(
+         k
+        ) [VarVL]
+        VarEndEL(
+        ) [VarEndEL]
+      ) [VarL]
+    ) [VarMDR]
+    StatementMDR(
+      StatementMDE(
+      ) [StatementMDE]
+      StatementDS(
+        DesignatorStA(
+          DesignatorV(
+           c
+          ) [DesignatorV]
+          Assignop(
+          ) [Assignop]
+          Expr(
+            AddopTermT(
+              Term(
+                MulopFactorF(
+                  FactorE(
+                    FactorNew(
+                      Type(
+                       int
+                      ) [Type]
+                      Expr(
+                        AddopTermT(
+                          Term(
+                            MulopFactorF(
+                              FactorE(
+                                FactorNum(
+                                 5
+                                ) [FactorNum]
+                              ) [FactorE]
+                            ) [MulopFactorF]
+                          ) [Term]
+                        ) [AddopTermT]
+                      ) [Expr]
+                    ) [FactorNew]
+                  ) [FactorE]
+                ) [MulopFactorF]
+              ) [Term]
+            ) [AddopTermT]
+          ) [Expr]
+        ) [DesignatorStA]
+      ) [StatementDS]
+    ) [StatementMDR]
+  ) [MethodDecl]
+) [Program]
+INFO  17:10:20,727 - =====================================================================
+INFO  17:10:20,737 - =====================================================================
+INFO  17:10:20,738 - Parsiranje uspesno zavrseno

@@ -1,0 +1,106 @@
+INFO  16:42:38,345 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJCompilerC\test\program.mj
+INFO  16:42:38,434 - #2 program
+INFO  16:42:38,434 - #45 test1
+INFO  16:42:38,434 - #3 const
+INFO  16:42:38,437 - #45 int
+INFO  16:42:38,437 - #45 i
+INFO  16:42:38,438 - #14 =
+INFO  16:42:38,438 - #46 5
+INFO  16:42:38,438 - #17 ;
+INFO  16:42:38,442 - #45 char
+INFO  16:42:38,442 - #45 c
+INFO  16:42:38,442 - #14 =
+ERROR 16:42:38,443 - 
+Sintaksna greska na liniji 5
+INFO  16:42:38,443 - #48 a
+INFO  16:42:38,443 - #17 ;
+INFO  16:42:38,443 - #24 {
+INFO  16:42:38,445 - #45 int
+INFO  16:42:38,445 - #45 main
+ERROR 16:42:38,445 - Oporavak od greske u globalnoj promenljivoj. Linija 8
+INFO  16:42:38,449 - #20 (
+INFO  16:42:38,450 - #21 )
+INFO  16:42:38,452 - #24 {
+INFO  16:42:38,455 - #5 print
+INFO  16:42:38,457 - #20 (
+INFO  16:42:38,457 - #45 c
+INFO  16:42:38,457 - #21 )
+INFO  16:42:38,459 - #17 ;
+INFO  16:42:38,460 - #25 }
+INFO  16:42:38,460 - #25 }
+INFO  16:42:38,464 - Program(
+  ProgramName(
+   test1
+  ) [ProgramName]
+  ConVarV(
+    ConVarC(
+      ConVarE(
+      ) [ConVarE]
+      ConC(
+        ConCC(
+          Type(
+           int
+          ) [Type]
+         i
+          NumCharBoolN(
+           5
+          ) [NumCharBoolN]
+        ) [ConCC]
+        ConEndE(
+        ) [ConEndE]
+      ) [ConC]
+    ) [ConVarC]
+    Var(
+      VarErrG1(
+      ) [VarErrG1]
+      VarEndE(
+      ) [VarEndE]
+    ) [Var]
+  ) [ConVarV]
+  MethodDeclR(
+    MethodDeclE(
+    ) [MethodDeclE]
+    MethodDecl(
+      MethodSignature(
+        MethodSignatureT(
+          Type(
+           int
+          ) [Type]
+         main
+        ) [MethodSignatureT]
+        FormParsMSE(
+        ) [FormParsMSE]
+      ) [MethodSignature]
+      VarMDE(
+      ) [VarMDE]
+      StatementMDR(
+        StatementMDE(
+        ) [StatementMDE]
+        StatementPrint1(
+          Expr1(
+            AddopTermT(
+              Term(
+                MulopFactorF(
+                  FactorE(
+                    FactorDes(
+                      DesignatorV(
+                       c
+                      ) [DesignatorV]
+                    ) [FactorDes]
+                  ) [FactorE]
+                ) [MulopFactorF]
+              ) [Term]
+            ) [AddopTermT]
+          ) [Expr1]
+        ) [StatementPrint1]
+      ) [StatementMDR]
+    ) [MethodDecl]
+  ) [MethodDeclR]
+) [Program]
+INFO  16:42:38,464 - =====================================================================
+ERROR 16:42:38,484 - Ne postoji promenljiva: c na liniji 8
+ERROR 16:42:38,485 - Izraz nije odgovaarajuceg tipa za print operaciju  na liniji 8
+ERROR 16:42:38,485 - Metoda main nema return iskaz na liniji 7
+ERROR 16:42:38,485 - Neadekvatna main metoda na liniji 1
+INFO  16:42:38,485 - =====================================================================
+INFO  16:42:38,486 - Generisanje NIJE uspesno zavrseno

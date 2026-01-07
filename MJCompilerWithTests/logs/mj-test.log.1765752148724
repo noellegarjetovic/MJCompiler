@@ -1,0 +1,223 @@
+INFO  23:41:19,493 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJCompilerWithTest\MJCompilerWithTests\test\program.mj
+INFO  23:41:19,577 - #2 program
+INFO  23:41:19,578 - #45 p
+INFO  23:41:19,578 - #45 int
+INFO  23:41:19,580 - #45 counter
+INFO  23:41:19,581 - #17 ;
+INFO  23:41:19,582 - #24 {
+INFO  23:41:19,583 - #45 int
+INFO  23:41:19,583 - #45 f
+INFO  23:41:19,583 - #20 (
+INFO  23:41:19,583 - #21 )
+INFO  23:41:19,584 - #24 {
+INFO  23:41:19,585 - #29 return
+INFO  23:41:19,587 - #46 0
+INFO  23:41:19,587 - #17 ;
+INFO  23:41:19,590 - #25 }
+INFO  23:41:19,590 - #7 void
+INFO  23:41:19,591 - #45 main
+INFO  23:41:19,591 - #20 (
+INFO  23:41:19,591 - #21 )
+INFO  23:41:19,591 - #24 {
+INFO  23:41:19,598 - #28 if
+INFO  23:41:19,598 - #20 (
+INFO  23:41:19,599 - #46 1
+INFO  23:41:19,599 - #35 !=
+INFO  23:41:19,599 - #46 1
+INFO  23:41:19,601 - #41 ||
+INFO  23:41:19,602 - #45 f
+INFO  23:41:19,602 - #20 (
+INFO  23:41:19,604 - #21 )
+INFO  23:41:19,605 - #34 ==
+INFO  23:41:19,605 - #46 1
+INFO  23:41:19,606 - #21 )
+INFO  23:41:19,607 - #24 {
+INFO  23:41:19,607 - #5 print
+INFO  23:41:19,607 - #20 (
+INFO  23:41:19,607 - #46 1
+INFO  23:41:19,607 - #21 )
+INFO  23:41:19,608 - #17 ;
+INFO  23:41:19,608 - #25 }
+INFO  23:41:19,608 - #25 }
+INFO  23:41:19,610 - #25 }
+INFO  23:41:19,611 - Program(
+  ProgramName(
+   p
+  ) [ProgramName]
+  ConVarV(
+    ConVarE(
+    ) [ConVarE]
+    Var(
+      VarG1V(
+        Type(
+         int
+        ) [Type]
+       counter
+      ) [VarG1V]
+      VarEndE(
+      ) [VarEndE]
+    ) [Var]
+  ) [ConVarV]
+  MethodDeclR(
+    MethodDeclR(
+      MethodDeclE(
+      ) [MethodDeclE]
+      MethodDecl(
+        MethodSignature(
+          MethodSignatureT(
+            Type(
+             int
+            ) [Type]
+           f
+          ) [MethodSignatureT]
+          FormParsMSE(
+          ) [FormParsMSE]
+        ) [MethodSignature]
+        VarMDE(
+        ) [VarMDE]
+        StatementMDR(
+          StatementMDE(
+          ) [StatementMDE]
+          StatementReturnExpr(
+            Expr1(
+              AddopTermT(
+                Term(
+                  MulopFactorF(
+                    FactorE(
+                      FactorNum(
+                       0
+                      ) [FactorNum]
+                    ) [FactorE]
+                  ) [MulopFactorF]
+                ) [Term]
+              ) [AddopTermT]
+            ) [Expr1]
+          ) [StatementReturnExpr]
+        ) [StatementMDR]
+      ) [MethodDecl]
+    ) [MethodDeclR]
+    MethodDecl(
+      MethodSignature(
+        MethodSignatureV(
+         main
+        ) [MethodSignatureV]
+        FormParsMSE(
+        ) [FormParsMSE]
+      ) [MethodSignature]
+      VarMDE(
+      ) [VarMDE]
+      StatementMDR(
+        StatementMDE(
+        ) [StatementMDE]
+        StatementIfElse(
+          Condition(
+            ConditionEndR(
+              ConditionEndE(
+                CondTerm(
+                  CondTermEndE(
+                    CondFactR(
+                      Expr1(
+                        AddopTermT(
+                          Term(
+                            MulopFactorF(
+                              FactorE(
+                                FactorNum(
+                                 1
+                                ) [FactorNum]
+                              ) [FactorE]
+                            ) [MulopFactorF]
+                          ) [Term]
+                        ) [AddopTermT]
+                      ) [Expr1]
+                      RelopNE(
+                      ) [RelopNE]
+                      Expr1(
+                        AddopTermT(
+                          Term(
+                            MulopFactorF(
+                              FactorE(
+                                FactorNum(
+                                 1
+                                ) [FactorNum]
+                              ) [FactorE]
+                            ) [MulopFactorF]
+                          ) [Term]
+                        ) [AddopTermT]
+                      ) [Expr1]
+                    ) [CondFactR]
+                  ) [CondTermEndE]
+                ) [CondTerm]
+              ) [ConditionEndE]
+              CondTerm(
+                CondTermEndE(
+                  CondFactR(
+                    Expr1(
+                      AddopTermT(
+                        Term(
+                          MulopFactorF(
+                            FactorE(
+                              FactorMeth(
+                                FunctionName(
+                                  DesignatorV(
+                                   f
+                                  ) [DesignatorV]
+                                ) [FunctionName]
+                                ActParsDSE(
+                                ) [ActParsDSE]
+                              ) [FactorMeth]
+                            ) [FactorE]
+                          ) [MulopFactorF]
+                        ) [Term]
+                      ) [AddopTermT]
+                    ) [Expr1]
+                    RelopEQ(
+                    ) [RelopEQ]
+                    Expr1(
+                      AddopTermT(
+                        Term(
+                          MulopFactorF(
+                            FactorE(
+                              FactorNum(
+                               1
+                              ) [FactorNum]
+                            ) [FactorE]
+                          ) [MulopFactorF]
+                        ) [Term]
+                      ) [AddopTermT]
+                    ) [Expr1]
+                  ) [CondFactR]
+                ) [CondTermEndE]
+              ) [CondTerm]
+            ) [ConditionEndR]
+          ) [Condition]
+          StatementBrace(
+            StatementMDR(
+              StatementMDE(
+              ) [StatementMDE]
+              StatementPrint1(
+                Expr1(
+                  AddopTermT(
+                    Term(
+                      MulopFactorF(
+                        FactorE(
+                          FactorNum(
+                           1
+                          ) [FactorNum]
+                        ) [FactorE]
+                      ) [MulopFactorF]
+                    ) [Term]
+                  ) [AddopTermT]
+                ) [Expr1]
+              ) [StatementPrint1]
+            ) [StatementMDR]
+          ) [StatementBrace]
+          ElseStE(
+          ) [ElseStE]
+        ) [StatementIfElse]
+      ) [StatementMDR]
+    ) [MethodDecl]
+  ) [MethodDeclR]
+) [Program]
+INFO  23:41:19,612 - =====================================================================
+INFO  23:41:19,623 - =====================================================================
+INFO  23:41:19,629 - Generisanje uspesno zavrseno

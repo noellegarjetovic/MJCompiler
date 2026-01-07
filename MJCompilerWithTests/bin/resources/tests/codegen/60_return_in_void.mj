@@ -1,0 +1,16 @@
+program TestVoidReturn
+
+{
+    void ispisi(int broj) {
+        if (broj > 10) {
+            print(99);
+            return; 
+        }
+        print(broj);
+    }
+ 
+    
+    void main() int i; {
+        ispisi(i);
+    }
+}

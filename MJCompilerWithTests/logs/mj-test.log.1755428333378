@@ -1,0 +1,160 @@
+INFO  12:58:23,949 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJProject\test\program.mj
+INFO  12:58:23,996 - #2 program
+INFO  12:58:23,996 - #26 test301
+INFO  12:58:23,996 - #3 const
+INFO  12:58:23,999 - #26 int
+INFO  12:58:23,999 - #26 pi
+INFO  12:58:24,000 - #14 =
+INFO  12:58:24,000 - #27 3
+INFO  12:58:24,000 - #17 ;
+INFO  12:58:24,003 - #26 int
+INFO  12:58:24,005 - #26 x
+INFO  12:58:24,006 - #18 ,
+INFO  12:58:24,006 - #26 y
+INFO  12:58:24,006 - #22 [
+INFO  12:58:24,007 - #23 ]
+INFO  12:58:24,007 - #17 ;
+INFO  12:58:24,007 - #26 char
+INFO  12:58:24,009 - #26 p
+INFO  12:58:24,009 - #17 ;
+INFO  12:58:24,009 - #24 {
+INFO  12:58:24,009 - #7 void
+INFO  12:58:24,009 - #26 main
+INFO  12:58:24,010 - #20 (
+INFO  12:58:24,010 - #21 )
+INFO  12:58:24,011 - #26 int
+INFO  12:58:24,013 - #26 a
+INFO  12:58:24,013 - #18 ,
+INFO  12:58:24,015 - #26 b
+INFO  12:58:24,015 - #18 ,
+INFO  12:58:24,015 - #26 y
+INFO  12:58:24,015 - #22 [
+INFO  12:58:24,015 - #23 ]
+INFO  12:58:24,015 - #17 ;
+INFO  12:58:24,015 - #26 char
+INFO  12:58:24,016 - #26 carr
+INFO  12:58:24,017 - #22 [
+INFO  12:58:24,017 - #23 ]
+INFO  12:58:24,017 - #17 ;
+INFO  12:58:24,017 - #24 {
+INFO  12:58:24,017 - #5 print
+INFO  12:58:24,018 - #20 (
+INFO  12:58:24,018 - #29 p
+INFO  12:58:24,018 - #21 )
+INFO  12:58:24,022 - #17 ;
+INFO  12:58:24,022 - #25 }
+INFO  12:58:24,022 - #25 }
+INFO  12:58:24,028 - Program(
+  ProgramI(
+   test301
+  ) [ProgramI]
+  ConVarV(
+    ConVarV(
+      ConVarC(
+        ConVarE(
+        ) [ConVarE]
+        ConC(
+          ConCC(
+            Type(
+             int
+            ) [Type]
+           pi
+            NumCharBoolN(
+             3
+            ) [NumCharBoolN]
+          ) [ConCC]
+          ConEndE(
+          ) [ConEndE]
+        ) [ConC]
+      ) [ConVarC]
+      Var(
+        VarG1V(
+          Type(
+           int
+          ) [Type]
+         x
+        ) [VarG1V]
+        VarEndR(
+          VarEndE(
+          ) [VarEndE]
+          VarAG(
+           y
+          ) [VarAG]
+        ) [VarEndR]
+      ) [Var]
+    ) [ConVarV]
+    Var(
+      VarG1V(
+        Type(
+         char
+        ) [Type]
+       p
+      ) [VarG1V]
+      VarEndE(
+      ) [VarEndE]
+    ) [Var]
+  ) [ConVarV]
+  MethodDecl(
+    MethodSignature(
+     main
+    ) [MethodSignature]
+    VarMDR(
+      VarMDR(
+        VarMDE(
+        ) [VarMDE]
+        VarL(
+          Type(
+           int
+          ) [Type]
+          VarVL(
+           a
+          ) [VarVL]
+          VarEndRL(
+            VarEndRL(
+              VarEndEL(
+              ) [VarEndEL]
+              VarVL(
+               b
+              ) [VarVL]
+            ) [VarEndRL]
+            VarAL(
+             y
+            ) [VarAL]
+          ) [VarEndRL]
+        ) [VarL]
+      ) [VarMDR]
+      VarL(
+        Type(
+         char
+        ) [Type]
+        VarAL(
+         carr
+        ) [VarAL]
+        VarEndEL(
+        ) [VarEndEL]
+      ) [VarL]
+    ) [VarMDR]
+    StatementMDR(
+      StatementMDE(
+      ) [StatementMDE]
+      StatementPrint1(
+        Expr(
+          AddopTermT(
+            Term(
+              MulopFactorF(
+                FactorE(
+                  FactorChar(
+                   p
+                  ) [FactorChar]
+                ) [FactorE]
+              ) [MulopFactorF]
+            ) [Term]
+          ) [AddopTermT]
+        ) [Expr]
+      ) [StatementPrint1]
+    ) [StatementMDR]
+  ) [MethodDecl]
+) [Program]
+INFO  12:58:24,028 - =====================================================================
+INFO  12:58:24,041 - =====================================================================
+INFO  12:58:24,049 - Generisanje uspesno zavrseno

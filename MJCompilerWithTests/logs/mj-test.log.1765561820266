@@ -1,0 +1,89 @@
+INFO  20:55:11,141 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJCompilerC\test\program.mj
+INFO  20:55:11,189 - #2 program
+INFO  20:55:11,189 - #45 p
+INFO  20:55:11,189 - #45 int
+INFO  20:55:11,190 - #45 x
+INFO  20:55:11,191 - #22 [
+INFO  20:55:11,191 - #23 ]
+INFO  20:55:11,191 - #17 ;
+INFO  20:55:11,192 - #24 {
+INFO  20:55:11,192 - #7 void
+INFO  20:55:11,193 - #45 main
+INFO  20:55:11,193 - #20 (
+INFO  20:55:11,193 - #21 )
+INFO  20:55:11,193 - #24 {
+INFO  20:55:11,195 - #45 x
+INFO  20:55:11,195 - #19 .
+INFO  20:55:11,195 - #45 something
+INFO  20:55:11,195 - #14 =
+INFO  20:55:11,195 - #46 5
+INFO  20:55:11,197 - #17 ;
+INFO  20:55:11,198 - #25 }
+INFO  20:55:11,198 - #25 }
+INFO  20:55:11,200 - Program(
+  ProgramName(
+   p
+  ) [ProgramName]
+  ConVarV(
+    ConVarE(
+    ) [ConVarE]
+    Var(
+      VarG1A(
+        Type(
+         int
+        ) [Type]
+       x
+      ) [VarG1A]
+      VarEndE(
+      ) [VarEndE]
+    ) [Var]
+  ) [ConVarV]
+  MethodDeclR(
+    MethodDeclE(
+    ) [MethodDeclE]
+    MethodDecl(
+      MethodSignature(
+        MethodSignatureV(
+         main
+        ) [MethodSignatureV]
+        FormParsMSE(
+        ) [FormParsMSE]
+      ) [MethodSignature]
+      VarMDE(
+      ) [VarMDE]
+      StatementMDR(
+        StatementMDE(
+        ) [StatementMDE]
+        StatementDS(
+          DesignatorStAAE(
+            DesignatorDot(
+              DesignatorV(
+               x
+              ) [DesignatorV]
+             something
+            ) [DesignatorDot]
+            Assignop(
+            ) [Assignop]
+            DesignatorStA(
+              Expr1(
+                AddopTermT(
+                  Term(
+                    MulopFactorF(
+                      FactorE(
+                        FactorNum(
+                         5
+                        ) [FactorNum]
+                      ) [FactorE]
+                    ) [MulopFactorF]
+                  ) [Term]
+                ) [AddopTermT]
+              ) [Expr1]
+            ) [DesignatorStA]
+          ) [DesignatorStAAE]
+        ) [StatementDS]
+      ) [StatementMDR]
+    ) [MethodDecl]
+  ) [MethodDeclR]
+) [Program]
+INFO  20:55:11,201 - =====================================================================
+ERROR 20:55:11,207 - Ne predstavlja referencu na klasu: x na liniji 5

@@ -1,0 +1,99 @@
+INFO  13:51:08,199 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJProject\test\program.mj
+INFO  13:51:08,247 - #2 program
+INFO  13:51:08,247 - #26 test301
+INFO  13:51:08,247 - #3 const
+INFO  13:51:08,249 - #26 int
+INFO  13:51:08,249 - #26 pi
+INFO  13:51:08,250 - #14 =
+INFO  13:51:08,251 - #27 3
+INFO  13:51:08,251 - #17 ;
+INFO  13:51:08,253 - #26 int
+INFO  13:51:08,254 - #26 x
+INFO  13:51:08,254 - #18 ,
+INFO  13:51:08,256 - #26 y
+INFO  13:51:08,256 - #22 [
+INFO  13:51:08,257 - #23 ]
+INFO  13:51:08,257 - #17 ;
+INFO  13:51:08,257 - #24 {
+INFO  13:51:08,258 - #7 void
+INFO  13:51:08,258 - #26 main
+INFO  13:51:08,258 - #20 (
+INFO  13:51:08,258 - #21 )
+INFO  13:51:08,259 - #24 {
+INFO  13:51:08,262 - #5 print
+INFO  13:51:08,262 - #20 (
+INFO  13:51:08,263 - #27 1
+INFO  13:51:08,263 - #21 )
+INFO  13:51:08,267 - #17 ;
+INFO  13:51:08,267 - #25 }
+INFO  13:51:08,267 - #25 }
+INFO  13:51:08,270 - Program(
+  ProgramI(
+   test301
+  ) [ProgramI]
+  ConVarV(
+    ConVarC(
+      ConVarE(
+      ) [ConVarE]
+      ConC(
+        ConCC(
+          Type(
+           int
+          ) [Type]
+         pi
+          NumCharBoolN(
+           3
+          ) [NumCharBoolN]
+        ) [ConCC]
+        ConEndE(
+        ) [ConEndE]
+      ) [ConC]
+    ) [ConVarC]
+    Var(
+      VarG1V(
+        Type(
+         int
+        ) [Type]
+       x
+      ) [VarG1V]
+      VarEndR(
+        VarEndE(
+        ) [VarEndE]
+        VarAG(
+         y
+        ) [VarAG]
+      ) [VarEndR]
+    ) [Var]
+  ) [ConVarV]
+  MethodDecl(
+    MethodSignature(
+     main
+    ) [MethodSignature]
+    VarMDE(
+    ) [VarMDE]
+    StatementMDR(
+      StatementMDE(
+      ) [StatementMDE]
+      StatementPrint(
+        Expr(
+          AddopTermT(
+            Term(
+              MulopFactorF(
+                FactorE(
+                  FactorNum(
+                   1
+                  ) [FactorNum]
+                ) [FactorE]
+              ) [MulopFactorF]
+            ) [Term]
+          ) [AddopTermT]
+        ) [Expr]
+        NumSPE(
+        ) [NumSPE]
+      ) [StatementPrint]
+    ) [StatementMDR]
+  ) [MethodDecl]
+) [Program]
+INFO  13:51:08,270 - =====================================================================
+INFO  13:51:08,281 - =====================================================================
+INFO  13:51:08,288 - Generisanje uspesno zavrseno

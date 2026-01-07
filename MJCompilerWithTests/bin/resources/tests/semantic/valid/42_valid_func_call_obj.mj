@@ -1,0 +1,12 @@
+program p 
+class Calculator {{
+    int add(int a, int b) {
+        return a + b;
+    }}
+}
+{
+    void main() Calculator calc;int sum;{ 
+        calc = new Calculator();
+        sum = calc.add(5, 3);
+    }
+}

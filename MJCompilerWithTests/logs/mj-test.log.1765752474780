@@ -1,0 +1,218 @@
+INFO  23:46:34,583 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJCompilerWithTest\MJCompilerWithTests\test\program.mj
+INFO  23:46:34,657 - #2 program
+INFO  23:46:34,658 - #45 p
+INFO  23:46:34,658 - #45 int
+INFO  23:46:34,659 - #45 i
+INFO  23:46:34,660 - #17 ;
+INFO  23:46:34,661 - #24 {
+INFO  23:46:34,661 - #7 void
+INFO  23:46:34,663 - #45 main
+INFO  23:46:34,663 - #20 (
+INFO  23:46:34,663 - #21 )
+INFO  23:46:34,664 - #24 {
+INFO  23:46:34,665 - #45 i
+INFO  23:46:34,665 - #14 =
+INFO  23:46:34,666 - #46 0
+INFO  23:46:34,667 - #17 ;
+INFO  23:46:34,668 - #31 do
+INFO  23:46:34,668 - #24 {
+INFO  23:46:34,671 - #5 print
+INFO  23:46:34,671 - #20 (
+INFO  23:46:34,671 - #45 i
+INFO  23:46:34,671 - #21 )
+INFO  23:46:34,672 - #17 ;
+INFO  23:46:34,672 - #45 i
+INFO  23:46:34,672 - #14 =
+INFO  23:46:34,672 - #45 i
+INFO  23:46:34,672 - #9 +
+INFO  23:46:34,672 - #46 1
+INFO  23:46:34,673 - #17 ;
+INFO  23:46:34,674 - #25 }
+INFO  23:46:34,674 - #32 while
+INFO  23:46:34,674 - #20 (
+INFO  23:46:34,675 - #45 i
+INFO  23:46:34,675 - #38 <
+INFO  23:46:34,675 - #46 3
+INFO  23:46:34,678 - #21 )
+INFO  23:46:34,680 - #17 ;
+INFO  23:46:34,680 - #25 }
+INFO  23:46:34,682 - #25 }
+INFO  23:46:34,686 - Program(
+  ProgramName(
+   p
+  ) [ProgramName]
+  ConVarV(
+    ConVarE(
+    ) [ConVarE]
+    Var(
+      VarG1V(
+        Type(
+         int
+        ) [Type]
+       i
+      ) [VarG1V]
+      VarEndE(
+      ) [VarEndE]
+    ) [Var]
+  ) [ConVarV]
+  MethodDeclR(
+    MethodDeclE(
+    ) [MethodDeclE]
+    MethodDecl(
+      MethodSignature(
+        MethodSignatureV(
+         main
+        ) [MethodSignatureV]
+        FormParsMSE(
+        ) [FormParsMSE]
+      ) [MethodSignature]
+      VarMDE(
+      ) [VarMDE]
+      StatementMDR(
+        StatementMDR(
+          StatementMDE(
+          ) [StatementMDE]
+          StatementDS(
+            DesignatorStAAE(
+              DesignatorV(
+               i
+              ) [DesignatorV]
+              Assignop(
+              ) [Assignop]
+              DesignatorStA(
+                Expr1(
+                  AddopTermT(
+                    Term(
+                      MulopFactorF(
+                        FactorE(
+                          FactorNum(
+                           0
+                          ) [FactorNum]
+                        ) [FactorE]
+                      ) [MulopFactorF]
+                    ) [Term]
+                  ) [AddopTermT]
+                ) [Expr1]
+              ) [DesignatorStA]
+            ) [DesignatorStAAE]
+          ) [StatementDS]
+        ) [StatementMDR]
+        StatementDoWhileCon(
+          DoSt(
+          ) [DoSt]
+          StatementBrace(
+            StatementMDR(
+              StatementMDR(
+                StatementMDE(
+                ) [StatementMDE]
+                StatementPrint1(
+                  Expr1(
+                    AddopTermT(
+                      Term(
+                        MulopFactorF(
+                          FactorE(
+                            FactorDes(
+                              DesignatorV(
+                               i
+                              ) [DesignatorV]
+                            ) [FactorDes]
+                          ) [FactorE]
+                        ) [MulopFactorF]
+                      ) [Term]
+                    ) [AddopTermT]
+                  ) [Expr1]
+                ) [StatementPrint1]
+              ) [StatementMDR]
+              StatementDS(
+                DesignatorStAAE(
+                  DesignatorV(
+                   i
+                  ) [DesignatorV]
+                  Assignop(
+                  ) [Assignop]
+                  DesignatorStA(
+                    Expr1(
+                      AddopTermR(
+                        AddopTermT(
+                          Term(
+                            MulopFactorF(
+                              FactorE(
+                                FactorDes(
+                                  DesignatorV(
+                                   i
+                                  ) [DesignatorV]
+                                ) [FactorDes]
+                              ) [FactorE]
+                            ) [MulopFactorF]
+                          ) [Term]
+                        ) [AddopTermT]
+                        AddopP(
+                        ) [AddopP]
+                        Term(
+                          MulopFactorF(
+                            FactorE(
+                              FactorNum(
+                               1
+                              ) [FactorNum]
+                            ) [FactorE]
+                          ) [MulopFactorF]
+                        ) [Term]
+                      ) [AddopTermR]
+                    ) [Expr1]
+                  ) [DesignatorStA]
+                ) [DesignatorStAAE]
+              ) [StatementDS]
+            ) [StatementMDR]
+          ) [StatementBrace]
+          While(
+          ) [While]
+          DoWhileC(
+            Condition(
+              ConditionEndE(
+                CondTerm(
+                  CondTermEndE(
+                    CondFactR(
+                      Expr1(
+                        AddopTermT(
+                          Term(
+                            MulopFactorF(
+                              FactorE(
+                                FactorDes(
+                                  DesignatorV(
+                                   i
+                                  ) [DesignatorV]
+                                ) [FactorDes]
+                              ) [FactorE]
+                            ) [MulopFactorF]
+                          ) [Term]
+                        ) [AddopTermT]
+                      ) [Expr1]
+                      RelopLT(
+                      ) [RelopLT]
+                      Expr1(
+                        AddopTermT(
+                          Term(
+                            MulopFactorF(
+                              FactorE(
+                                FactorNum(
+                                 3
+                                ) [FactorNum]
+                              ) [FactorE]
+                            ) [MulopFactorF]
+                          ) [Term]
+                        ) [AddopTermT]
+                      ) [Expr1]
+                    ) [CondFactR]
+                  ) [CondTermEndE]
+                ) [CondTerm]
+              ) [ConditionEndE]
+            ) [Condition]
+          ) [DoWhileC]
+        ) [StatementDoWhileCon]
+      ) [StatementMDR]
+    ) [MethodDecl]
+  ) [MethodDeclR]
+) [Program]
+INFO  23:46:34,686 - =====================================================================
+INFO  23:46:34,702 - =====================================================================
+INFO  23:46:34,710 - Generisanje uspesno zavrseno

@@ -1,0 +1,8 @@
+program test
+int result, x;
+{
+	int f(int x){return x;}
+    void main() { 
+        result = f map x; 
+    }
+}

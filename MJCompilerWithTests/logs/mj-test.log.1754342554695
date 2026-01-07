@@ -1,0 +1,111 @@
+INFO  23:22:20,947 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJProject\test\program.mj
+INFO  23:22:20,990 - #2 program
+INFO  23:22:20,990 - #26 test301
+INFO  23:22:20,990 - #3 const
+INFO  23:22:20,992 - #26 int
+INFO  23:22:20,993 - #26 nula
+INFO  23:22:20,994 - #14 =
+INFO  23:22:20,994 - #27 6
+INFO  23:22:20,994 - #17 ;
+INFO  23:22:20,995 - #26 int
+INFO  23:22:20,997 - #26 nina
+INFO  23:22:20,997 - #18 ,
+INFO  23:22:20,999 - #26 petar
+INFO  23:22:20,999 - #22 [
+INFO  23:22:20,999 - #23 ]
+INFO  23:22:20,999 - #18 ,
+INFO  23:22:21,000 - #26 janko
+INFO  23:22:21,000 - #17 ;
+INFO  23:22:21,000 - #26 char
+INFO  23:22:21,001 - #26 bosko
+INFO  23:22:21,001 - #17 ;
+INFO  23:22:21,001 - #24 {
+INFO  23:22:21,008 - #7 void
+INFO  23:22:21,008 - #26 main
+INFO  23:22:21,008 - #20 (
+INFO  23:22:21,010 - #21 )
+INFO  23:22:21,010 - #26 int
+INFO  23:22:21,012 - #26 a
+INFO  23:22:21,012 - #17 ;
+INFO  23:22:21,012 - #24 {
+INFO  23:22:21,013 - #25 }
+INFO  23:22:21,014 - #25 }
+INFO  23:22:21,017 - Program(
+  ProgramI(
+   test301
+  ) [ProgramI]
+  ConVarV(
+    ConVarV(
+      ConVarC(
+        ConVarE(
+        ) [ConVarE]
+        ConC(
+          Type(
+           int
+          ) [Type]
+         nula
+          NumCharBoolN(
+           6
+          ) [NumCharBoolN]
+          ConEndE(
+          ) [ConEndE]
+        ) [ConC]
+      ) [ConVarC]
+      Var(
+        Type(
+         int
+        ) [Type]
+        VarV(
+         nina
+        ) [VarV]
+        VarEndR(
+          VarEndR(
+            VarEndE(
+            ) [VarEndE]
+            VarA(
+             petar
+            ) [VarA]
+          ) [VarEndR]
+          VarV(
+           janko
+          ) [VarV]
+        ) [VarEndR]
+      ) [Var]
+    ) [ConVarV]
+    Var(
+      Type(
+       char
+      ) [Type]
+      VarV(
+       bosko
+      ) [VarV]
+      VarEndE(
+      ) [VarEndE]
+    ) [Var]
+  ) [ConVarV]
+  MethodDecl(
+    MethodSignature(
+     main
+    ) [MethodSignature]
+    VarMDR(
+      VarMDE(
+      ) [VarMDE]
+      Var(
+        Type(
+         int
+        ) [Type]
+        VarV(
+         a
+        ) [VarV]
+        VarEndE(
+        ) [VarEndE]
+      ) [Var]
+    ) [VarMDR]
+    StatementMDE(
+    ) [StatementMDE]
+  ) [MethodDecl]
+) [Program]
+INFO  23:22:21,017 - =====================================================================
+ERROR 23:22:21,027 - Vec definisana promenljiva: petar na liniji 6
+INFO  23:22:21,027 - =====================================================================
+INFO  23:22:21,028 - Parsiranje NIJE uspesno zavrsseno

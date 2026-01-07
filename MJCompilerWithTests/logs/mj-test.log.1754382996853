@@ -1,0 +1,130 @@
+INFO  10:34:47,878 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJProject\test\program.mj
+INFO  10:34:47,899 - #2 program
+INFO  10:34:47,899 - #26 test
+INFO  10:34:47,899 - #3 const
+INFO  10:34:47,900 - #26 int
+INFO  10:34:47,900 - #26 k
+INFO  10:34:47,900 - #14 =
+INFO  10:34:47,901 - #27 5
+INFO  10:34:47,901 - #17 ;
+INFO  10:34:47,901 - #26 int
+INFO  10:34:47,902 - #26 x
+INFO  10:34:47,902 - #18 ,
+INFO  10:34:47,902 - #26 y
+INFO  10:34:47,903 - #17 ;
+INFO  10:34:47,903 - #26 int
+INFO  10:34:47,903 - #26 x
+INFO  10:34:47,903 - #18 ,
+INFO  10:34:47,903 - #27 123
+ERROR 10:34:47,903 - 
+Sintaksna greska na liniji 4
+INFO  10:34:47,904 - #17 ;
+INFO  10:34:47,904 - #24 {
+INFO  10:34:47,904 - #7 void
+INFO  10:34:47,905 - #26 main
+ERROR 10:34:47,905 - Oporavak od greske u globalnoj promenljivoj. Linija 4
+INFO  10:34:47,906 - #20 (
+INFO  10:34:47,906 - #21 )
+INFO  10:34:47,906 - #26 int
+INFO  10:34:47,907 - #26 c
+INFO  10:34:47,907 - #22 [
+INFO  10:34:47,907 - #23 ]
+INFO  10:34:47,907 - #17 ;
+INFO  10:34:47,908 - #26 char
+INFO  10:34:47,908 - #26 k
+INFO  10:34:47,908 - #17 ;
+INFO  10:34:47,908 - #24 {
+INFO  10:34:47,908 - #25 }
+INFO  10:34:47,909 - #25 }
+INFO  10:34:47,910 - Program(
+  ProgramI(
+   test
+  ) [ProgramI]
+  ConVarV(
+    ConVarV(
+      ConVarC(
+        ConVarE(
+        ) [ConVarE]
+        ConC(
+          ConCC(
+            Type(
+             int
+            ) [Type]
+           k
+            NumCharBoolN(
+             5
+            ) [NumCharBoolN]
+          ) [ConCC]
+          ConEndE(
+          ) [ConEndE]
+        ) [ConC]
+      ) [ConVarC]
+      Var(
+        Type(
+         int
+        ) [Type]
+        VarVG(
+         x
+        ) [VarVG]
+        VarEndR(
+          VarEndE(
+          ) [VarEndE]
+          VarVG(
+           y
+          ) [VarVG]
+        ) [VarEndR]
+      ) [Var]
+    ) [ConVarV]
+    Var(
+      Type(
+       int
+      ) [Type]
+      VarVG(
+       x
+      ) [VarVG]
+      VarEndR(
+        VarEndE(
+        ) [VarEndE]
+        VarErr(
+        ) [VarErr]
+      ) [VarEndR]
+    ) [Var]
+  ) [ConVarV]
+  MethodDecl(
+    MethodSignature(
+     main
+    ) [MethodSignature]
+    VarMDR(
+      VarMDR(
+        VarMDE(
+        ) [VarMDE]
+        VarL(
+          Type(
+           int
+          ) [Type]
+          VarAL(
+           c
+          ) [VarAL]
+          VarEndEL(
+          ) [VarEndEL]
+        ) [VarL]
+      ) [VarMDR]
+      VarL(
+        Type(
+         char
+        ) [Type]
+        VarVL(
+         k
+        ) [VarVL]
+        VarEndEL(
+        ) [VarEndEL]
+      ) [VarL]
+    ) [VarMDR]
+    StatementMDE(
+    ) [StatementMDE]
+  ) [MethodDecl]
+) [Program]
+INFO  10:34:47,911 - =====================================================================
+ERROR 10:34:47,917 - Vec definisana promenljiva: x na liniji 4
+INFO  10:34:47,917 - =====================================================================
+INFO  10:34:47,918 - Parsiranje NIJE uspesno zavrsseno

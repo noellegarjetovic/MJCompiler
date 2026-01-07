@@ -1,0 +1,53 @@
+enter 1 2
+const_0
+store_1
+load_0
+load_1
+aload
+const_0
+jle 6 (=97)
+jmp 6 (=100)
+jmp 8 (=105)
+load_0
+load_1
+aload
+exit
+return
+load_1
+const_1
+add
+store_1
+load_1
+const_3
+jge 6 (=117)
+jmp 6 (=120)
+jmp 6 (=123)
+jmp -33 (=87)
+const_0
+exit
+return
+exit
+return
+enter 0 1
+const_3
+newarray 1
+store_0
+load_0
+const_0
+const_1
+neg
+astore
+load_0
+const_1
+const_5
+astore
+load_0
+const_2
+const_3
+astore
+load_0
+call -67 (=82)
+const_0
+print
+exit
+return

@@ -1,0 +1,68 @@
+INFO  21:03:40,107 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJCompilerC\test\program.mj
+INFO  21:03:40,164 - #2 program
+INFO  21:03:40,165 - #45 p
+INFO  21:03:40,165 - #44 interface
+INFO  21:03:40,166 - #45 I
+INFO  21:03:40,166 - #24 {
+INFO  21:03:40,167 - #7 void
+INFO  21:03:40,168 - #45 method
+INFO  21:03:40,168 - #20 (
+INFO  21:03:40,168 - #21 )
+INFO  21:03:40,169 - #17 ;
+INFO  21:03:40,170 - #25 }
+INFO  21:03:40,170 - #24 {
+INFO  21:03:40,172 - #7 void
+INFO  21:03:40,173 - #45 main
+INFO  21:03:40,173 - #20 (
+INFO  21:03:40,173 - #21 )
+INFO  21:03:40,173 - #24 {
+INFO  21:03:40,174 - #25 }
+INFO  21:03:40,175 - #25 }
+INFO  21:03:40,177 - Program(
+  ProgramName(
+   p
+  ) [ProgramName]
+  ConVarI(
+    ConVarE(
+    ) [ConVarE]
+    InterfaceDecl(
+      InterfaceName(
+       I
+      ) [InterfaceName]
+      MethodInterfaceSign(
+        MethodInterfaceE(
+        ) [MethodInterfaceE]
+        MethodSignature(
+          MethodSignatureV(
+           method
+          ) [MethodSignatureV]
+          FormParsMSE(
+          ) [FormParsMSE]
+        ) [MethodSignature]
+        CloseScope(
+        ) [CloseScope]
+      ) [MethodInterfaceSign]
+    ) [InterfaceDecl]
+  ) [ConVarI]
+  MethodDeclR(
+    MethodDeclE(
+    ) [MethodDeclE]
+    MethodDecl(
+      MethodSignature(
+        MethodSignatureV(
+         main
+        ) [MethodSignatureV]
+        FormParsMSE(
+        ) [FormParsMSE]
+      ) [MethodSignature]
+      VarMDE(
+      ) [VarMDE]
+      StatementMDE(
+      ) [StatementMDE]
+    ) [MethodDecl]
+  ) [MethodDeclR]
+) [Program]
+INFO  21:03:40,183 - =====================================================================
+ERROR 21:03:40,190 - Neadekvatna main metoda na liniji 1
+INFO  21:03:40,190 - =====================================================================
+INFO  21:03:40,191 - Generisanje NIJE uspesno zavrseno

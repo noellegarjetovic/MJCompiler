@@ -1,0 +1,250 @@
+INFO  16:09:01,250 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJProject\test\program.mj
+INFO  16:09:01,306 - #2 program
+INFO  16:09:01,307 - #26 semantic_errors_test
+INFO  16:09:01,307 - #3 const
+INFO  16:09:01,309 - #26 int
+INFO  16:09:01,309 - #26 five
+INFO  16:09:01,310 - #14 =
+INFO  16:09:01,310 - #27 5
+INFO  16:09:01,310 - #17 ;
+INFO  16:09:01,313 - #3 const
+INFO  16:09:01,315 - #26 char
+INFO  16:09:01,315 - #26 letter
+INFO  16:09:01,315 - #14 =
+INFO  16:09:01,315 - #29 a
+INFO  16:09:01,315 - #17 ;
+INFO  16:09:01,315 - #26 int
+INFO  16:09:01,315 - #26 arr
+INFO  16:09:01,316 - #22 [
+INFO  16:09:01,316 - #23 ]
+INFO  16:09:01,316 - #17 ;
+INFO  16:09:01,317 - #26 int
+INFO  16:09:01,318 - #26 num
+INFO  16:09:01,319 - #17 ;
+INFO  16:09:01,319 - #26 char
+INFO  16:09:01,319 - #26 ch
+INFO  16:09:01,319 - #17 ;
+INFO  16:09:01,319 - #26 bool
+INFO  16:09:01,319 - #26 flag
+INFO  16:09:01,319 - #17 ;
+INFO  16:09:01,319 - #26 set
+INFO  16:09:01,319 - #26 s1
+INFO  16:09:01,320 - #18 ,
+INFO  16:09:01,320 - #26 s2
+INFO  16:09:01,320 - #17 ;
+INFO  16:09:01,320 - #24 {
+INFO  16:09:01,320 - #7 void
+INFO  16:09:01,320 - #26 main
+INFO  16:09:01,320 - #20 (
+INFO  16:09:01,320 - #21 )
+INFO  16:09:01,320 - #24 {
+INFO  16:09:01,323 - #26 add
+INFO  16:09:01,325 - #20 (
+INFO  16:09:01,325 - #26 s1
+INFO  16:09:01,326 - #18 ,
+INFO  16:09:01,329 - #26 ord
+INFO  16:09:01,329 - #20 (
+INFO  16:09:01,329 - #29 p
+INFO  16:09:01,330 - #18 ,
+INFO  16:09:01,330 - #27 6
+INFO  16:09:01,330 - #21 )
+INFO  16:09:01,333 - #21 )
+INFO  16:09:01,333 - #17 ;
+INFO  16:09:01,333 - #25 }
+INFO  16:09:01,333 - #25 }
+INFO  16:09:01,336 - Program(
+  ProgramI(
+   semantic_errors_test
+  ) [ProgramI]
+  ConVarV(
+    ConVarV(
+      ConVarV(
+        ConVarV(
+          ConVarV(
+            ConVarC(
+              ConVarC(
+                ConVarE(
+                ) [ConVarE]
+                ConC(
+                  ConCC(
+                    Type(
+                     int
+                    ) [Type]
+                   five
+                    NumCharBoolN(
+                     5
+                    ) [NumCharBoolN]
+                  ) [ConCC]
+                  ConEndE(
+                  ) [ConEndE]
+                ) [ConC]
+              ) [ConVarC]
+              ConC(
+                ConCC(
+                  Type(
+                   char
+                  ) [Type]
+                 letter
+                  NumCharBoolC(
+                   a
+                  ) [NumCharBoolC]
+                ) [ConCC]
+                ConEndE(
+                ) [ConEndE]
+              ) [ConC]
+            ) [ConVarC]
+            Var(
+              VarG1A(
+                Type(
+                 int
+                ) [Type]
+               arr
+              ) [VarG1A]
+              VarEndE(
+              ) [VarEndE]
+            ) [Var]
+          ) [ConVarV]
+          Var(
+            VarG1V(
+              Type(
+               int
+              ) [Type]
+             num
+            ) [VarG1V]
+            VarEndE(
+            ) [VarEndE]
+          ) [Var]
+        ) [ConVarV]
+        Var(
+          VarG1V(
+            Type(
+             char
+            ) [Type]
+           ch
+          ) [VarG1V]
+          VarEndE(
+          ) [VarEndE]
+        ) [Var]
+      ) [ConVarV]
+      Var(
+        VarG1V(
+          Type(
+           bool
+          ) [Type]
+         flag
+        ) [VarG1V]
+        VarEndE(
+        ) [VarEndE]
+      ) [Var]
+    ) [ConVarV]
+    Var(
+      VarG1V(
+        Type(
+         set
+        ) [Type]
+       s1
+      ) [VarG1V]
+      VarEndR(
+        VarEndE(
+        ) [VarEndE]
+        VarVG(
+         s2
+        ) [VarVG]
+      ) [VarEndR]
+    ) [Var]
+  ) [ConVarV]
+  MethodDecl(
+    MethodSignature(
+     main
+    ) [MethodSignature]
+    VarMDE(
+    ) [VarMDE]
+    StatementMDR(
+      StatementMDE(
+      ) [StatementMDE]
+      StatementDS(
+        DesignatorStMeth(
+          DesignatorV(
+           add
+          ) [DesignatorV]
+          ActParsDSAP(
+            ActPars(
+              Expr(
+                AddopTermT(
+                  Term(
+                    MulopFactorF(
+                      FactorE(
+                        FactorDes(
+                          DesignatorV(
+                           s1
+                          ) [DesignatorV]
+                        ) [FactorDes]
+                      ) [FactorE]
+                    ) [MulopFactorF]
+                  ) [Term]
+                ) [AddopTermT]
+              ) [Expr]
+              ExprEndR(
+                ExprEndE(
+                ) [ExprEndE]
+                Expr(
+                  AddopTermT(
+                    Term(
+                      MulopFactorF(
+                        FactorE(
+                          FactorMeth(
+                            DesignatorV(
+                             ord
+                            ) [DesignatorV]
+                            ActParsDSAP(
+                              ActPars(
+                                Expr(
+                                  AddopTermT(
+                                    Term(
+                                      MulopFactorF(
+                                        FactorE(
+                                          FactorChar(
+                                           p
+                                          ) [FactorChar]
+                                        ) [FactorE]
+                                      ) [MulopFactorF]
+                                    ) [Term]
+                                  ) [AddopTermT]
+                                ) [Expr]
+                                ExprEndR(
+                                  ExprEndE(
+                                  ) [ExprEndE]
+                                  Expr(
+                                    AddopTermT(
+                                      Term(
+                                        MulopFactorF(
+                                          FactorE(
+                                            FactorNum(
+                                             6
+                                            ) [FactorNum]
+                                          ) [FactorE]
+                                        ) [MulopFactorF]
+                                      ) [Term]
+                                    ) [AddopTermT]
+                                  ) [Expr]
+                                ) [ExprEndR]
+                              ) [ActPars]
+                            ) [ActParsDSAP]
+                          ) [FactorMeth]
+                        ) [FactorE]
+                      ) [MulopFactorF]
+                    ) [Term]
+                  ) [AddopTermT]
+                ) [Expr]
+              ) [ExprEndR]
+            ) [ActPars]
+          ) [ActParsDSAP]
+        ) [DesignatorStMeth]
+      ) [StatementDS]
+    ) [StatementMDR]
+  ) [MethodDecl]
+) [Program]
+INFO  16:09:01,336 - =====================================================================
+ERROR 16:09:01,349 - Nije poslat tacan broj argumenata funkciji ord na liniji 14
+INFO  16:09:01,349 - =====================================================================
+INFO  16:09:01,349 - Parsiranje NIJE uspesno zavrseno

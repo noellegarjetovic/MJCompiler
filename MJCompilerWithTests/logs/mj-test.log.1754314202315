@@ -1,0 +1,236 @@
+INFO  14:49:46,600 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJProject\test\program.mj
+INFO  14:49:46,647 - #2 program
+INFO  14:49:46,647 - #26 test301
+INFO  14:49:46,647 - #3 const
+INFO  14:49:46,649 - #26 int
+INFO  14:49:46,649 - #26 nula
+INFO  14:49:46,650 - #14 =
+INFO  14:49:46,650 - #27 0
+INFO  14:49:46,651 - #17 ;
+INFO  14:49:46,652 - #3 const
+INFO  14:49:46,654 - #26 int
+INFO  14:49:46,654 - #26 jedan
+INFO  14:49:46,654 - #14 =
+INFO  14:49:46,654 - #27 1
+INFO  14:49:46,654 - #17 ;
+INFO  14:49:46,654 - #3 const
+INFO  14:49:46,654 - #26 int
+INFO  14:49:46,654 - #26 pet
+INFO  14:49:46,654 - #14 =
+INFO  14:49:46,655 - #27 5
+INFO  14:49:46,655 - #17 ;
+INFO  14:49:46,655 - #26 int
+INFO  14:49:46,661 - #26 niz
+INFO  14:49:46,662 - #22 [
+INFO  14:49:46,662 - #23 ]
+INFO  14:49:46,662 - #17 ;
+INFO  14:49:46,665 - #26 char
+INFO  14:49:46,665 - #26 nizch
+INFO  14:49:46,666 - #22 [
+INFO  14:49:46,666 - #23 ]
+INFO  14:49:46,666 - #17 ;
+INFO  14:49:46,666 - #26 int
+INFO  14:49:46,666 - #26 a
+INFO  14:49:46,666 - #17 ;
+INFO  14:49:46,667 - #26 set
+INFO  14:49:46,667 - #26 s1
+INFO  14:49:46,667 - #18 ,
+INFO  14:49:46,667 - #26 s2
+INFO  14:49:46,667 - #18 ,
+INFO  14:49:46,668 - #26 s3
+INFO  14:49:46,668 - #17 ;
+INFO  14:49:46,668 - #24 {
+INFO  14:49:46,668 - #7 void
+INFO  14:49:46,669 - #26 main
+INFO  14:49:46,669 - #20 (
+INFO  14:49:46,669 - #21 )
+INFO  14:49:46,669 - #26 int
+INFO  14:49:46,670 - #26 bodovi
+INFO  14:49:46,671 - #17 ;
+INFO  14:49:46,671 - #26 int
+INFO  14:49:46,671 - #26 temp
+INFO  14:49:46,671 - #17 ;
+INFO  14:49:46,671 - #24 {
+INFO  14:49:46,673 - #26 bodovi
+INFO  14:49:46,673 - #14 =
+INFO  14:49:46,675 - #26 a
+INFO  14:49:46,676 - #17 ;
+INFO  14:49:46,682 - #25 }
+INFO  14:49:46,682 - #25 }
+INFO  14:49:46,685 - Program(
+ test301
+  ConVarV(
+    ConVarV(
+      ConVarV(
+        ConVarV(
+          ConVarC(
+            ConVarC(
+              ConVarC(
+                ConVarE(
+                ) [ConVarE]
+                ConC(
+                  Type(
+                   int
+                  ) [Type]
+                 nula
+                  NumCharBoolN(
+                   0
+                  ) [NumCharBoolN]
+                  ConEndE(
+                  ) [ConEndE]
+                ) [ConC]
+              ) [ConVarC]
+              ConC(
+                Type(
+                 int
+                ) [Type]
+               jedan
+                NumCharBoolN(
+                 1
+                ) [NumCharBoolN]
+                ConEndE(
+                ) [ConEndE]
+              ) [ConC]
+            ) [ConVarC]
+            ConC(
+              Type(
+               int
+              ) [Type]
+             pet
+              NumCharBoolN(
+               5
+              ) [NumCharBoolN]
+              ConEndE(
+              ) [ConEndE]
+            ) [ConC]
+          ) [ConVarC]
+          Var(
+            Type(
+             int
+            ) [Type]
+           niz
+            BracketsB(
+            ) [BracketsB]
+            VarEndE(
+            ) [VarEndE]
+          ) [Var]
+        ) [ConVarV]
+        Var(
+          Type(
+           char
+          ) [Type]
+         nizch
+          BracketsB(
+          ) [BracketsB]
+          VarEndE(
+          ) [VarEndE]
+        ) [Var]
+      ) [ConVarV]
+      Var(
+        Type(
+         int
+        ) [Type]
+       a
+        BracketsE(
+        ) [BracketsE]
+        VarEndE(
+        ) [VarEndE]
+      ) [Var]
+    ) [ConVarV]
+    Var(
+      Type(
+       set
+      ) [Type]
+     s1
+      BracketsE(
+      ) [BracketsE]
+      VarEndR(
+        VarEndR(
+          VarEndE(
+          ) [VarEndE]
+         s2
+          BracketsE(
+          ) [BracketsE]
+        ) [VarEndR]
+       s3
+        BracketsE(
+        ) [BracketsE]
+      ) [VarEndR]
+    ) [Var]
+  ) [ConVarV]
+  MethodDeclPR(
+    MethodDeclE(
+    ) [MethodDeclE]
+    MethodDecl(
+      MethodSignature(
+       main
+      ) [MethodSignature]
+      VarMDR(
+        VarMDR(
+          VarMDE(
+          ) [VarMDE]
+          Var(
+            Type(
+             int
+            ) [Type]
+           bodovi
+            BracketsE(
+            ) [BracketsE]
+            VarEndE(
+            ) [VarEndE]
+          ) [Var]
+        ) [VarMDR]
+        Var(
+          Type(
+           int
+          ) [Type]
+         temp
+          BracketsE(
+          ) [BracketsE]
+          VarEndE(
+          ) [VarEndE]
+        ) [Var]
+      ) [VarMDR]
+      StatementMDR(
+        StatementMDE(
+        ) [StatementMDE]
+        StatementDS(
+          DesignatorStatementP(
+            Designator(
+             bodovi
+              DesignatorEndE(
+              ) [DesignatorEndE]
+            ) [Designator]
+            DesignatorStPEndAE(
+              Assignop(
+              ) [Assignop]
+              Expr(
+                Term(
+                  FactorE(
+                    FactorDes(
+                      Designator(
+                       a
+                        DesignatorEndE(
+                        ) [DesignatorEndE]
+                      ) [Designator]
+                      FactorDEndE(
+                      ) [FactorDEndE]
+                    ) [FactorDes]
+                  ) [FactorE]
+                  MulopFactorE(
+                  ) [MulopFactorE]
+                ) [Term]
+                AddopTermE(
+                ) [AddopTermE]
+              ) [Expr]
+            ) [DesignatorStPEndAE]
+          ) [DesignatorStatementP]
+        ) [StatementDS]
+      ) [StatementMDR]
+    ) [MethodDecl]
+  ) [MethodDeclPR]
+) [Program]
+INFO  14:49:46,685 - =====================================================================
+ERROR 14:49:46,694 - Hello Program na liniji 3
+INFO  14:49:46,694 - =====================================================================
+INFO  14:49:46,695 - Parsiranje nije uspesno zavrsseno

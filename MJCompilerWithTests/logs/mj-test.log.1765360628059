@@ -1,0 +1,120 @@
+INFO  10:56:33,898 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJCompilerC\test\program.mj
+INFO  10:56:33,960 - #2 program
+INFO  10:56:33,962 - #45 p
+INFO  10:56:33,962 - #45 int
+INFO  10:56:33,963 - #22 [
+ERROR 10:56:33,964 - 
+Sintaksna greska na liniji 2
+INFO  10:56:33,964 - #23 ]
+INFO  10:56:33,964 - #45 a
+INFO  10:56:33,964 - #18 ,
+INFO  10:56:33,965 - #45 b
+INFO  10:56:33,965 - #17 ;
+INFO  10:56:33,965 - #24 {
+ERROR 10:56:33,965 - Oporavak od greske u globalnoj promenljivoj. Linija 8
+INFO  10:56:33,966 - #7 void
+INFO  10:56:33,967 - #45 main
+INFO  10:56:33,967 - #20 (
+INFO  10:56:33,967 - #21 )
+INFO  10:56:33,969 - #24 {
+INFO  10:56:33,970 - #28 if
+INFO  10:56:33,970 - #20 (
+INFO  10:56:33,975 - #45 a
+INFO  10:56:33,975 - #36 >
+INFO  10:56:33,975 - #45 b
+INFO  10:56:33,977 - #21 )
+INFO  10:56:33,979 - #24 {
+INFO  10:56:33,979 - #25 }
+INFO  10:56:33,979 - #25 }
+INFO  10:56:33,980 - #25 }
+INFO  10:56:33,982 - Program(
+  ProgramName(
+   p
+  ) [ProgramName]
+  ConVarV(
+    ConVarE(
+    ) [ConVarE]
+    Var(
+      VarErrG1(
+      ) [VarErrG1]
+      VarEndR(
+        VarEndE(
+        ) [VarEndE]
+        VarVG(
+         b
+        ) [VarVG]
+      ) [VarEndR]
+    ) [Var]
+  ) [ConVarV]
+  MethodDeclR(
+    MethodDeclE(
+    ) [MethodDeclE]
+    MethodDecl(
+      MethodSignature(
+        MethodSignatureV(
+         main
+        ) [MethodSignatureV]
+        FormParsMSE(
+        ) [FormParsMSE]
+      ) [MethodSignature]
+      VarMDE(
+      ) [VarMDE]
+      StatementMDR(
+        StatementMDE(
+        ) [StatementMDE]
+        StatementIfElse(
+          Condition(
+            ConditionEndE(
+              CondTerm(
+                CondTermEndE(
+                  CondFactR(
+                    Expr1(
+                      AddopTermT(
+                        Term(
+                          MulopFactorF(
+                            FactorE(
+                              FactorDes(
+                                DesignatorV(
+                                 a
+                                ) [DesignatorV]
+                              ) [FactorDes]
+                            ) [FactorE]
+                          ) [MulopFactorF]
+                        ) [Term]
+                      ) [AddopTermT]
+                    ) [Expr1]
+                    RelopGT(
+                    ) [RelopGT]
+                    Expr1(
+                      AddopTermT(
+                        Term(
+                          MulopFactorF(
+                            FactorE(
+                              FactorDes(
+                                DesignatorV(
+                                 b
+                                ) [DesignatorV]
+                              ) [FactorDes]
+                            ) [FactorE]
+                          ) [MulopFactorF]
+                        ) [Term]
+                      ) [AddopTermT]
+                    ) [Expr1]
+                  ) [CondFactR]
+                ) [CondTermEndE]
+              ) [CondTerm]
+            ) [ConditionEndE]
+          ) [Condition]
+          StatementBrace(
+            StatementMDE(
+            ) [StatementMDE]
+          ) [StatementBrace]
+          ElseStE(
+          ) [ElseStE]
+        ) [StatementIfElse]
+      ) [StatementMDR]
+    ) [MethodDecl]
+  ) [MethodDeclR]
+) [Program]
+INFO  10:56:33,983 - =====================================================================
+ERROR 10:56:33,991 - Ne postoji promenljiva: a na liniji 5

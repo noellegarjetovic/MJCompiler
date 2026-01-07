@@ -1,0 +1,81 @@
+INFO  09:37:24,045 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJProject\test\program.mj
+INFO  09:37:24,121 - #2 program
+INFO  09:37:24,121 - #26 test
+INFO  09:37:24,121 - #3 const
+INFO  09:37:24,123 - #26 char
+INFO  09:37:24,124 - #26 k
+INFO  09:37:24,126 - #14 =
+INFO  09:37:24,126 - #29 j
+INFO  09:37:24,126 - #17 ;
+INFO  09:37:24,128 - #26 int
+INFO  09:37:24,130 - #26 y
+INFO  09:37:24,130 - #17 ;
+INFO  09:37:24,131 - #24 {
+INFO  09:37:24,133 - #7 void
+INFO  09:37:24,133 - #26 main
+INFO  09:37:24,133 - #20 (
+INFO  09:37:24,134 - #21 )
+INFO  09:37:24,134 - #24 {
+INFO  09:37:24,135 - #26 x
+INFO  09:37:24,138 - #14 =
+INFO  09:37:24,140 - #27 5
+INFO  09:37:24,141 - #18 ,
+ERROR 09:37:24,146 - 
+Sintaksna greska na liniji 6
+INFO  09:37:24,147 - #26 salala
+INFO  09:37:24,147 - #17 ;
+INFO  09:37:24,147 - #25 }
+INFO  09:37:24,148 - #25 }
+ERROR 09:37:24,149 - Oporavak od greske u DS. Linija 13
+INFO  09:37:24,155 - Program(
+  ProgramI(
+   test
+  ) [ProgramI]
+  ConVarV(
+    ConVarC(
+      ConVarE(
+      ) [ConVarE]
+      ConC(
+        ConCC(
+          Type(
+           char
+          ) [Type]
+         k
+          NumCharBoolC(
+           j
+          ) [NumCharBoolC]
+        ) [ConCC]
+        ConEndE(
+        ) [ConEndE]
+      ) [ConC]
+    ) [ConVarC]
+    Var(
+      Type(
+       int
+      ) [Type]
+      VarVGBC(
+       y
+      ) [VarVGBC]
+      VarEndE(
+      ) [VarEndE]
+    ) [Var]
+  ) [ConVarV]
+  MethodDecl(
+    MethodSignature(
+     main
+    ) [MethodSignature]
+    VarMDE(
+    ) [VarMDE]
+    StatementMDR(
+      StatementMDE(
+      ) [StatementMDE]
+      StatementDS(
+        DesignatorStatementErr(
+        ) [DesignatorStatementErr]
+      ) [StatementDS]
+    ) [StatementMDR]
+  ) [MethodDecl]
+) [Program]
+INFO  09:37:24,156 - =====================================================================
+INFO  09:37:24,169 - =====================================================================
+INFO  09:37:24,170 - Parsiranje NIJE uspesno zavrsseno

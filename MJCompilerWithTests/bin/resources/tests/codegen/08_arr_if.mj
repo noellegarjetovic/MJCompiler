@@ -1,0 +1,10 @@
+program p {
+    void main() char a[],x;{
+        a = new char[3];
+        x='a';
+        if (x == 'a')
+            a[0] = 'a';
+        else
+            a[0] = 'o';
+    }
+}

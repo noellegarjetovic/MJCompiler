@@ -1,0 +1,49 @@
+program p
+
+class Data {
+    int x;
+    char c;
+    bool flag;
+}
+
+{
+    void main() 
+        Data d;
+        int arr[];
+        int i;
+        char ch;
+        bool ok;
+        {
+
+        d = new Data();
+        arr = new int[3];
+        i = 0;
+
+        read(d.x);
+        read(d.c);
+        read(d.flag);
+
+        
+        read(ch);
+        read(ok);
+
+        
+        do {
+            read(arr[i]);
+            i++;
+        } while (i < 3);
+
+        
+        if (d.flag && ok) {
+            print(d.x);
+            print(d.c);
+        } else {
+            print(ch);
+        }
+
+        
+        print(arr[0]);
+        print(arr[1]);
+        print(arr[2]);
+    }
+}

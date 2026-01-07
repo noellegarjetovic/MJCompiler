@@ -1,0 +1,23 @@
+enter 0 1
+const -2
+putstatic 0
+new 12
+dup
+const_0
+putfield 0
+store_0
+load_0
+const_5
+putfield 1
+load_0
+const 6
+putfield 2
+load_0
+getfield 1
+load_0
+getfield 2
+mul
+const_0
+print
+exit
+return

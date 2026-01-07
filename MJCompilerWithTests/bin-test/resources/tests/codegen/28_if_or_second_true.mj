@@ -1,0 +1,8 @@
+program p 
+const bool a=true, b=false;
+{
+    void main() {
+        if (b || a) {print(1);}
+        print(9);
+    }
+}

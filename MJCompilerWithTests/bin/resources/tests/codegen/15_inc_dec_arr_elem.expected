@@ -1,0 +1,38 @@
+enter 0 2
+const_5
+newarray 1
+store_0
+load_0
+const_0
+const_1
+astore
+load_0
+const_0
+dup2
+aload
+const_1
+add
+astore
+ load_0
+ const_0
+ aload
+ const_0
+ print
+ load_0
+ const_1
+ const 10
+ astore
+ load_0
+ const_1
+ dup2
+ aload
+ const_1
+ sub
+ astore
+ load_0
+ const_1
+ aload
+ const_0
+ print
+ exit
+ return

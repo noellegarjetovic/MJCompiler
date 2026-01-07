@@ -1,0 +1,14 @@
+program p {
+    int sum(int x[]) {
+        return x[0] + x[1];
+    }
+
+    void main() int arr[], s;{
+        arr = new int[2];
+        arr[0] = 3;
+        arr[1] = 7;
+
+        s = sum(arr);
+        print (s);
+    }
+}

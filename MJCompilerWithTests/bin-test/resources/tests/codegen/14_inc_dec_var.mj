@@ -1,0 +1,17 @@
+program p {
+    void main()  int a, b;{
+       
+
+        a = 5;
+        a++;            
+        print(a);
+
+        b = 10;
+        b--;            
+        print(b);
+
+        a = 3;       
+        print(a);       
+        print(b);       
+    }
+}

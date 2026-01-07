@@ -1,0 +1,38 @@
+enter 1 1
+load_0
+getfield 1
+exit
+return
+exit
+return
+enter 0 1
+const 103
+putstatic 0
+const 101
+putstatic 1
+const 116
+putstatic 2
+const 88
+putstatic 3
+const_m1
+putstatic 4
+const 82
+putstatic 5
+const -2
+putstatic 6
+new 8
+dup
+const_0
+putfield 0
+store_0
+load_0
+const 10
+putfield 1
+load_0
+dup
+getfield 0
+invokevirtual getX
+const_0
+print
+exit
+return

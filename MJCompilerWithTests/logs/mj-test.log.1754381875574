@@ -1,0 +1,120 @@
+INFO  10:17:46,018 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJProject\test\program.mj
+INFO  10:17:46,043 - #2 program
+INFO  10:17:46,043 - #26 test
+INFO  10:17:46,043 - #3 const
+INFO  10:17:46,044 - #26 int
+INFO  10:17:46,044 - #26 k
+INFO  10:17:46,045 - #14 =
+INFO  10:17:46,045 - #27 5
+INFO  10:17:46,045 - #17 ;
+INFO  10:17:46,046 - #26 int
+INFO  10:17:46,047 - #26 x
+INFO  10:17:46,047 - #18 ,
+INFO  10:17:46,047 - #26 y
+INFO  10:17:46,047 - #17 ;
+INFO  10:17:46,047 - #26 bool
+INFO  10:17:46,048 - #26 l
+INFO  10:17:46,048 - #17 ;
+INFO  10:17:46,048 - #24 {
+INFO  10:17:46,048 - #7 void
+INFO  10:17:46,048 - #26 main
+INFO  10:17:46,049 - #20 (
+INFO  10:17:46,049 - #21 )
+INFO  10:17:46,049 - #26 int
+INFO  10:17:46,050 - #26 c
+INFO  10:17:46,050 - #22 [
+INFO  10:17:46,050 - #23 ]
+INFO  10:17:46,050 - #17 ;
+INFO  10:17:46,051 - #26 char
+INFO  10:17:46,051 - #26 k
+INFO  10:17:46,051 - #17 ;
+INFO  10:17:46,051 - #24 {
+INFO  10:17:46,051 - #25 }
+INFO  10:17:46,052 - #25 }
+INFO  10:17:46,053 - Program(
+  ProgramI(
+   test
+  ) [ProgramI]
+  ConVarV(
+    ConVarV(
+      ConVarC(
+        ConVarE(
+        ) [ConVarE]
+        ConC(
+          ConCC(
+            Type(
+             int
+            ) [Type]
+           k
+            NumCharBoolN(
+             5
+            ) [NumCharBoolN]
+          ) [ConCC]
+          ConEndE(
+          ) [ConEndE]
+        ) [ConC]
+      ) [ConVarC]
+      Var(
+        VarVGBC(
+          Type(
+           int
+          ) [Type]
+         x
+        ) [VarVGBC]
+        VarEndR(
+          VarEndE(
+          ) [VarEndE]
+          VarVG(
+           y
+          ) [VarVG]
+        ) [VarEndR]
+      ) [Var]
+    ) [ConVarV]
+    Var(
+      VarVGBC(
+        Type(
+         bool
+        ) [Type]
+       l
+      ) [VarVGBC]
+      VarEndE(
+      ) [VarEndE]
+    ) [Var]
+  ) [ConVarV]
+  MethodDecl(
+    MethodSignature(
+     main
+    ) [MethodSignature]
+    VarMDR(
+      VarMDR(
+        VarMDE(
+        ) [VarMDE]
+        VarL(
+          Type(
+           int
+          ) [Type]
+          VarAL(
+           c
+          ) [VarAL]
+          VarEndEL(
+          ) [VarEndEL]
+        ) [VarL]
+      ) [VarMDR]
+      VarL(
+        Type(
+         char
+        ) [Type]
+        VarVL(
+         k
+        ) [VarVL]
+        VarEndEL(
+        ) [VarEndEL]
+      ) [VarL]
+    ) [VarMDR]
+    StatementMDE(
+    ) [StatementMDE]
+  ) [MethodDecl]
+) [Program]
+INFO  10:17:46,053 - =====================================================================
+INFO  10:17:46,059 - =====================================================================
+INFO  10:17:46,059 - Parsiranje uspesno zavrseno

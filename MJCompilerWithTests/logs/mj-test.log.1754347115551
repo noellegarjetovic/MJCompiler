@@ -1,0 +1,144 @@
+INFO  00:30:26,475 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJProject\test\program.mj
+INFO  00:30:26,522 - #2 program
+INFO  00:30:26,522 - #26 test301
+INFO  00:30:26,522 - #3 const
+INFO  00:30:26,525 - #26 int
+INFO  00:30:26,525 - #26 nula
+INFO  00:30:26,525 - #14 =
+INFO  00:30:26,526 - #27 6
+INFO  00:30:26,526 - #17 ;
+INFO  00:30:26,527 - #26 int
+INFO  00:30:26,528 - #26 nina
+INFO  00:30:26,528 - #18 ,
+INFO  00:30:26,529 - #26 petar
+INFO  00:30:26,529 - #22 [
+INFO  00:30:26,529 - #23 ]
+INFO  00:30:26,529 - #18 ,
+INFO  00:30:26,529 - #26 janko
+INFO  00:30:26,529 - #17 ;
+INFO  00:30:26,529 - #26 bool
+INFO  00:30:26,530 - #26 jed
+INFO  00:30:26,530 - #17 ;
+INFO  00:30:26,530 - #26 char
+INFO  00:30:26,536 - #26 bosko
+INFO  00:30:26,536 - #17 ;
+INFO  00:30:26,536 - #3 const
+INFO  00:30:26,536 - #26 bool
+INFO  00:30:26,536 - #26 b
+INFO  00:30:26,536 - #14 =
+INFO  00:30:26,536 - #28 1
+INFO  00:30:26,536 - #17 ;
+INFO  00:30:26,536 - #24 {
+INFO  00:30:26,537 - #7 void
+INFO  00:30:26,537 - #26 main
+INFO  00:30:26,537 - #20 (
+INFO  00:30:26,537 - #21 )
+INFO  00:30:26,537 - #26 int
+INFO  00:30:26,538 - #26 a
+INFO  00:30:26,539 - #17 ;
+INFO  00:30:26,541 - #24 {
+INFO  00:30:26,542 - #25 }
+INFO  00:30:26,543 - #25 }
+INFO  00:30:26,546 - Program(
+  ProgramI(
+   test301
+  ) [ProgramI]
+  ConVarC(
+    ConVarV(
+      ConVarV(
+        ConVarV(
+          ConVarC(
+            ConVarE(
+            ) [ConVarE]
+            ConC(
+              Type(
+               int
+              ) [Type]
+             nula
+              NumCharBoolN(
+               6
+              ) [NumCharBoolN]
+              ConEndE(
+              ) [ConEndE]
+            ) [ConC]
+          ) [ConVarC]
+          Var(
+            Type(
+             int
+            ) [Type]
+            VarVG(
+             nina
+            ) [VarVG]
+            VarEndR(
+              VarEndR(
+                VarEndE(
+                ) [VarEndE]
+                VarAG(
+                 petar
+                ) [VarAG]
+              ) [VarEndR]
+              VarVG(
+               janko
+              ) [VarVG]
+            ) [VarEndR]
+          ) [Var]
+        ) [ConVarV]
+        Var(
+          Type(
+           bool
+          ) [Type]
+          VarVG(
+           jed
+          ) [VarVG]
+          VarEndE(
+          ) [VarEndE]
+        ) [Var]
+      ) [ConVarV]
+      Var(
+        Type(
+         char
+        ) [Type]
+        VarVG(
+         bosko
+        ) [VarVG]
+        VarEndE(
+        ) [VarEndE]
+      ) [Var]
+    ) [ConVarV]
+    ConC(
+      Type(
+       bool
+      ) [Type]
+     b
+      NumCharBoolB(
+       1
+      ) [NumCharBoolB]
+      ConEndE(
+      ) [ConEndE]
+    ) [ConC]
+  ) [ConVarC]
+  MethodDecl(
+    MethodSignature(
+     main
+    ) [MethodSignature]
+    VarMDR(
+      VarMDE(
+      ) [VarMDE]
+      VarL(
+        Type(
+         int
+        ) [Type]
+        VarVL(
+         a
+        ) [VarVL]
+        VarEndEL(
+        ) [VarEndEL]
+      ) [VarL]
+    ) [VarMDR]
+    StatementMDE(
+    ) [StatementMDE]
+  ) [MethodDecl]
+) [Program]
+INFO  00:30:26,547 - =====================================================================
+INFO  00:30:26,556 - =====================================================================
+INFO  00:30:26,557 - Parsiranje uspesno zavrseno

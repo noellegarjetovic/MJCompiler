@@ -1,0 +1,11 @@
+program p 
+int a[],x;
+{
+    void main() {
+        a = new int[5];
+        a[0] = 1;
+        a[1] = 3;
+        a[3] = 9;
+        x = a[a[0]];
+    }
+}

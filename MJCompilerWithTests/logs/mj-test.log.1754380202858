@@ -1,0 +1,120 @@
+INFO  09:49:53,684 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJProject\test\program.mj
+INFO  09:49:53,745 - #2 program
+INFO  09:49:53,746 - #26 test
+INFO  09:49:53,746 - #3 const
+INFO  09:49:53,748 - #26 char
+INFO  09:49:53,749 - #26 k
+INFO  09:49:53,750 - #14 =
+INFO  09:49:53,750 - #29 j
+INFO  09:49:53,750 - #17 ;
+INFO  09:49:53,753 - #26 int
+INFO  09:49:53,755 - #26 x
+INFO  09:49:53,755 - #18 ,
+INFO  09:49:53,756 - #26 y
+INFO  09:49:53,757 - #17 ;
+INFO  09:49:53,757 - #26 bool
+INFO  09:49:53,758 - #26 l
+INFO  09:49:53,758 - #17 ;
+INFO  09:49:53,758 - #24 {
+INFO  09:49:53,760 - #7 void
+INFO  09:49:53,760 - #26 main
+INFO  09:49:53,760 - #20 (
+INFO  09:49:53,760 - #21 )
+INFO  09:49:53,761 - #24 {
+INFO  09:49:53,763 - #26 x
+INFO  09:49:53,764 - #14 =
+INFO  09:49:53,767 - #27 5
+INFO  09:49:53,768 - #17 ;
+INFO  09:49:53,772 - #25 }
+INFO  09:49:53,773 - #25 }
+INFO  09:49:53,776 - Program(
+  ProgramI(
+   test
+  ) [ProgramI]
+  ConVarV(
+    ConVarV(
+      ConVarC(
+        ConVarE(
+        ) [ConVarE]
+        ConC(
+          ConCC(
+            Type(
+             char
+            ) [Type]
+           k
+            NumCharBoolC(
+             j
+            ) [NumCharBoolC]
+          ) [ConCC]
+          ConEndE(
+          ) [ConEndE]
+        ) [ConC]
+      ) [ConVarC]
+      Var(
+        VarVGBC(
+          Type(
+           int
+          ) [Type]
+         x
+        ) [VarVGBC]
+        VarEndR(
+          VarEndE(
+          ) [VarEndE]
+          VarVG(
+           y
+          ) [VarVG]
+        ) [VarEndR]
+      ) [Var]
+    ) [ConVarV]
+    Var(
+      VarVGBC(
+        Type(
+         bool
+        ) [Type]
+       l
+      ) [VarVGBC]
+      VarEndE(
+      ) [VarEndE]
+    ) [Var]
+  ) [ConVarV]
+  MethodDecl(
+    MethodSignature(
+     main
+    ) [MethodSignature]
+    VarMDE(
+    ) [VarMDE]
+    StatementMDR(
+      StatementMDE(
+      ) [StatementMDE]
+      StatementDS(
+        DesignatorStatementP(
+          Designator(
+           x
+            DesignatorEndE(
+            ) [DesignatorEndE]
+          ) [Designator]
+          DesignatorStPEndAE(
+            Assignop(
+            ) [Assignop]
+            Expr(
+              Term(
+                FactorE(
+                  FactorNum(
+                   5
+                  ) [FactorNum]
+                ) [FactorE]
+                MulopFactorE(
+                ) [MulopFactorE]
+              ) [Term]
+              AddopTermE(
+              ) [AddopTermE]
+            ) [Expr]
+          ) [DesignatorStPEndAE]
+        ) [DesignatorStatementP]
+      ) [StatementDS]
+    ) [StatementMDR]
+  ) [MethodDecl]
+) [Program]
+INFO  09:49:53,777 - =====================================================================
+INFO  09:49:53,791 - =====================================================================
+INFO  09:49:53,792 - Parsiranje uspesno zavrseno

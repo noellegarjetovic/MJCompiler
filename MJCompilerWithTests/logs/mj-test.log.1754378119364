@@ -1,0 +1,151 @@
+INFO  09:14:53,395 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJProject\test\program.mj
+INFO  09:14:53,455 - #2 program
+INFO  09:14:53,455 - #26 Test1
+INFO  09:14:53,455 - #3 const
+INFO  09:14:53,458 - #26 int
+INFO  09:14:53,458 - #26 x
+INFO  09:14:53,461 - #14 =
+INFO  09:14:53,461 - #27 5
+INFO  09:14:53,461 - #17 ;
+INFO  09:14:53,463 - #26 int
+INFO  09:14:53,465 - #26 a
+INFO  09:14:53,465 - #18 ,
+INFO  09:14:53,467 - #26 b
+INFO  09:14:53,467 - #17 ;
+INFO  09:14:53,467 - #26 char
+INFO  09:14:53,468 - #26 c
+INFO  09:14:53,469 - #17 ;
+INFO  09:14:53,469 - #26 int
+INFO  09:14:53,469 - #26 a
+INFO  09:14:53,469 - #17 ;
+INFO  09:14:53,469 - #26 bool
+INFO  09:14:53,469 - #26 d
+INFO  09:14:53,470 - #17 ;
+INFO  09:14:53,470 - #24 {
+INFO  09:14:53,470 - #7 void
+INFO  09:14:53,470 - #26 main
+INFO  09:14:53,470 - #20 (
+INFO  09:14:53,471 - #21 )
+INFO  09:14:53,471 - #26 int
+INFO  09:14:53,474 - #26 e
+INFO  09:14:53,474 - #17 ;
+INFO  09:14:53,475 - #26 int
+INFO  09:14:53,477 - #26 arr
+INFO  09:14:53,477 - #22 [
+INFO  09:14:53,477 - #23 ]
+INFO  09:14:53,477 - #17 ;
+INFO  09:14:53,477 - #24 {
+INFO  09:14:53,478 - #25 }
+INFO  09:14:53,479 - #25 }
+INFO  09:14:53,483 - Program(
+  ProgramI(
+   Test1
+  ) [ProgramI]
+  ConVarV(
+    ConVarV(
+      ConVarV(
+        ConVarV(
+          ConVarC(
+            ConVarE(
+            ) [ConVarE]
+            ConC(
+              ConCC(
+                Type(
+                 int
+                ) [Type]
+               x
+                NumCharBoolN(
+                 5
+                ) [NumCharBoolN]
+              ) [ConCC]
+              ConEndE(
+              ) [ConEndE]
+            ) [ConC]
+          ) [ConVarC]
+          Var(
+            Type(
+             int
+            ) [Type]
+            VarVG(
+             a
+            ) [VarVG]
+            VarEndR(
+              VarEndE(
+              ) [VarEndE]
+              VarVG(
+               b
+              ) [VarVG]
+            ) [VarEndR]
+          ) [Var]
+        ) [ConVarV]
+        Var(
+          Type(
+           char
+          ) [Type]
+          VarVG(
+           c
+          ) [VarVG]
+          VarEndE(
+          ) [VarEndE]
+        ) [Var]
+      ) [ConVarV]
+      Var(
+        Type(
+         int
+        ) [Type]
+        VarVG(
+         a
+        ) [VarVG]
+        VarEndE(
+        ) [VarEndE]
+      ) [Var]
+    ) [ConVarV]
+    Var(
+      Type(
+       bool
+      ) [Type]
+      VarVG(
+       d
+      ) [VarVG]
+      VarEndE(
+      ) [VarEndE]
+    ) [Var]
+  ) [ConVarV]
+  MethodDecl(
+    MethodSignature(
+     main
+    ) [MethodSignature]
+    VarMDR(
+      VarMDR(
+        VarMDE(
+        ) [VarMDE]
+        VarL(
+          Type(
+           int
+          ) [Type]
+          VarVL(
+           e
+          ) [VarVL]
+          VarEndEL(
+          ) [VarEndEL]
+        ) [VarL]
+      ) [VarMDR]
+      VarL(
+        Type(
+         int
+        ) [Type]
+        VarAL(
+         arr
+        ) [VarAL]
+        VarEndEL(
+        ) [VarEndEL]
+      ) [VarL]
+    ) [VarMDR]
+    StatementMDE(
+    ) [StatementMDE]
+  ) [MethodDecl]
+) [Program]
+INFO  09:14:53,483 - =====================================================================
+ERROR 09:14:53,498 - Vec definisana promenljiva: a na liniji 5
+INFO  09:14:53,498 - =====================================================================
+INFO  09:14:53,500 - Parsiranje NIJE uspesno zavrsseno

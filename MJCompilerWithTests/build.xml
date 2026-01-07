@@ -1,0 +1,291 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project name="MJCompilerA" basedir=".">
+	<path id="mj.classpath">
+	    <pathelement location="lib/mj-runtime-1.1.jar"/>
+	    <pathelement location="bin"/>  
+	</path>
+
+	<!-- Property za test resurse -->
+	<property name="test.resources.dir" value="automated_tests/resources"/>
+	<property name="test.src.dir" value="automated_tests"/>
+	
+	<target name="delete">
+		<delete>
+			<fileset dir="src/rs/ac/bg/etf/pp1">
+				<exclude name = "SemanticAnalyzer.java"/>
+				<exclude name = "CodeGenerator.java"/>
+				<exclude name = "util/Log4JUtils.java"></exclude>
+			</fileset>
+		</delete>
+	</target>
+	
+	<target name="lexerGen" depends="delete">
+		<java jar="lib/JFlex.jar" fork="true">
+			<arg value="-d"/>
+			<arg value="./src/rs/ac/bg/etf/pp1"/>
+			<arg value="spec/mjlexer.lex"/>
+		</java>
+	</target>
+	
+	<target name="parserGen" depends="lexerGen">
+		<java jar="lib/cup_v10k.jar" fork="true">
+			<arg value="-destdir"/>
+			<arg value="src/rs/ac/bg/etf/pp1"/>
+			<arg value="-ast"/>
+			<arg value="src.rs.ac.bg.etf.pp1.ast"/>
+			<arg value="-parser"/>
+			<arg value="MJParser"/>
+			<arg value="-buildtree"/>
+			<arg value="spec/mjparser.cup"/>
+		</java>
+	</target>
+	
+	<target name="repackage" depends="parserGen">
+		<replace dir="src" value="rs.ac.bg.etf.pp1.ast" token="src.rs.ac.bg.etf.pp1.ast" summary="true"/>
+	</target>
+
+	<target name="compile" depends="repackage">
+		<javac srcdir="src/rs/ac/bg/etf/pp1" destdir="bin" includeantruntime="false">
+			<classpath>
+				<pathelement path="lib/symboltable-1-1.jar"/>
+				<pathelement path="lib/JFlex.jar"/>
+				<pathelement path="lib/cup_v10k.jar"/>
+				<pathelement path="lib/log4j-1.2.17.jar"/>
+				<pathelement path="lib/mj-runtime-1.1.jar"/>
+			</classpath>
+		</javac>
+	</target>
+	
+	<!-- Kompajlira test klase u bin-test folder -->
+	<target name="compileTests" depends="compile">
+		<mkdir dir="bin-test"/>
+		<javac srcdir="${test.src.dir}" destdir="bin-test" includeantruntime="false">
+			<classpath>
+				<pathelement path="bin"/>
+				<pathelement path="lib/symboltable-1-1.jar"/>
+				<pathelement path="lib/JFlex.jar"/>
+				<pathelement path="lib/cup_v10k.jar"/>
+				<pathelement path="lib/log4j-1.2.17.jar"/>
+				<pathelement path="lib/mj-runtime-1.1.jar"/>
+				<!-- JUnit 5 biblioteke -->
+				<fileset dir="lib">
+					<include name="junit-jupiter*.jar"/>
+					<include name="junit-platform*.jar"/>
+					<include name="apiguardian*.jar"/>
+					<include name="opentest4j*.jar"/>
+					<include name="junit-platform-console-standalone*.jar"/>
+				</fileset>
+			</classpath>
+		</javac>
+		
+		<!-- Kopiraj resurse za testove -->
+		<copy todir="bin-test">
+			<fileset dir="${test.src.dir}">
+				<include name="**/*.txt"/>
+				<include name="**/*.mj"/>
+				<include name="**/*.obj"/>
+				<include name="**/*.in"/>
+				<include name="**/*.out"/>
+			</fileset>
+		</copy>
+		<copy todir="bin-test/resources">
+			<fileset dir="${test.resources.dir}">
+				<include name="**/*"/>
+			</fileset>
+		</copy>
+	</target>
+	
+	<!-- Simple test runner - pokreće testove direktno -->
+	<target name="runSemanticTestsSimple" depends="compileTests">
+		<echo message="=== Pokrećem SemanticTests ==="/>
+		<java classname="rs.ac.bg.etf.pp1.SemanticTests" fork="true" failonerror="false" resultproperty="test.result">
+			<classpath>
+				<pathelement path="bin"/>
+				<pathelement path="bin-test"/>
+				<pathelement path="lib/symboltable-1-1.jar"/>
+				<pathelement path="lib/JFlex.jar"/>
+				<pathelement path="lib/cup_v10k.jar"/>
+				<pathelement path="lib/log4j-1.2.17.jar"/>
+				<pathelement path="lib/mj-runtime-1.1.jar"/>
+				<!-- JUnit 5 biblioteke -->
+				<fileset dir="lib">
+					<include name="junit-jupiter*.jar"/>
+					<include name="junit-platform*.jar"/>
+					<include name="apiguardian*.jar"/>
+					<include name="opentest4j*.jar"/>
+					<include name="junit-platform-console-standalone*.jar"/>
+				</fileset>
+			</classpath>
+		</java>
+		<echo message="SemanticTests završeni sa rezultatom: ${test.result}"/>
+	</target>
+	
+	<target name="runCodegenTestsSimple" depends="compileTests">
+		<echo message="=== Pokrećem CodegenTests ==="/>
+		<java classname="rs.ac.bg.etf.pp1.CodegenTests" fork="true" failonerror="false" resultproperty="test.result">
+			<classpath>
+				<pathelement path="bin"/>
+				<pathelement path="bin-test"/>
+				<pathelement path="lib/symboltable-1-1.jar"/>
+				<pathelement path="lib/JFlex.jar"/>
+				<pathelement path="lib/cup_v10k.jar"/>
+				<pathelement path="lib/log4j-1.2.17.jar"/>
+				<pathelement path="lib/mj-runtime-1.1.jar"/>
+				<!-- JUnit 5 biblioteke -->
+				<fileset dir="lib">
+					<include name="junit-jupiter*.jar"/>
+					<include name="junit-platform*.jar"/>
+					<include name="apiguardian*.jar"/>
+					<include name="opentest4j*.jar"/>
+					<include name="junit-platform-console-standalone*.jar"/>
+				</fileset>
+			</classpath>
+		</java>
+		<echo message="CodegenTests završeni sa rezultatom: ${test.result}"/>
+	</target>
+	
+	<!-- Glavni targetovi koji koriste JUnit ConsoleLauncher -->
+	<target name="runSemanticTests" depends="compileTests">
+		<echo message="=== Pokrećem SemanticTests sa JUnit ConsoleLauncher ==="/>
+		<java classname="org.junit.platform.console.ConsoleLauncher" fork="true" failonerror="false" resultproperty="test.result">
+			<classpath>
+				<pathelement path="bin"/>
+				<pathelement path="bin-test"/>
+				<pathelement path="lib/symboltable-1-1.jar"/>
+				<pathelement path="lib/JFlex.jar"/>
+				<pathelement path="lib/cup_v10k.jar"/>
+				<pathelement path="lib/log4j-1.2.17.jar"/>
+				<pathelement path="lib/mj-runtime-1.1.jar"/>
+				<!-- JUnit 5 standalone ili regular -->
+				<fileset dir="lib">
+					<include name="junit-platform-console-standalone*.jar"/>
+					<include name="junit-jupiter*.jar"/>
+					<include name="junit-platform*.jar"/>
+					<include name="apiguardian*.jar"/>
+					<include name="opentest4j*.jar"/>
+				</fileset>
+			</classpath>
+			<arg value="--select-class"/>
+			<arg value="rs.ac.bg.etf.pp1.SemanticTests"/>
+			<arg value="--details"/>
+			<arg value="tree"/>
+		</java>
+		<echo message="SemanticTests završeni sa rezultatom: ${test.result}"/>
+	</target>
+	
+	<target name="runCodegenTests" depends="compileTests">
+		<echo message="=== Pokrećem CodegenTests sa JUnit ConsoleLauncher ==="/>
+		<java classname="org.junit.platform.console.ConsoleLauncher" fork="true" failonerror="false" resultproperty="test.result">
+			<classpath>
+				<pathelement path="bin"/>
+				<pathelement path="bin-test"/>
+				<pathelement path="lib/symboltable-1-1.jar"/>
+				<pathelement path="lib/JFlex.jar"/>
+				<pathelement path="lib/cup_v10k.jar"/>
+				<pathelement path="lib/log4j-1.2.17.jar"/>
+				<pathelement path="lib/mj-runtime-1.1.jar"/>
+				<!-- JUnit 5 standalone ili regular -->
+				<fileset dir="lib">
+					<include name="junit-platform-console-standalone*.jar"/>
+					<include name="junit-jupiter*.jar"/>
+					<include name="junit-platform*.jar"/>
+					<include name="apiguardian*.jar"/>
+					<include name="opentest4j*.jar"/>
+				</fileset>
+			</classpath>
+			<arg value="--select-class"/>
+			<arg value="rs.ac.bg.etf.pp1.CodegenTests"/>
+			<arg value="--details"/>
+			<arg value="tree"/>
+		</java>
+		<echo message="CodegenTests završeni sa rezultatom: ${test.result}"/>
+	</target>
+	
+	<target name="runAllTests" depends="compileTests">
+		<echo message="=== Pokrećem SVE testove sa JUnit ConsoleLauncher ==="/>
+		<java classname="org.junit.platform.console.ConsoleLauncher" fork="true" failonerror="false" resultproperty="test.result">
+			<classpath>
+				<pathelement path="bin"/>
+				<pathelement path="bin-test"/>
+				<pathelement path="lib/symboltable-1-1.jar"/>
+				<pathelement path="lib/JFlex.jar"/>
+				<pathelement path="lib/cup_v10k.jar"/>
+				<pathelement path="lib/log4j-1.2.17.jar"/>
+				<pathelement path="lib/mj-runtime-1.1.jar"/>
+				<!-- JUnit 5 standalone ili regular -->
+				<fileset dir="lib">
+					<include name="junit-platform-console-standalone*.jar"/>
+					<include name="junit-jupiter*.jar"/>
+					<include name="junit-platform*.jar"/>
+					<include name="apiguardian*.jar"/>
+					<include name="opentest4j*.jar"/>
+				</fileset>
+			</classpath>
+			<arg value="--select-package"/>
+			<arg value="rs.ac.bg.etf.pp1"/>
+			<arg value="--details"/>
+			<arg value="tree"/>
+		</java>
+		<echo message="Svi testovi završeni sa rezultatom: ${test.result}"/>
+		<condition property="tests.passed">
+			<equals arg1="${test.result}" arg2="0"/>
+		</condition>
+		<antcall target="testsPassed"/>
+		<antcall target="testsFailed"/>
+	</target>
+	
+	<target name="testsPassed" if="tests.passed">
+		<echo message="✓ Svi testovi su uspešno prošli!"/>
+	</target>
+	
+	<target name="testsFailed" unless="tests.passed">
+		<echo message="✗ Neki testovi nisu prošli!"/>
+	</target>
+
+	<target name="disasm">
+		<java classname="rs.etf.pp1.mj.runtime.disasm">
+			<arg value="test/program.obj"/>
+			<classpath>
+				<pathelement location="lib/mj-runtime-1.1.jar"/>
+			</classpath>
+		</java>
+	</target>
+
+	<target name="runObj" depends="disasm">
+		<java classname="rs.etf.pp1.mj.runtime.Run" input="test/inputs.txt">
+			<arg value="test/program.obj"/>
+			<classpath>
+				<pathelement location="lib/mj-runtime-1.1.jar"/>
+			</classpath>
+		</java>
+	</target>
+	
+	<target name="debugObj" depends="disasm"> 
+		<java classname="rs.etf.pp1.mj.runtime.Run" input="test/inputs.txt"> 
+			<arg value="test/program.obj"/> 
+			<arg value="-debug"/> 
+			<classpath> 
+				<pathelement location="lib/mj-runtime-1.1.jar"/> 
+			</classpath> 
+		</java> 
+	</target>
+
+	<!-- Glavni target koji sve radi -->
+	<target name="all" depends="runAllTests">
+		<echo message="Build završen!"/>
+	</target>
+	
+	<!-- Clean target za brisanje generisanih fajlova -->
+	<target name="clean">
+		<delete dir="bin"/>
+		<delete dir="bin-test"/>
+		<delete>
+			<fileset dir="src/rs/ac/bg/etf/pp1">
+				<include name="sym.java"/>
+				<include name="MJParser.java"/>
+				<include name="Yylex.java"/>
+				<include name="**/*.class"/>
+			</fileset>
+		</delete>
+	</target>
+</project>

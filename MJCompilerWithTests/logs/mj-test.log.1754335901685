@@ -1,0 +1,99 @@
+INFO  21:27:06,223 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJProject\test\program.mj
+INFO  21:27:06,266 - #2 program
+INFO  21:27:06,266 - #26 test301
+INFO  21:27:06,267 - #3 const
+INFO  21:27:06,268 - #26 int
+INFO  21:27:06,268 - #26 nula
+INFO  21:27:06,269 - #14 =
+INFO  21:27:06,270 - #27 6
+INFO  21:27:06,270 - #17 ;
+INFO  21:27:06,271 - #26 int
+INFO  21:27:06,273 - #26 nina
+INFO  21:27:06,273 - #18 ,
+INFO  21:27:06,274 - #26 petar
+INFO  21:27:06,276 - #22 [
+INFO  21:27:06,276 - #23 ]
+INFO  21:27:06,276 - #18 ,
+INFO  21:27:06,277 - #26 janko
+INFO  21:27:06,277 - #17 ;
+INFO  21:27:06,277 - #26 char
+INFO  21:27:06,279 - #26 bosko
+INFO  21:27:06,279 - #17 ;
+INFO  21:27:06,279 - #24 {
+INFO  21:27:06,280 - #7 void
+INFO  21:27:06,282 - #26 main
+INFO  21:27:06,282 - #20 (
+INFO  21:27:06,282 - #21 )
+INFO  21:27:06,282 - #24 {
+INFO  21:27:06,283 - #25 }
+INFO  21:27:06,286 - #25 }
+INFO  21:27:06,288 - Program(
+  ProgramI(
+   test301
+  ) [ProgramI]
+  ConVarV(
+    ConVarV(
+      ConVarC(
+        ConVarE(
+        ) [ConVarE]
+        ConC(
+          Type(
+           int
+          ) [Type]
+         nula
+          NumCharBoolN(
+           6
+          ) [NumCharBoolN]
+          ConEndE(
+          ) [ConEndE]
+        ) [ConC]
+      ) [ConVarC]
+      Var(
+        Type(
+         int
+        ) [Type]
+       nina
+        BracketsE(
+        ) [BracketsE]
+        VarEndR(
+          VarEndR(
+            VarEndE(
+            ) [VarEndE]
+           petar
+            BracketsB(
+            ) [BracketsB]
+          ) [VarEndR]
+         janko
+          BracketsE(
+          ) [BracketsE]
+        ) [VarEndR]
+      ) [Var]
+    ) [ConVarV]
+    Var(
+      Type(
+       char
+      ) [Type]
+     bosko
+      BracketsE(
+      ) [BracketsE]
+      VarEndE(
+      ) [VarEndE]
+    ) [Var]
+  ) [ConVarV]
+  MethodDeclPR(
+    MethodDeclE(
+    ) [MethodDeclE]
+    MethodDecl(
+      MethodSignature(
+       main
+      ) [MethodSignature]
+      VarMDE(
+      ) [VarMDE]
+      StatementMDE(
+      ) [StatementMDE]
+    ) [MethodDecl]
+  ) [MethodDeclPR]
+) [Program]
+INFO  21:27:06,288 - =====================================================================
+INFO  21:27:06,299 - =====================================================================
+INFO  21:27:06,299 - Parsiranje uspesno zavrseno

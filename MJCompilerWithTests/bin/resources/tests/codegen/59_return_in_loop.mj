@@ -1,0 +1,25 @@
+program p
+{
+    int findFirstPositive(int a[]) int i;{
+        
+        i = 0;
+
+        do {
+            if (a[i] > 0)
+                {return a[i];}
+            i++;
+        } while (i < 3);
+
+        return 0;
+    }
+
+    void main() int arr[];{
+        
+        arr = new int[3];
+        arr[0] = -1;
+        arr[1] = 5;
+        arr[2] = 3;
+
+        print(findFirstPositive(arr));
+    }
+}

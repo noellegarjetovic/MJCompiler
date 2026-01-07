@@ -1,0 +1,10 @@
+program p 
+interface I {
+    void method(int x, int y);
+}
+class A extends I {{
+    void method(int x) {}}  
+}
+{
+    void main() {}
+}

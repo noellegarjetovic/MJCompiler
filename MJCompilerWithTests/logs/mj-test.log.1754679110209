@@ -1,0 +1,176 @@
+INFO  20:49:22,482 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJProject\test\program.mj
+INFO  20:49:22,531 - #2 program
+INFO  20:49:22,532 - #26 test
+INFO  20:49:22,532 - #3 const
+INFO  20:49:22,534 - #26 int
+INFO  20:49:22,534 - #26 ll
+INFO  20:49:22,535 - #14 =
+INFO  20:49:22,535 - #27 5
+INFO  20:49:22,535 - #17 ;
+INFO  20:49:22,537 - #26 int
+INFO  20:49:22,540 - #26 x
+INFO  20:49:22,540 - #18 ,
+INFO  20:49:22,541 - #26 y
+INFO  20:49:22,541 - #17 ;
+INFO  20:49:22,542 - #26 int
+INFO  20:49:22,543 - #26 a
+INFO  20:49:22,543 - #18 ,
+INFO  20:49:22,543 - #26 n
+INFO  20:49:22,543 - #17 ;
+INFO  20:49:22,543 - #26 char
+INFO  20:49:22,543 - #26 p
+INFO  20:49:22,544 - #17 ;
+INFO  20:49:22,550 - #24 {
+INFO  20:49:22,551 - #7 void
+INFO  20:49:22,551 - #26 main
+INFO  20:49:22,551 - #20 (
+INFO  20:49:22,551 - #21 )
+INFO  20:49:22,551 - #26 int
+INFO  20:49:22,553 - #26 c
+INFO  20:49:22,553 - #22 [
+INFO  20:49:22,553 - #23 ]
+INFO  20:49:22,553 - #17 ;
+INFO  20:49:22,555 - #26 int
+INFO  20:49:22,557 - #26 k
+INFO  20:49:22,557 - #17 ;
+INFO  20:49:22,557 - #24 {
+INFO  20:49:22,557 - #26 noelle
+INFO  20:49:22,558 - #20 (
+INFO  20:49:22,558 - #26 p
+INFO  20:49:22,558 - #21 )
+INFO  20:49:22,563 - #17 ;
+INFO  20:49:22,564 - #25 }
+INFO  20:49:22,564 - #25 }
+INFO  20:49:22,567 - Program(
+  ProgramI(
+   test
+  ) [ProgramI]
+  ConVarV(
+    ConVarV(
+      ConVarV(
+        ConVarC(
+          ConVarE(
+          ) [ConVarE]
+          ConC(
+            ConCC(
+              Type(
+               int
+              ) [Type]
+             ll
+              NumCharBoolN(
+               5
+              ) [NumCharBoolN]
+            ) [ConCC]
+            ConEndE(
+            ) [ConEndE]
+          ) [ConC]
+        ) [ConVarC]
+        Var(
+          VarG1V(
+            Type(
+             int
+            ) [Type]
+           x
+          ) [VarG1V]
+          VarEndR(
+            VarEndE(
+            ) [VarEndE]
+            VarVG(
+             y
+            ) [VarVG]
+          ) [VarEndR]
+        ) [Var]
+      ) [ConVarV]
+      Var(
+        VarG1V(
+          Type(
+           int
+          ) [Type]
+         a
+        ) [VarG1V]
+        VarEndR(
+          VarEndE(
+          ) [VarEndE]
+          VarVG(
+           n
+          ) [VarVG]
+        ) [VarEndR]
+      ) [Var]
+    ) [ConVarV]
+    Var(
+      VarG1V(
+        Type(
+         char
+        ) [Type]
+       p
+      ) [VarG1V]
+      VarEndE(
+      ) [VarEndE]
+    ) [Var]
+  ) [ConVarV]
+  MethodDecl(
+    MethodSignature(
+     main
+    ) [MethodSignature]
+    VarMDR(
+      VarMDR(
+        VarMDE(
+        ) [VarMDE]
+        VarL(
+          Type(
+           int
+          ) [Type]
+          VarAL(
+           c
+          ) [VarAL]
+          VarEndEL(
+          ) [VarEndEL]
+        ) [VarL]
+      ) [VarMDR]
+      VarL(
+        Type(
+         int
+        ) [Type]
+        VarVL(
+         k
+        ) [VarVL]
+        VarEndEL(
+        ) [VarEndEL]
+      ) [VarL]
+    ) [VarMDR]
+    StatementMDR(
+      StatementMDE(
+      ) [StatementMDE]
+      StatementDS(
+        DesignatorStMeth(
+          DesignatorV(
+           noelle
+          ) [DesignatorV]
+          ActParsDSAP(
+            ActPars(
+              Expr(
+                AddopTermT(
+                  Term(
+                    MulopFactorF(
+                      FactorE(
+                        FactorDes(
+                          DesignatorV(
+                           p
+                          ) [DesignatorV]
+                        ) [FactorDes]
+                      ) [FactorE]
+                    ) [MulopFactorF]
+                  ) [Term]
+                ) [AddopTermT]
+              ) [Expr]
+              ExprEndE(
+              ) [ExprEndE]
+            ) [ActPars]
+          ) [ActParsDSAP]
+        ) [DesignatorStMeth]
+      ) [StatementDS]
+    ) [StatementMDR]
+  ) [MethodDecl]
+) [Program]
+INFO  20:49:22,568 - =====================================================================
+ERROR 20:49:22,581 - Ne postoji promenljiva: noelle na liniji 8

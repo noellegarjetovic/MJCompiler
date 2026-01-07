@@ -1,0 +1,21 @@
+program p
+{
+    int f(int x) {
+        return x;
+    }
+
+    void main() int a[],r;{
+
+        a = new int[2];
+        a[0] = 1;
+        a[1] = 2;
+
+        r = f map a;
+
+        if (r > 2) {
+            print(1);
+        } else {
+            print(0);
+        }
+    }
+}

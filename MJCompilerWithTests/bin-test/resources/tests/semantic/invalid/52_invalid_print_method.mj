@@ -1,0 +1,8 @@
+program p {
+    void doSomething() {}
+    int printSomething(){return 5;}
+    void main() { 
+        print(doSomething(),5); 
+        print(printSomething);
+    }
+}

@@ -1,0 +1,95 @@
+INFO  22:30:32,410 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJCompilerC\test\program.mj
+INFO  22:30:32,475 - #2 program
+INFO  22:30:32,475 - #45 p
+INFO  22:30:32,475 - #24 {
+INFO  22:30:32,476 - #45 int
+INFO  22:30:32,477 - #45 getValue
+INFO  22:30:32,477 - #20 (
+INFO  22:30:32,477 - #21 )
+INFO  22:30:32,479 - #24 {
+INFO  22:30:32,480 - #29 return
+INFO  22:30:32,481 - #46 5
+INFO  22:30:32,481 - #17 ;
+INFO  22:30:32,481 - #25 }
+INFO  22:30:32,483 - #7 void
+INFO  22:30:32,483 - #45 main
+INFO  22:30:32,483 - #20 (
+INFO  22:30:32,483 - #21 )
+INFO  22:30:32,483 - #24 {
+INFO  22:30:32,483 - #6 read
+INFO  22:30:32,484 - #20 (
+INFO  22:30:32,484 - #45 getValue
+INFO  22:30:32,484 - #21 )
+INFO  22:30:32,492 - #17 ;
+INFO  22:30:32,492 - #25 }
+INFO  22:30:32,492 - #25 }
+INFO  22:30:32,493 - Program(
+  ProgramName(
+   p
+  ) [ProgramName]
+  ConVarE(
+  ) [ConVarE]
+  MethodDeclR(
+    MethodDeclR(
+      MethodDeclE(
+      ) [MethodDeclE]
+      MethodDecl(
+        MethodSignature(
+          MethodSignatureT(
+            Type(
+             int
+            ) [Type]
+           getValue
+          ) [MethodSignatureT]
+          FormParsMSE(
+          ) [FormParsMSE]
+        ) [MethodSignature]
+        VarMDE(
+        ) [VarMDE]
+        StatementMDR(
+          StatementMDE(
+          ) [StatementMDE]
+          StatementReturnExpr(
+            Expr1(
+              AddopTermT(
+                Term(
+                  MulopFactorF(
+                    FactorE(
+                      FactorNum(
+                       5
+                      ) [FactorNum]
+                    ) [FactorE]
+                  ) [MulopFactorF]
+                ) [Term]
+              ) [AddopTermT]
+            ) [Expr1]
+          ) [StatementReturnExpr]
+        ) [StatementMDR]
+      ) [MethodDecl]
+    ) [MethodDeclR]
+    MethodDecl(
+      MethodSignature(
+        MethodSignatureV(
+         main
+        ) [MethodSignatureV]
+        FormParsMSE(
+        ) [FormParsMSE]
+      ) [MethodSignature]
+      VarMDE(
+      ) [VarMDE]
+      StatementMDR(
+        StatementMDE(
+        ) [StatementMDE]
+        StatementRead(
+          DesignatorV(
+           getValue
+          ) [DesignatorV]
+        ) [StatementRead]
+      ) [StatementMDR]
+    ) [MethodDecl]
+  ) [MethodDeclR]
+) [Program]
+INFO  22:30:32,494 - =====================================================================
+ERROR 22:30:32,502 - Neodgovarajuci pomenljiva pri pokusaju read operacijegetValue na liniji 4
+INFO  22:30:32,503 - =====================================================================
+INFO  22:30:32,503 - Generisanje NIJE uspesno zavrseno

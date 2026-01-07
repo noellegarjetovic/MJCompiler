@@ -1,0 +1,214 @@
+INFO  22:09:35,246 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJCompilerC\test\program.mj
+INFO  22:09:35,340 - #2 program
+INFO  22:09:35,340 - #45 p
+INFO  22:09:35,340 - #42 class
+INFO  22:09:35,343 - #45 Point
+INFO  22:09:35,343 - #24 {
+INFO  22:09:35,344 - #45 bool
+INFO  22:09:35,345 - #45 x
+INFO  22:09:35,347 - #17 ;
+INFO  22:09:35,348 - #45 int
+INFO  22:09:35,349 - #45 y
+INFO  22:09:35,349 - #17 ;
+INFO  22:09:35,350 - #25 }
+INFO  22:09:35,350 - #45 Point
+INFO  22:09:35,351 - #45 p
+INFO  22:09:35,352 - #17 ;
+INFO  22:09:35,353 - #24 {
+INFO  22:09:35,353 - #7 void
+INFO  22:09:35,356 - #45 main
+INFO  22:09:35,356 - #20 (
+INFO  22:09:35,356 - #21 )
+INFO  22:09:35,358 - #24 {
+INFO  22:09:35,360 - #45 p
+INFO  22:09:35,361 - #14 =
+INFO  22:09:35,362 - #4 new
+INFO  22:09:35,364 - #45 Point
+INFO  22:09:35,364 - #20 (
+INFO  22:09:35,364 - #21 )
+INFO  22:09:35,366 - #17 ;
+INFO  22:09:35,368 - #45 p
+INFO  22:09:35,368 - #19 .
+INFO  22:09:35,368 - #45 x
+INFO  22:09:35,368 - #14 =
+INFO  22:09:35,369 - #47 0
+INFO  22:09:35,369 - #17 ;
+INFO  22:09:35,369 - #45 p
+INFO  22:09:35,369 - #19 .
+INFO  22:09:35,369 - #45 y
+INFO  22:09:35,370 - #14 =
+INFO  22:09:35,370 - #46 20
+INFO  22:09:35,370 - #17 ;
+INFO  22:09:35,371 - #25 }
+INFO  22:09:35,371 - #25 }
+INFO  22:09:35,374 - Program(
+  ProgramName(
+   p
+  ) [ProgramName]
+  ConVarV(
+    ConVarClass(
+      ConVarE(
+      ) [ConVarE]
+      ClassDeclNM(
+        ClassName(
+         Point
+          ExtendsE(
+          ) [ExtendsE]
+        ) [ClassName]
+        VarMDR(
+          VarMDR(
+            VarMDE(
+            ) [VarMDE]
+            VarL(
+              Type(
+               bool
+              ) [Type]
+              VarVL(
+               x
+              ) [VarVL]
+              VarEndEL(
+              ) [VarEndEL]
+            ) [VarL]
+          ) [VarMDR]
+          VarL(
+            Type(
+             int
+            ) [Type]
+            VarVL(
+             y
+            ) [VarVL]
+            VarEndEL(
+            ) [VarEndEL]
+          ) [VarL]
+        ) [VarMDR]
+        CloseBraceDerived1(
+        ) [CloseBraceDerived1]
+      ) [ClassDeclNM]
+    ) [ConVarClass]
+    Var(
+      VarG1V(
+        Type(
+         Point
+        ) [Type]
+       p
+      ) [VarG1V]
+      VarEndE(
+      ) [VarEndE]
+    ) [Var]
+  ) [ConVarV]
+  MethodDeclR(
+    MethodDeclE(
+    ) [MethodDeclE]
+    MethodDecl(
+      MethodSignature(
+        MethodSignatureV(
+         main
+        ) [MethodSignatureV]
+        FormParsMSE(
+        ) [FormParsMSE]
+      ) [MethodSignature]
+      VarMDE(
+      ) [VarMDE]
+      StatementMDR(
+        StatementMDR(
+          StatementMDR(
+            StatementMDE(
+            ) [StatementMDE]
+            StatementDS(
+              DesignatorStAAE(
+                DesignatorV(
+                 p
+                ) [DesignatorV]
+                Assignop(
+                ) [Assignop]
+                DesignatorStA(
+                  Expr1(
+                    AddopTermT(
+                      Term(
+                        MulopFactorF(
+                          FactorE(
+                            FactorNewObject(
+                              Type(
+                               Point
+                              ) [Type]
+                              ActParsDSE(
+                              ) [ActParsDSE]
+                            ) [FactorNewObject]
+                          ) [FactorE]
+                        ) [MulopFactorF]
+                      ) [Term]
+                    ) [AddopTermT]
+                  ) [Expr1]
+                ) [DesignatorStA]
+              ) [DesignatorStAAE]
+            ) [StatementDS]
+          ) [StatementMDR]
+          StatementDS(
+            DesignatorStAAE(
+              DesignatorDot(
+                DesignatorV(
+                 p
+                ) [DesignatorV]
+               x
+              ) [DesignatorDot]
+              Assignop(
+              ) [Assignop]
+              DesignatorStA(
+                Expr1(
+                  AddopTermT(
+                    Term(
+                      MulopFactorF(
+                        FactorE(
+                          FactorBool(
+                           0
+                          ) [FactorBool]
+                        ) [FactorE]
+                      ) [MulopFactorF]
+                    ) [Term]
+                  ) [AddopTermT]
+                ) [Expr1]
+              ) [DesignatorStA]
+            ) [DesignatorStAAE]
+          ) [StatementDS]
+        ) [StatementMDR]
+        StatementDS(
+          DesignatorStAAE(
+            DesignatorDot(
+              DesignatorV(
+               p
+              ) [DesignatorV]
+             y
+            ) [DesignatorDot]
+            Assignop(
+            ) [Assignop]
+            DesignatorStA(
+              Expr1(
+                AddopTermT(
+                  Term(
+                    MulopFactorF(
+                      FactorE(
+                        FactorNum(
+                         20
+                        ) [FactorNum]
+                      ) [FactorE]
+                    ) [MulopFactorF]
+                  ) [Term]
+                ) [AddopTermT]
+              ) [Expr1]
+            ) [DesignatorStA]
+          ) [DesignatorStAAE]
+        ) [StatementDS]
+      ) [StatementMDR]
+    ) [MethodDecl]
+  ) [MethodDeclR]
+) [Program]
+INFO  22:09:35,376 - =====================================================================
+ERROR 22:09:35,387 - Vec definisana promenljiva: p na liniji 6
+ERROR 22:09:35,388 - Promenljiva p nije odgovarajuceg tipa na liniji 9
+ERROR 22:09:35,388 - Pokusaj dodele neodgovarajucem tipu noObj na liniji 9
+ERROR 22:09:35,388 - Promenljiva p nije odgovarajuceg tipa na liniji 10
+ERROR 22:09:35,388 - Pokusaj dodele neodgovarajucem tipu noObj na liniji 10
+ERROR 22:09:35,388 - Promenljiva p nije odgovarajuceg tipa na liniji 11
+ERROR 22:09:35,389 - Pokusaj dodele neodgovarajucem tipu noObj na liniji 11
+INFO  22:09:35,389 - =====================================================================
+INFO  22:09:35,389 - Generisanje NIJE uspesno zavrseno

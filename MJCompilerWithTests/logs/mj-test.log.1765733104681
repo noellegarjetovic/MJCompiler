@@ -1,0 +1,89 @@
+INFO  18:24:40,986 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJCompilerWithTest\MJCompilerWithTests\test\program.mj
+INFO  18:24:41,027 - #2 program
+INFO  18:24:41,027 - #45 p
+INFO  18:24:41,027 - #24 {
+INFO  18:24:41,029 - #7 void
+INFO  18:24:41,029 - #45 main
+INFO  18:24:41,030 - #20 (
+INFO  18:24:41,030 - #21 )
+INFO  18:24:41,030 - #45 char
+INFO  18:24:41,031 - #45 c
+INFO  18:24:41,032 - #17 ;
+INFO  18:24:41,033 - #24 {
+INFO  18:24:41,034 - #6 read
+INFO  18:24:41,035 - #20 (
+INFO  18:24:41,035 - #45 c
+INFO  18:24:41,035 - #21 )
+INFO  18:24:41,035 - #17 ;
+INFO  18:24:41,035 - #5 print
+INFO  18:24:41,035 - #20 (
+INFO  18:24:41,035 - #45 c
+INFO  18:24:41,035 - #21 )
+INFO  18:24:41,044 - #17 ;
+INFO  18:24:41,044 - #25 }
+INFO  18:24:41,044 - #25 }
+INFO  18:24:41,046 - Program(
+  ProgramName(
+   p
+  ) [ProgramName]
+  ConVarE(
+  ) [ConVarE]
+  MethodDeclR(
+    MethodDeclE(
+    ) [MethodDeclE]
+    MethodDecl(
+      MethodSignature(
+        MethodSignatureV(
+         main
+        ) [MethodSignatureV]
+        FormParsMSE(
+        ) [FormParsMSE]
+      ) [MethodSignature]
+      VarMDR(
+        VarMDE(
+        ) [VarMDE]
+        VarL(
+          Type(
+           char
+          ) [Type]
+          VarVL(
+           c
+          ) [VarVL]
+          VarEndEL(
+          ) [VarEndEL]
+        ) [VarL]
+      ) [VarMDR]
+      StatementMDR(
+        StatementMDR(
+          StatementMDE(
+          ) [StatementMDE]
+          StatementRead(
+            DesignatorV(
+             c
+            ) [DesignatorV]
+          ) [StatementRead]
+        ) [StatementMDR]
+        StatementPrint1(
+          Expr1(
+            AddopTermT(
+              Term(
+                MulopFactorF(
+                  FactorE(
+                    FactorDes(
+                      DesignatorV(
+                       c
+                      ) [DesignatorV]
+                    ) [FactorDes]
+                  ) [FactorE]
+                ) [MulopFactorF]
+              ) [Term]
+            ) [AddopTermT]
+          ) [Expr1]
+        ) [StatementPrint1]
+      ) [StatementMDR]
+    ) [MethodDecl]
+  ) [MethodDeclR]
+) [Program]
+INFO  18:24:41,046 - =====================================================================
+INFO  18:24:41,052 - =====================================================================
+INFO  18:24:41,056 - Generisanje uspesno zavrseno

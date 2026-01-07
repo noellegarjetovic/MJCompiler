@@ -1,0 +1,11 @@
+program p {
+    int square(int x) {
+        return x * x;
+    }
+
+    void main() int a;{
+        
+        a = square(7);
+        print(a);
+    }
+}

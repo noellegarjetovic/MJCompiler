@@ -1,0 +1,15 @@
+program p
+int i; int j;
+{
+    void main() {
+        i = 0;
+        do {
+            j = 0;
+            do {
+                print(j);
+                j = j + 1;
+            } while (j < 2);
+            i = i + 1;
+        } while (i < 2);
+    }
+}

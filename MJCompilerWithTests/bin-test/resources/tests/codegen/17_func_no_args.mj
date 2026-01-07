@@ -1,0 +1,11 @@
+program test {
+    int getValue() {
+        return 10;
+    }
+
+    void main() int x;{
+        
+        x = getValue();
+        print(x);  
+    }
+}

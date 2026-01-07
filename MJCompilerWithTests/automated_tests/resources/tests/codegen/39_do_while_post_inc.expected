@@ -1,0 +1,18 @@
+enter 0 0
+const_0
+putstatic 0
+getstatic 0
+const_0
+print
+getstatic 0
+const_3
+jge 6 
+jmp 6 
+jmp 14
+getstatic 0
+const_1
+add
+putstatic 0
+jmp -26 
+exit
+return

@@ -1,0 +1,114 @@
+INFO  09:25:39,737 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJProject\test\program.mj
+INFO  09:25:39,795 - #2 program
+INFO  09:25:39,795 - #26 test
+INFO  09:25:39,795 - #3 const
+INFO  09:25:39,797 - #26 char
+INFO  09:25:39,797 - #26 k
+INFO  09:25:39,798 - #14 =
+INFO  09:25:39,798 - #29 j
+INFO  09:25:39,798 - #17 ;
+INFO  09:25:39,801 - #26 int
+INFO  09:25:39,803 - #26 k
+INFO  09:25:39,803 - #18 ,
+INFO  09:25:39,805 - #26 l
+INFO  09:25:39,805 - #18 ,
+INFO  09:25:39,805 - #26 k
+INFO  09:25:39,805 - #17 ;
+INFO  09:25:39,806 - #24 {
+INFO  09:25:39,807 - #7 void
+INFO  09:25:39,807 - #26 main
+INFO  09:25:39,807 - #20 (
+INFO  09:25:39,807 - #21 )
+INFO  09:25:39,808 - #24 {
+INFO  09:25:39,811 - #26 x
+INFO  09:25:39,812 - #14 =
+INFO  09:25:39,814 - #27 5
+INFO  09:25:39,815 - #17 ;
+INFO  09:25:39,820 - #25 }
+INFO  09:25:39,820 - #25 }
+INFO  09:25:39,822 - Program(
+  ProgramI(
+   test
+  ) [ProgramI]
+  ConVarV(
+    ConVarC(
+      ConVarE(
+      ) [ConVarE]
+      ConC(
+        ConCC(
+          Type(
+           char
+          ) [Type]
+         k
+          NumCharBoolC(
+           j
+          ) [NumCharBoolC]
+        ) [ConCC]
+        ConEndE(
+        ) [ConEndE]
+      ) [ConC]
+    ) [ConVarC]
+    Var(
+      Type(
+       int
+      ) [Type]
+      VarVGBC(
+       k
+      ) [VarVGBC]
+      VarEndR(
+        VarEndR(
+          VarEndE(
+          ) [VarEndE]
+          VarVG(
+           l
+          ) [VarVG]
+        ) [VarEndR]
+        VarVG(
+         k
+        ) [VarVG]
+      ) [VarEndR]
+    ) [Var]
+  ) [ConVarV]
+  MethodDecl(
+    MethodSignature(
+     main
+    ) [MethodSignature]
+    VarMDE(
+    ) [VarMDE]
+    StatementMDR(
+      StatementMDE(
+      ) [StatementMDE]
+      StatementDS(
+        DesignatorStatementP(
+          Designator(
+           x
+            DesignatorEndE(
+            ) [DesignatorEndE]
+          ) [Designator]
+          DesignatorStPEndAE(
+            Assignop(
+            ) [Assignop]
+            Expr(
+              Term(
+                FactorE(
+                  FactorNum(
+                   5
+                  ) [FactorNum]
+                ) [FactorE]
+                MulopFactorE(
+                ) [MulopFactorE]
+              ) [Term]
+              AddopTermE(
+              ) [AddopTermE]
+            ) [Expr]
+          ) [DesignatorStPEndAE]
+        ) [DesignatorStatementP]
+      ) [StatementDS]
+    ) [StatementMDR]
+  ) [MethodDecl]
+) [Program]
+INFO  09:25:39,824 - =====================================================================
+ERROR 09:25:39,837 - Vec definisana promenljiva: k na liniji 3
+ERROR 09:25:39,837 - Vec definisana promenljiva: k na liniji 3
+INFO  09:25:39,837 - =====================================================================
+INFO  09:25:39,838 - Parsiranje NIJE uspesno zavrsseno

@@ -1,0 +1,10 @@
+program p 
+int a[], b[];
+{
+    void main() {
+        a = new int[3];
+        b = new int[3];
+        a[0] = 7;
+        b[0] = a[0];
+    }
+}

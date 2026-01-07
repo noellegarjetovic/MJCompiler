@@ -1,0 +1,151 @@
+INFO  17:20:54,658 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJProject\test\program.mj
+INFO  17:20:54,679 - #2 program
+INFO  17:20:54,679 - #26 test
+INFO  17:20:54,679 - #3 const
+INFO  17:20:54,680 - #26 int
+INFO  17:20:54,680 - #26 k
+INFO  17:20:54,680 - #14 =
+INFO  17:20:54,680 - #27 5
+INFO  17:20:54,681 - #17 ;
+INFO  17:20:54,681 - #26 int
+INFO  17:20:54,683 - #26 x
+INFO  17:20:54,683 - #18 ,
+INFO  17:20:54,683 - #26 y
+INFO  17:20:54,683 - #17 ;
+INFO  17:20:54,683 - #26 int
+INFO  17:20:54,685 - #27 123
+ERROR 17:20:54,685 - 
+Sintaksna greska na liniji 4
+INFO  17:20:54,685 - #18 ,
+INFO  17:20:54,685 - #26 n
+INFO  17:20:54,685 - #17 ;
+INFO  17:20:54,686 - #24 {
+ERROR 17:20:54,686 - Oporavak od greske u globalnoj promenljivoj. Linija 8
+INFO  17:20:54,686 - #7 void
+INFO  17:20:54,686 - #26 main
+INFO  17:20:54,686 - #20 (
+INFO  17:20:54,686 - #21 )
+INFO  17:20:54,686 - #26 int
+INFO  17:20:54,687 - #26 c
+INFO  17:20:54,687 - #22 [
+INFO  17:20:54,687 - #23 ]
+INFO  17:20:54,687 - #17 ;
+INFO  17:20:54,688 - #26 int
+INFO  17:20:54,688 - #26 k
+INFO  17:20:54,688 - #17 ;
+INFO  17:20:54,688 - #24 {
+INFO  17:20:54,689 - #5 print
+INFO  17:20:54,689 - #20 (
+INFO  17:20:54,689 - #10 -
+INFO  17:20:54,689 - #27 1
+INFO  17:20:54,689 - #21 )
+INFO  17:20:54,691 - #17 ;
+INFO  17:20:54,691 - #25 }
+INFO  17:20:54,692 - #25 }
+INFO  17:20:54,694 - Program(
+  ProgramI(
+   test
+  ) [ProgramI]
+  ConVarV(
+    ConVarV(
+      ConVarC(
+        ConVarE(
+        ) [ConVarE]
+        ConC(
+          ConCC(
+            Type(
+             int
+            ) [Type]
+           k
+            NumCharBoolN(
+             5
+            ) [NumCharBoolN]
+          ) [ConCC]
+          ConEndE(
+          ) [ConEndE]
+        ) [ConC]
+      ) [ConVarC]
+      Var(
+        VarG1V(
+          Type(
+           int
+          ) [Type]
+         x
+        ) [VarG1V]
+        VarEndR(
+          VarEndE(
+          ) [VarEndE]
+          VarVG(
+           y
+          ) [VarVG]
+        ) [VarEndR]
+      ) [Var]
+    ) [ConVarV]
+    Var(
+      VarErrG1(
+      ) [VarErrG1]
+      VarEndR(
+        VarEndE(
+        ) [VarEndE]
+        VarVG(
+         n
+        ) [VarVG]
+      ) [VarEndR]
+    ) [Var]
+  ) [ConVarV]
+  MethodDecl(
+    MethodSignature(
+     main
+    ) [MethodSignature]
+    VarMDR(
+      VarMDR(
+        VarMDE(
+        ) [VarMDE]
+        VarL(
+          Type(
+           int
+          ) [Type]
+          VarAL(
+           c
+          ) [VarAL]
+          VarEndEL(
+          ) [VarEndEL]
+        ) [VarL]
+      ) [VarMDR]
+      VarL(
+        Type(
+         int
+        ) [Type]
+        VarVL(
+         k
+        ) [VarVL]
+        VarEndEL(
+        ) [VarEndEL]
+      ) [VarL]
+    ) [VarMDR]
+    StatementMDR(
+      StatementMDE(
+      ) [StatementMDE]
+      StatementPrint(
+        Expr(
+          Term(
+            FactorM(
+              FactorNum(
+               1
+              ) [FactorNum]
+            ) [FactorM]
+            MulopFactorE(
+            ) [MulopFactorE]
+          ) [Term]
+          AddopTermE(
+          ) [AddopTermE]
+        ) [Expr]
+        NumSPE(
+        ) [NumSPE]
+      ) [StatementPrint]
+    ) [StatementMDR]
+  ) [MethodDecl]
+) [Program]
+INFO  17:20:54,695 - =====================================================================
+INFO  17:20:54,698 - =====================================================================
+INFO  17:20:54,699 - Parsiranje NIJE uspesno zavrsseno

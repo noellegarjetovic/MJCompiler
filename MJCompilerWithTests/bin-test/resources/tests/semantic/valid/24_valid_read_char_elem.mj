@@ -1,0 +1,8 @@
+program p 
+char buffer[];
+{
+    void main() { 
+        buffer = new char[10];
+        read(buffer[0]);
+    }
+}

@@ -1,0 +1,271 @@
+INFO  23:26:43,575 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJCompilerC\test\program.mj
+INFO  23:26:43,636 - #2 program
+INFO  23:26:43,636 - #45 p
+INFO  23:26:43,636 - #42 class
+INFO  23:26:43,637 - #45 B
+INFO  23:26:43,637 - #24 {
+INFO  23:26:43,639 - #24 {
+INFO  23:26:43,640 - #45 int
+INFO  23:26:43,641 - #45 getValue
+INFO  23:26:43,642 - #20 (
+INFO  23:26:43,642 - #21 )
+INFO  23:26:43,643 - #24 {
+INFO  23:26:43,645 - #29 return
+INFO  23:26:43,646 - #46 42
+INFO  23:26:43,646 - #17 ;
+INFO  23:26:43,647 - #25 }
+INFO  23:26:43,647 - #25 }
+INFO  23:26:43,648 - #25 }
+INFO  23:26:43,648 - #42 class
+INFO  23:26:43,650 - #45 A
+INFO  23:26:43,650 - #24 {
+INFO  23:26:43,650 - #24 {
+INFO  23:26:43,652 - #45 B
+INFO  23:26:43,653 - #45 getB
+INFO  23:26:43,653 - #20 (
+INFO  23:26:43,653 - #21 )
+INFO  23:26:43,653 - #24 {
+INFO  23:26:43,653 - #29 return
+INFO  23:26:43,653 - #4 new
+INFO  23:26:43,653 - #45 B
+INFO  23:26:43,653 - #20 (
+INFO  23:26:43,653 - #21 )
+INFO  23:26:43,654 - #17 ;
+INFO  23:26:43,654 - #25 }
+INFO  23:26:43,654 - #25 }
+INFO  23:26:43,654 - #25 }
+INFO  23:26:43,654 - #24 {
+INFO  23:26:43,654 - #7 void
+INFO  23:26:43,654 - #45 main
+INFO  23:26:43,654 - #20 (
+INFO  23:26:43,654 - #21 )
+INFO  23:26:43,654 - #45 A
+INFO  23:26:43,654 - #45 a
+INFO  23:26:43,654 - #17 ;
+INFO  23:26:43,656 - #45 int
+INFO  23:26:43,657 - #45 val
+INFO  23:26:43,657 - #17 ;
+INFO  23:26:43,657 - #24 {
+INFO  23:26:43,657 - #45 a
+INFO  23:26:43,657 - #14 =
+INFO  23:26:43,657 - #4 new
+INFO  23:26:43,658 - #45 A
+INFO  23:26:43,658 - #20 (
+INFO  23:26:43,658 - #21 )
+INFO  23:26:43,658 - #17 ;
+INFO  23:26:43,659 - #45 val
+INFO  23:26:43,659 - #14 =
+INFO  23:26:43,659 - #45 a
+INFO  23:26:43,659 - #19 .
+INFO  23:26:43,659 - #45 getB
+INFO  23:26:43,659 - #20 (
+INFO  23:26:43,659 - #21 )
+INFO  23:26:43,661 - #19 .
+ERROR 23:26:43,661 - 
+Sintaksna greska na liniji 18
+INFO  23:26:43,661 - #45 getValue
+INFO  23:26:43,661 - #20 (
+INFO  23:26:43,661 - #21 )
+INFO  23:26:43,662 - #17 ;
+INFO  23:26:43,662 - #25 }
+INFO  23:26:43,662 - #25 }
+ERROR 23:26:43,662 - Oporavak od greske pri konstrukciji iskaza dodele 18
+INFO  23:26:43,665 - Program(
+  ProgramName(
+   p
+  ) [ProgramName]
+  ConVarClass(
+    ConVarClass(
+      ConVarE(
+      ) [ConVarE]
+      ClassDeclM(
+        ClassName(
+         B
+          ExtendsE(
+          ) [ExtendsE]
+        ) [ClassName]
+        VarMDE(
+        ) [VarMDE]
+        Openbrace(
+        ) [Openbrace]
+        MethodDeclR(
+          MethodDeclE(
+          ) [MethodDeclE]
+          MethodDecl(
+            MethodSignature(
+              MethodSignatureT(
+                Type(
+                 int
+                ) [Type]
+               getValue
+              ) [MethodSignatureT]
+              FormParsMSE(
+              ) [FormParsMSE]
+            ) [MethodSignature]
+            VarMDE(
+            ) [VarMDE]
+            StatementMDR(
+              StatementMDE(
+              ) [StatementMDE]
+              StatementReturnExpr(
+                Expr1(
+                  AddopTermT(
+                    Term(
+                      MulopFactorF(
+                        FactorE(
+                          FactorNum(
+                           42
+                          ) [FactorNum]
+                        ) [FactorE]
+                      ) [MulopFactorF]
+                    ) [Term]
+                  ) [AddopTermT]
+                ) [Expr1]
+              ) [StatementReturnExpr]
+            ) [StatementMDR]
+          ) [MethodDecl]
+        ) [MethodDeclR]
+      ) [ClassDeclM]
+    ) [ConVarClass]
+    ClassDeclM(
+      ClassName(
+       A
+        ExtendsE(
+        ) [ExtendsE]
+      ) [ClassName]
+      VarMDE(
+      ) [VarMDE]
+      Openbrace(
+      ) [Openbrace]
+      MethodDeclR(
+        MethodDeclE(
+        ) [MethodDeclE]
+        MethodDecl(
+          MethodSignature(
+            MethodSignatureT(
+              Type(
+               B
+              ) [Type]
+             getB
+            ) [MethodSignatureT]
+            FormParsMSE(
+            ) [FormParsMSE]
+          ) [MethodSignature]
+          VarMDE(
+          ) [VarMDE]
+          StatementMDR(
+            StatementMDE(
+            ) [StatementMDE]
+            StatementReturnExpr(
+              Expr1(
+                AddopTermT(
+                  Term(
+                    MulopFactorF(
+                      FactorE(
+                        FactorNewObject(
+                          Type(
+                           B
+                          ) [Type]
+                          ActParsDSE(
+                          ) [ActParsDSE]
+                        ) [FactorNewObject]
+                      ) [FactorE]
+                    ) [MulopFactorF]
+                  ) [Term]
+                ) [AddopTermT]
+              ) [Expr1]
+            ) [StatementReturnExpr]
+          ) [StatementMDR]
+        ) [MethodDecl]
+      ) [MethodDeclR]
+    ) [ClassDeclM]
+  ) [ConVarClass]
+  MethodDeclR(
+    MethodDeclE(
+    ) [MethodDeclE]
+    MethodDecl(
+      MethodSignature(
+        MethodSignatureV(
+         main
+        ) [MethodSignatureV]
+        FormParsMSE(
+        ) [FormParsMSE]
+      ) [MethodSignature]
+      VarMDR(
+        VarMDR(
+          VarMDE(
+          ) [VarMDE]
+          VarL(
+            Type(
+             A
+            ) [Type]
+            VarVL(
+             a
+            ) [VarVL]
+            VarEndEL(
+            ) [VarEndEL]
+          ) [VarL]
+        ) [VarMDR]
+        VarL(
+          Type(
+           int
+          ) [Type]
+          VarVL(
+           val
+          ) [VarVL]
+          VarEndEL(
+          ) [VarEndEL]
+        ) [VarL]
+      ) [VarMDR]
+      StatementMDR(
+        StatementMDR(
+          StatementMDE(
+          ) [StatementMDE]
+          StatementDS(
+            DesignatorStAAE(
+              DesignatorV(
+               a
+              ) [DesignatorV]
+              Assignop(
+              ) [Assignop]
+              DesignatorStA(
+                Expr1(
+                  AddopTermT(
+                    Term(
+                      MulopFactorF(
+                        FactorE(
+                          FactorNewObject(
+                            Type(
+                             A
+                            ) [Type]
+                            ActParsDSE(
+                            ) [ActParsDSE]
+                          ) [FactorNewObject]
+                        ) [FactorE]
+                      ) [MulopFactorF]
+                    ) [Term]
+                  ) [AddopTermT]
+                ) [Expr1]
+              ) [DesignatorStA]
+            ) [DesignatorStAAE]
+          ) [StatementDS]
+        ) [StatementMDR]
+        StatementDS(
+          DesignatorStAAE(
+            DesignatorV(
+             val
+            ) [DesignatorV]
+            Assignop(
+            ) [Assignop]
+            DesignatorStErr(
+            ) [DesignatorStErr]
+          ) [DesignatorStAAE]
+        ) [StatementDS]
+      ) [StatementMDR]
+    ) [MethodDecl]
+  ) [MethodDeclR]
+) [Program]
+INFO  23:26:43,665 - =====================================================================
+ERROR 23:26:43,674 - Izraz sa desne strane nema definisan tip na liniji 18
+INFO  23:26:43,674 - =====================================================================
+INFO  23:26:43,674 - Generisanje NIJE uspesno zavrseno

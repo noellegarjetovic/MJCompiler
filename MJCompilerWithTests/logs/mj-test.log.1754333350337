@@ -1,0 +1,64 @@
+INFO  20:48:50,993 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJProject\test\program.mj
+INFO  20:48:51,015 - #2 program
+INFO  20:48:51,015 - #26 test301
+INFO  20:48:51,015 - #3 const
+INFO  20:48:51,016 - #26 int
+INFO  20:48:51,016 - #26 nula
+INFO  20:48:51,017 - #14 =
+INFO  20:48:51,017 - #27 6
+INFO  20:48:51,017 - #18 ,
+INFO  20:48:51,018 - #26 nula
+INFO  20:48:51,018 - #14 =
+INFO  20:48:51,018 - #27 7
+INFO  20:48:51,018 - #17 ;
+INFO  20:48:51,018 - #24 {
+INFO  20:48:51,018 - #7 void
+INFO  20:48:51,019 - #26 main
+INFO  20:48:51,019 - #20 (
+INFO  20:48:51,019 - #21 )
+INFO  20:48:51,019 - #24 {
+INFO  20:48:51,020 - #25 }
+INFO  20:48:51,020 - #25 }
+INFO  20:48:51,022 - Program(
+  ProgramI(
+   test301
+  ) [ProgramI]
+  ConVarC(
+    ConVarE(
+    ) [ConVarE]
+    ConC(
+      Type(
+       int
+      ) [Type]
+     nula
+      NumCharBoolN(
+       6
+      ) [NumCharBoolN]
+      ConEndR(
+        ConEndE(
+        ) [ConEndE]
+       nula
+        NumCharBoolN(
+         7
+        ) [NumCharBoolN]
+      ) [ConEndR]
+    ) [ConC]
+  ) [ConVarC]
+  MethodDeclPR(
+    MethodDeclE(
+    ) [MethodDeclE]
+    MethodDecl(
+      MethodSignature(
+       main
+      ) [MethodSignature]
+      VarMDE(
+      ) [VarMDE]
+      StatementMDE(
+      ) [StatementMDE]
+    ) [MethodDecl]
+  ) [MethodDeclPR]
+) [Program]
+INFO  20:48:51,022 - =====================================================================
+ERROR 20:48:51,027 - Vec deklarisana konstanta: nula na liniji 5
+INFO  20:48:51,027 - =====================================================================
+INFO  20:48:51,027 - Parsiranje NIJE uspesno zavrsseno

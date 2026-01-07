@@ -1,0 +1,23 @@
+program p
+
+interface I {
+    int f(int x);
+}
+
+class A extends I {{
+    int f(int x) {
+        return 3;
+    }}
+}
+
+{
+    void main() A i;{
+        
+        i = new A();
+
+        if (i.f(i.f(5)) > 2)
+            print(1);
+        else
+            print(0);
+    }
+}

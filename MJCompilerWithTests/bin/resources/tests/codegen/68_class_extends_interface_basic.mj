@@ -1,0 +1,19 @@
+program p
+
+interface I {
+    int get();
+}
+
+class A extends I {{
+    int get() {
+        return 5;
+    }}
+}
+
+{
+    void main() A i;{
+        
+        i = new A();
+        print(i.get());
+    }
+}

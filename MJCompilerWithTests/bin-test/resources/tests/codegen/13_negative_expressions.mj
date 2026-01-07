@@ -1,0 +1,17 @@
+program p {
+    void main() int a, b, c;
+    {
+        a = -5;
+        print(a);       
+
+        b = 3 - -2;     
+        print(b);
+
+        c = -a + b * 2; 
+        print(c);
+
+
+        b = -3 * -2;       
+        print(b);
+    }
+}

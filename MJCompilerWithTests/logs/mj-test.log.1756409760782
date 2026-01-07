@@ -1,0 +1,173 @@
+INFO  21:35:48,383 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJCompiler\test\program.mj
+INFO  21:35:48,452 - #2 program
+INFO  21:35:48,452 - #42 test301
+INFO  21:35:48,452 - #3 const
+INFO  21:35:48,454 - #42 int
+INFO  21:35:48,454 - #42 nula
+INFO  21:35:48,456 - #14 =
+INFO  21:35:48,456 - #43 0
+INFO  21:35:48,456 - #17 ;
+INFO  21:35:48,458 - #3 const
+INFO  21:35:48,461 - #42 int
+INFO  21:35:48,461 - #42 jedan
+INFO  21:35:48,461 - #14 =
+INFO  21:35:48,461 - #43 1
+INFO  21:35:48,462 - #17 ;
+INFO  21:35:48,462 - #3 const
+INFO  21:35:48,462 - #42 int
+INFO  21:35:48,462 - #42 pet
+INFO  21:35:48,462 - #14 =
+INFO  21:35:48,462 - #43 5
+INFO  21:35:48,462 - #17 ;
+INFO  21:35:48,462 - #42 int
+INFO  21:35:48,470 - #42 niz
+INFO  21:35:48,470 - #22 [
+INFO  21:35:48,470 - #23 ]
+INFO  21:35:48,470 - #17 ;
+INFO  21:35:48,471 - #42 char
+INFO  21:35:48,473 - #42 nizch
+INFO  21:35:48,473 - #22 [
+INFO  21:35:48,473 - #23 ]
+INFO  21:35:48,474 - #17 ;
+INFO  21:35:48,474 - #42 int
+INFO  21:35:48,474 - #42 a
+INFO  21:35:48,474 - #17 ;
+INFO  21:35:48,474 - #42 set
+INFO  21:35:48,474 - #42 s1
+INFO  21:35:48,474 - #18 ,
+INFO  21:35:48,474 - #42 s2
+INFO  21:35:48,474 - #18 ,
+INFO  21:35:48,474 - #42 s3
+INFO  21:35:48,474 - #17 ;
+INFO  21:35:48,474 - #24 {
+INFO  21:35:48,474 - #7 void
+INFO  21:35:48,475 - #42 main
+INFO  21:35:48,475 - #20 (
+INFO  21:35:48,475 - #21 )
+INFO  21:35:48,477 - #24 {
+INFO  21:35:48,478 - #25 }
+INFO  21:35:48,479 - #25 }
+INFO  21:35:48,483 - Program(
+  ProgramI(
+   test301
+  ) [ProgramI]
+  ConVarV(
+    ConVarV(
+      ConVarV(
+        ConVarV(
+          ConVarC(
+            ConVarC(
+              ConVarC(
+                ConVarE(
+                ) [ConVarE]
+                ConC(
+                  ConCC(
+                    Type(
+                     int
+                    ) [Type]
+                   nula
+                    NumCharBoolN(
+                     0
+                    ) [NumCharBoolN]
+                  ) [ConCC]
+                  ConEndE(
+                  ) [ConEndE]
+                ) [ConC]
+              ) [ConVarC]
+              ConC(
+                ConCC(
+                  Type(
+                   int
+                  ) [Type]
+                 jedan
+                  NumCharBoolN(
+                   1
+                  ) [NumCharBoolN]
+                ) [ConCC]
+                ConEndE(
+                ) [ConEndE]
+              ) [ConC]
+            ) [ConVarC]
+            ConC(
+              ConCC(
+                Type(
+                 int
+                ) [Type]
+               pet
+                NumCharBoolN(
+                 5
+                ) [NumCharBoolN]
+              ) [ConCC]
+              ConEndE(
+              ) [ConEndE]
+            ) [ConC]
+          ) [ConVarC]
+          Var(
+            VarG1A(
+              Type(
+               int
+              ) [Type]
+             niz
+            ) [VarG1A]
+            VarEndE(
+            ) [VarEndE]
+          ) [Var]
+        ) [ConVarV]
+        Var(
+          VarG1A(
+            Type(
+             char
+            ) [Type]
+           nizch
+          ) [VarG1A]
+          VarEndE(
+          ) [VarEndE]
+        ) [Var]
+      ) [ConVarV]
+      Var(
+        VarG1V(
+          Type(
+           int
+          ) [Type]
+         a
+        ) [VarG1V]
+        VarEndE(
+        ) [VarEndE]
+      ) [Var]
+    ) [ConVarV]
+    Var(
+      VarG1V(
+        Type(
+         set
+        ) [Type]
+       s1
+      ) [VarG1V]
+      VarEndR(
+        VarEndR(
+          VarEndE(
+          ) [VarEndE]
+          VarVG(
+           s2
+          ) [VarVG]
+        ) [VarEndR]
+        VarVG(
+         s3
+        ) [VarVG]
+      ) [VarEndR]
+    ) [Var]
+  ) [ConVarV]
+  MethodDecl(
+    MethodSignatureV(
+     main
+      FormParsMSE(
+      ) [FormParsMSE]
+    ) [MethodSignatureV]
+    VarMDE(
+    ) [VarMDE]
+    StatementMDE(
+    ) [StatementMDE]
+  ) [MethodDecl]
+) [Program]
+INFO  21:35:48,483 - =====================================================================
+INFO  21:35:48,496 - =====================================================================
+INFO  21:35:48,502 - Generisanje uspesno zavrseno

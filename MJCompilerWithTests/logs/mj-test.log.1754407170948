@@ -1,0 +1,143 @@
+INFO  16:16:57,163 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJProject\test\program.mj
+INFO  16:16:57,220 - #2 program
+INFO  16:16:57,220 - #26 test
+INFO  16:16:57,220 - #3 const
+INFO  16:16:57,222 - #26 int
+INFO  16:16:57,222 - #26 k
+INFO  16:16:57,223 - #14 =
+INFO  16:16:57,223 - #27 5
+INFO  16:16:57,223 - #17 ;
+INFO  16:16:57,226 - #26 int
+INFO  16:16:57,228 - #26 x
+INFO  16:16:57,228 - #18 ,
+INFO  16:16:57,229 - #26 y
+INFO  16:16:57,230 - #17 ;
+INFO  16:16:57,230 - #26 int
+INFO  16:16:57,231 - #27 123
+ERROR 16:16:57,231 - 
+Sintaksna greska na liniji 4
+INFO  16:16:57,231 - #18 ,
+INFO  16:16:57,231 - #26 n
+INFO  16:16:57,231 - #17 ;
+INFO  16:16:57,234 - #24 {
+ERROR 16:16:57,240 - Oporavak od greske u globalnoj promenljivoj. Linija 8
+INFO  16:16:57,243 - #7 void
+INFO  16:16:57,243 - #26 mainn
+INFO  16:16:57,243 - #20 (
+INFO  16:16:57,243 - #21 )
+INFO  16:16:57,243 - #26 int
+INFO  16:16:57,246 - #26 c
+INFO  16:16:57,246 - #22 [
+INFO  16:16:57,246 - #23 ]
+INFO  16:16:57,246 - #17 ;
+INFO  16:16:57,248 - #26 int
+INFO  16:16:57,249 - #26 k
+INFO  16:16:57,249 - #17 ;
+INFO  16:16:57,249 - #26 char
+INFO  16:16:57,249 - #26 k
+INFO  16:16:57,249 - #17 ;
+INFO  16:16:57,250 - #24 {
+INFO  16:16:57,250 - #25 }
+INFO  16:16:57,250 - #25 }
+INFO  16:16:57,253 - Program(
+  ProgramI(
+   test
+  ) [ProgramI]
+  ConVarV(
+    ConVarV(
+      ConVarC(
+        ConVarE(
+        ) [ConVarE]
+        ConC(
+          ConCC(
+            Type(
+             int
+            ) [Type]
+           k
+            NumCharBoolN(
+             5
+            ) [NumCharBoolN]
+          ) [ConCC]
+          ConEndE(
+          ) [ConEndE]
+        ) [ConC]
+      ) [ConVarC]
+      Var(
+        VarG1V(
+          Type(
+           int
+          ) [Type]
+         x
+        ) [VarG1V]
+        VarEndR(
+          VarEndE(
+          ) [VarEndE]
+          VarVG(
+           y
+          ) [VarVG]
+        ) [VarEndR]
+      ) [Var]
+    ) [ConVarV]
+    Var(
+      VarErrG1(
+      ) [VarErrG1]
+      VarEndR(
+        VarEndE(
+        ) [VarEndE]
+        VarVG(
+         n
+        ) [VarVG]
+      ) [VarEndR]
+    ) [Var]
+  ) [ConVarV]
+  MethodDecl(
+    MethodSignature(
+     mainn
+    ) [MethodSignature]
+    VarMDR(
+      VarMDR(
+        VarMDR(
+          VarMDE(
+          ) [VarMDE]
+          VarL(
+            Type(
+             int
+            ) [Type]
+            VarAL(
+             c
+            ) [VarAL]
+            VarEndEL(
+            ) [VarEndEL]
+          ) [VarL]
+        ) [VarMDR]
+        VarL(
+          Type(
+           int
+          ) [Type]
+          VarVL(
+           k
+          ) [VarVL]
+          VarEndEL(
+          ) [VarEndEL]
+        ) [VarL]
+      ) [VarMDR]
+      VarL(
+        Type(
+         char
+        ) [Type]
+        VarVL(
+         k
+        ) [VarVL]
+        VarEndEL(
+        ) [VarEndEL]
+      ) [VarL]
+    ) [VarMDR]
+    StatementMDE(
+    ) [StatementMDE]
+  ) [MethodDecl]
+) [Program]
+INFO  16:16:57,254 - =====================================================================
+ERROR 16:16:57,266 - Neadekvatno definisana metoda: mainn na liniji 6
+ERROR 16:16:57,266 - Vec definisana promenljiva: k na liniji 6
+INFO  16:16:57,266 - =====================================================================
+INFO  16:16:57,268 - Parsiranje NIJE uspesno zavrsseno

@@ -1,0 +1,98 @@
+INFO  09:41:42,489 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJProject\test\program.mj
+INFO  09:41:42,540 - #2 program
+INFO  09:41:42,540 - #26 test
+INFO  09:41:42,540 - #3 const
+INFO  09:41:42,541 - #26 char
+INFO  09:41:42,542 - #26 k
+INFO  09:41:42,542 - #14 =
+INFO  09:41:42,544 - #29 j
+INFO  09:41:42,544 - #17 ;
+INFO  09:41:42,546 - #26 int
+INFO  09:41:42,547 - #14 =
+ERROR 09:41:42,547 - 
+Sintaksna greska na liniji 3
+INFO  09:41:42,547 - #27 5
+INFO  09:41:42,548 - #17 ;
+INFO  09:41:42,548 - #24 {
+INFO  09:41:42,549 - #7 void
+INFO  09:41:42,549 - #26 main
+ERROR 09:41:42,549 - Oporavak od greske u globalnoj promenljivoj Linija 8
+INFO  09:41:42,553 - #20 (
+INFO  09:41:42,553 - #21 )
+INFO  09:41:42,553 - #24 {
+INFO  09:41:42,555 - #26 x
+INFO  09:41:42,556 - #14 =
+INFO  09:41:42,559 - #27 5
+INFO  09:41:42,560 - #17 ;
+INFO  09:41:42,564 - #25 }
+INFO  09:41:42,564 - #25 }
+INFO  09:41:42,568 - Program(
+  ProgramI(
+   test
+  ) [ProgramI]
+  ConVarV(
+    ConVarC(
+      ConVarE(
+      ) [ConVarE]
+      ConC(
+        ConCC(
+          Type(
+           char
+          ) [Type]
+         k
+          NumCharBoolC(
+           j
+          ) [NumCharBoolC]
+        ) [ConCC]
+        ConEndE(
+        ) [ConEndE]
+      ) [ConC]
+    ) [ConVarC]
+    Var(
+      VarErrG(
+      ) [VarErrG]
+      VarEndE(
+      ) [VarEndE]
+    ) [Var]
+  ) [ConVarV]
+  MethodDecl(
+    MethodSignature(
+     main
+    ) [MethodSignature]
+    VarMDE(
+    ) [VarMDE]
+    StatementMDR(
+      StatementMDE(
+      ) [StatementMDE]
+      StatementDS(
+        DesignatorStatementP(
+          Designator(
+           x
+            DesignatorEndE(
+            ) [DesignatorEndE]
+          ) [Designator]
+          DesignatorStPEndAE(
+            Assignop(
+            ) [Assignop]
+            Expr(
+              Term(
+                FactorE(
+                  FactorNum(
+                   5
+                  ) [FactorNum]
+                ) [FactorE]
+                MulopFactorE(
+                ) [MulopFactorE]
+              ) [Term]
+              AddopTermE(
+              ) [AddopTermE]
+            ) [Expr]
+          ) [DesignatorStPEndAE]
+        ) [DesignatorStatementP]
+      ) [StatementDS]
+    ) [StatementMDR]
+  ) [MethodDecl]
+) [Program]
+INFO  09:41:42,568 - =====================================================================
+INFO  09:41:42,578 - =====================================================================
+INFO  09:41:42,579 - Parsiranje NIJE uspesno zavrsseno

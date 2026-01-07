@@ -1,0 +1,98 @@
+INFO  10:29:56,152 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJCompilerC\test\program.mj
+INFO  10:29:56,217 - #2 program
+INFO  10:29:56,217 - #45 p
+INFO  10:29:56,217 - #24 {
+INFO  10:29:56,218 - #7 void
+INFO  10:29:56,219 - #45 main
+INFO  10:29:56,219 - #20 (
+INFO  10:29:56,219 - #21 )
+INFO  10:29:56,220 - #24 {
+INFO  10:29:56,221 - #28 if
+INFO  10:29:56,222 - #20 (
+INFO  10:29:56,222 - #47 1
+INFO  10:29:56,222 - #21 )
+INFO  10:29:56,223 - #24 {
+INFO  10:29:56,225 - #29 return
+INFO  10:29:56,225 - #46 5
+INFO  10:29:56,225 - #17 ;
+INFO  10:29:56,225 - #25 }
+INFO  10:29:56,225 - #25 }
+INFO  10:29:56,226 - #25 }
+INFO  10:29:56,227 - Program(
+  ProgramName(
+   p
+  ) [ProgramName]
+  ConVarE(
+  ) [ConVarE]
+  MethodDeclR(
+    MethodDeclE(
+    ) [MethodDeclE]
+    MethodDecl(
+      MethodSignature(
+        MethodSignatureV(
+         main
+        ) [MethodSignatureV]
+        FormParsMSE(
+        ) [FormParsMSE]
+      ) [MethodSignature]
+      VarMDE(
+      ) [VarMDE]
+      StatementMDR(
+        StatementMDE(
+        ) [StatementMDE]
+        StatementIfElse(
+          Condition(
+            ConditionEndE(
+              CondTerm(
+                CondTermEndE(
+                  CondFactE(
+                    Expr1(
+                      AddopTermT(
+                        Term(
+                          MulopFactorF(
+                            FactorE(
+                              FactorBool(
+                               1
+                              ) [FactorBool]
+                            ) [FactorE]
+                          ) [MulopFactorF]
+                        ) [Term]
+                      ) [AddopTermT]
+                    ) [Expr1]
+                  ) [CondFactE]
+                ) [CondTermEndE]
+              ) [CondTerm]
+            ) [ConditionEndE]
+          ) [Condition]
+          StatementBrace(
+            StatementMDR(
+              StatementMDE(
+              ) [StatementMDE]
+              StatementReturnExpr(
+                Expr1(
+                  AddopTermT(
+                    Term(
+                      MulopFactorF(
+                        FactorE(
+                          FactorNum(
+                           5
+                          ) [FactorNum]
+                        ) [FactorE]
+                      ) [MulopFactorF]
+                    ) [Term]
+                  ) [AddopTermT]
+                ) [Expr1]
+              ) [StatementReturnExpr]
+            ) [StatementMDR]
+          ) [StatementBrace]
+          ElseStE(
+          ) [ElseStE]
+        ) [StatementIfElse]
+      ) [StatementMDR]
+    ) [MethodDecl]
+  ) [MethodDeclR]
+) [Program]
+INFO  10:29:56,229 - =====================================================================
+ERROR 10:29:56,238 - Return vraca ispravan tip vrednosti u metodi koja je void main na liniji 6
+INFO  10:29:56,240 - =====================================================================
+INFO  10:29:56,240 - Generisanje NIJE uspesno zavrseno

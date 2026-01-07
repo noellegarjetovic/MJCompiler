@@ -1,0 +1,73 @@
+INFO  20:49:10,340 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJProject\test\program.mj
+INFO  20:49:10,362 - #2 program
+INFO  20:49:10,362 - #26 test301
+INFO  20:49:10,362 - #3 const
+INFO  20:49:10,364 - #26 int
+INFO  20:49:10,364 - #26 nula
+INFO  20:49:10,364 - #14 =
+INFO  20:49:10,364 - #27 6
+INFO  20:49:10,364 - #17 ;
+INFO  20:49:10,364 - #3 const
+INFO  20:49:10,366 - #26 bool
+INFO  20:49:10,366 - #26 nula
+INFO  20:49:10,366 - #14 =
+INFO  20:49:10,366 - #28 1
+INFO  20:49:10,366 - #17 ;
+INFO  20:49:10,367 - #24 {
+INFO  20:49:10,367 - #7 void
+INFO  20:49:10,367 - #26 main
+INFO  20:49:10,367 - #20 (
+INFO  20:49:10,367 - #21 )
+INFO  20:49:10,367 - #24 {
+INFO  20:49:10,368 - #25 }
+INFO  20:49:10,369 - #25 }
+INFO  20:49:10,370 - Program(
+  ProgramI(
+   test301
+  ) [ProgramI]
+  ConVarC(
+    ConVarC(
+      ConVarE(
+      ) [ConVarE]
+      ConC(
+        Type(
+         int
+        ) [Type]
+       nula
+        NumCharBoolN(
+         6
+        ) [NumCharBoolN]
+        ConEndE(
+        ) [ConEndE]
+      ) [ConC]
+    ) [ConVarC]
+    ConC(
+      Type(
+       bool
+      ) [Type]
+     nula
+      NumCharBoolB(
+       1
+      ) [NumCharBoolB]
+      ConEndE(
+      ) [ConEndE]
+    ) [ConC]
+  ) [ConVarC]
+  MethodDeclPR(
+    MethodDeclE(
+    ) [MethodDeclE]
+    MethodDecl(
+      MethodSignature(
+       main
+      ) [MethodSignature]
+      VarMDE(
+      ) [VarMDE]
+      StatementMDE(
+      ) [StatementMDE]
+    ) [MethodDecl]
+  ) [MethodDeclPR]
+) [Program]
+INFO  20:49:10,372 - =====================================================================
+ERROR 20:49:10,375 - Vec deklarisana konstanta: nula na liniji 6
+INFO  20:49:10,375 - =====================================================================
+INFO  20:49:10,375 - Parsiranje NIJE uspesno zavrsseno

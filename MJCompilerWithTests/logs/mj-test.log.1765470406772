@@ -1,0 +1,186 @@
+INFO  17:26:29,293 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJCompilerC\test\program.mj
+INFO  17:26:29,396 - #2 program
+INFO  17:26:29,396 - #45 p
+INFO  17:26:29,396 - #45 int
+INFO  17:26:29,399 - #45 x
+INFO  17:26:29,401 - #18 ,
+INFO  17:26:29,402 - #45 y
+INFO  17:26:29,403 - #17 ;
+INFO  17:26:29,403 - #45 char
+INFO  17:26:29,405 - #45 c
+INFO  17:26:29,405 - #18 ,
+INFO  17:26:29,405 - #45 p
+INFO  17:26:29,406 - #17 ;
+INFO  17:26:29,406 - #24 {
+INFO  17:26:29,406 - #7 void
+INFO  17:26:29,407 - #45 main
+INFO  17:26:29,407 - #20 (
+INFO  17:26:29,407 - #21 )
+INFO  17:26:29,410 - #24 {
+INFO  17:26:29,412 - #28 if
+INFO  17:26:29,413 - #20 (
+INFO  17:26:29,413 - #45 x
+INFO  17:26:29,420 - #39 <=
+INFO  17:26:29,423 - #45 y
+INFO  17:26:29,425 - #40 &&
+INFO  17:26:29,425 - #45 c
+INFO  17:26:29,425 - #36 >
+INFO  17:26:29,426 - #45 p
+INFO  17:26:29,426 - #21 )
+INFO  17:26:29,430 - #24 {
+INFO  17:26:29,430 - #25 }
+INFO  17:26:29,430 - #25 }
+INFO  17:26:29,433 - #25 }
+INFO  17:26:29,436 - Program(
+  ProgramName(
+   p
+  ) [ProgramName]
+  ConVarV(
+    ConVarV(
+      ConVarE(
+      ) [ConVarE]
+      Var(
+        VarG1V(
+          Type(
+           int
+          ) [Type]
+         x
+        ) [VarG1V]
+        VarEndR(
+          VarEndE(
+          ) [VarEndE]
+          VarVG(
+           y
+          ) [VarVG]
+        ) [VarEndR]
+      ) [Var]
+    ) [ConVarV]
+    Var(
+      VarG1V(
+        Type(
+         char
+        ) [Type]
+       c
+      ) [VarG1V]
+      VarEndR(
+        VarEndE(
+        ) [VarEndE]
+        VarVG(
+         p
+        ) [VarVG]
+      ) [VarEndR]
+    ) [Var]
+  ) [ConVarV]
+  MethodDeclR(
+    MethodDeclE(
+    ) [MethodDeclE]
+    MethodDecl(
+      MethodSignature(
+        MethodSignatureV(
+         main
+        ) [MethodSignatureV]
+        FormParsMSE(
+        ) [FormParsMSE]
+      ) [MethodSignature]
+      VarMDE(
+      ) [VarMDE]
+      StatementMDR(
+        StatementMDE(
+        ) [StatementMDE]
+        StatementIfElse(
+          Condition(
+            ConditionEndE(
+              CondTerm(
+                CondTermEndR(
+                  CondTermEndE(
+                    CondFactR(
+                      Expr1(
+                        AddopTermT(
+                          Term(
+                            MulopFactorF(
+                              FactorE(
+                                FactorDes(
+                                  DesignatorV(
+                                   x
+                                  ) [DesignatorV]
+                                ) [FactorDes]
+                              ) [FactorE]
+                            ) [MulopFactorF]
+                          ) [Term]
+                        ) [AddopTermT]
+                      ) [Expr1]
+                      RelopLE(
+                      ) [RelopLE]
+                      Expr1(
+                        AddopTermT(
+                          Term(
+                            MulopFactorF(
+                              FactorE(
+                                FactorDes(
+                                  DesignatorV(
+                                   y
+                                  ) [DesignatorV]
+                                ) [FactorDes]
+                              ) [FactorE]
+                            ) [MulopFactorF]
+                          ) [Term]
+                        ) [AddopTermT]
+                      ) [Expr1]
+                    ) [CondFactR]
+                  ) [CondTermEndE]
+                  CondFactR(
+                    Expr1(
+                      AddopTermT(
+                        Term(
+                          MulopFactorF(
+                            FactorE(
+                              FactorDes(
+                                DesignatorV(
+                                 c
+                                ) [DesignatorV]
+                              ) [FactorDes]
+                            ) [FactorE]
+                          ) [MulopFactorF]
+                        ) [Term]
+                      ) [AddopTermT]
+                    ) [Expr1]
+                    RelopGT(
+                    ) [RelopGT]
+                    Expr1(
+                      AddopTermT(
+                        Term(
+                          MulopFactorF(
+                            FactorE(
+                              FactorDes(
+                                DesignatorV(
+                                 p
+                                ) [DesignatorV]
+                              ) [FactorDes]
+                            ) [FactorE]
+                          ) [MulopFactorF]
+                        ) [Term]
+                      ) [AddopTermT]
+                    ) [Expr1]
+                  ) [CondFactR]
+                ) [CondTermEndR]
+              ) [CondTerm]
+            ) [ConditionEndE]
+          ) [Condition]
+          StatementBrace(
+            StatementMDE(
+            ) [StatementMDE]
+          ) [StatementBrace]
+          ElseStE(
+          ) [ElseStE]
+        ) [StatementIfElse]
+      ) [StatementMDR]
+    ) [MethodDecl]
+  ) [MethodDeclR]
+) [Program]
+INFO  17:26:29,438 - =====================================================================
+ERROR 17:26:29,451 - Vec definisana promenljiva: p na liniji 3
+ERROR 17:26:29,451 - Promenljiva p nije odgovarajuceg tipa na liniji 6
+ERROR 17:26:29,452 - Ne mogu se porediti izrazi koji nemaju isti tip na liniji 6
+ERROR 17:26:29,452 - U IF iskazu je poslat uslov koji nije bool tipa na liniji 6
+INFO  17:26:29,452 - =====================================================================
+INFO  17:26:29,453 - Generisanje NIJE uspesno zavrseno

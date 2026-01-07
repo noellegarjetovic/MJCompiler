@@ -1,0 +1,194 @@
+enter 2 2
+load_0
+load_1
+add
+exit
+return
+exit
+return
+enter 2 2
+load_1
+const_1
+jne 6 
+jmp 6 
+jmp 11
+load_0
+const_1
+add
+exit
+return
+jmp 8
+load_0
+load_0
+add
+exit
+return
+exit
+return
+enter 0 0
+const 118
+const_0
+bprint
+const_0
+exit
+return
+exit
+return
+enter 0 0
+const_1
+const_1
+jeq 6 
+jmp 6 
+jmp 14
+const 6
+neg
+const_0
+print
+jmp 6
+const_0
+const_0
+print
+const_0
+putstatic 1
+const_0
+putstatic 0
+getstatic 0
+const_2
+jne 6 
+jmp 6 
+jmp 7 
+const_1
+putstatic 1
+getstatic 0
+const_4
+jge 6 
+jmp 6 
+jmp 14
+getstatic 0
+const_1
+add
+putstatic 0
+jmp -38
+getstatic 1
+const_1
+jne 6
+jmp 6
+jmp 9
+const_1
+const_0
+print
+jmp 7
+const_1
+neg
+const_0
+print
+const_3
+newarray 1
+putstatic 2
+getstatic 2
+const_0
+const_1
+astore
+getstatic 2
+const_1
+const_2
+astore
+getstatic 2
+const_2
+getstatic 2
+const_0
+aload
+getstatic 2
+const_1
+aload
+call -186
+const_2
+mul
+const_1
+add
+astore
+call -155
+const_1
+jne 6 
+jmp 22
+getstatic 2
+const_2
+aload
+const 7
+jne 6 
+jmp 6 
+jmp 13
+const 65
+const_0
+print
+jmp 10
+const 97
+const_0
+print
+const_0
+putstatic 0
+getstatic 0
+const_3
+jne 6 
+jmp 6 
+jmp 14
+getstatic 0
+const_1
+add
+putstatic 0
+jmp 29
+getstatic 0
+const_5
+jne 6 
+jmp 6 
+jmp 6 
+jmp 33
+getstatic 0
+const_1
+call -278
+putstatic 0
+getstatic 0
+const 10
+jge 6 
+jmp 6 
+jmp 6 
+jmp -67
+getstatic 0
+const_0
+print
+getstatic 2
+const_0
+const_2
+astore
+getstatic 2
+const_1
+const_3
+astore
+getstatic 2
+const_2
+const_4
+astore
+getstatic 2
+const_0
+aload
+getstatic 2
+const_1
+aload
+call -347
+getstatic 2
+const_2
+aload
+call -355
+putstatic 3
+getstatic 3
+const_0
+print
+getstatic 2
+const_2
+aload
+const_2
+call -362
+const_0
+print
+exit
+return

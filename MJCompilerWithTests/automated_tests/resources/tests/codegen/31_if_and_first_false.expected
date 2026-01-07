@@ -1,0 +1,22 @@
+enter 0 0
+const_2
+const_1
+sub
+const_3
+jne 13
+const_2
+const_2
+sub
+const_0
+jne 6
+jmp 6
+jmp 9
+const_1
+const_0
+print
+jmp 10
+const 9
+const_0
+print
+exit
+return

@@ -1,0 +1,74 @@
+INFO  20:30:18,785 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJCompilerC\test\program.mj
+INFO  20:30:18,829 - #2 program
+INFO  20:30:18,829 - #45 test1
+INFO  20:30:18,829 - #3 const
+INFO  20:30:18,830 - #45 int
+INFO  20:30:18,830 - #45 i
+INFO  20:30:18,831 - #14 =
+INFO  20:30:18,831 - #46 5
+INFO  20:30:18,831 - #17 ;
+INFO  20:30:18,833 - #45 char
+INFO  20:30:18,833 - #45 c
+INFO  20:30:18,833 - #17 ;
+INFO  20:30:18,833 - #24 {
+INFO  20:30:18,834 - #7 void
+INFO  20:30:18,834 - #45 main
+INFO  20:30:18,834 - #20 (
+INFO  20:30:18,834 - #21 )
+INFO  20:30:18,835 - #24 {
+INFO  20:30:18,836 - #25 }
+INFO  20:30:18,836 - #25 }
+INFO  20:30:18,840 - Program(
+  ProgramName(
+   test1
+  ) [ProgramName]
+  ConVarV(
+    ConVarC(
+      ConVarE(
+      ) [ConVarE]
+      ConC(
+        ConCC(
+          Type(
+           int
+          ) [Type]
+         i
+          NumCharBoolN(
+           5
+          ) [NumCharBoolN]
+        ) [ConCC]
+        ConEndE(
+        ) [ConEndE]
+      ) [ConC]
+    ) [ConVarC]
+    Var(
+      VarG1V(
+        Type(
+         char
+        ) [Type]
+       c
+      ) [VarG1V]
+      VarEndE(
+      ) [VarEndE]
+    ) [Var]
+  ) [ConVarV]
+  MethodDeclR(
+    MethodDeclE(
+    ) [MethodDeclE]
+    MethodDecl(
+      MethodSignature(
+        MethodSignatureV(
+         main
+        ) [MethodSignatureV]
+        FormParsMSE(
+        ) [FormParsMSE]
+      ) [MethodSignature]
+      VarMDE(
+      ) [VarMDE]
+      StatementMDE(
+      ) [StatementMDE]
+    ) [MethodDecl]
+  ) [MethodDeclR]
+) [Program]
+INFO  20:30:18,846 - =====================================================================
+INFO  20:30:18,852 - =====================================================================
+INFO  20:30:18,855 - Generisanje uspesno zavrseno

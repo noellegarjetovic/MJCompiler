@@ -1,0 +1,91 @@
+INFO  09:15:47,435 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJProject\test\program.mj
+INFO  09:15:47,491 - #2 program
+INFO  09:15:47,491 - #26 Test6
+INFO  09:15:47,491 - #3 const
+INFO  09:15:47,494 - #26 int
+INFO  09:15:47,495 - #26 broj
+INFO  09:15:47,496 - #14 =
+INFO  09:15:47,496 - #27 10
+INFO  09:15:47,496 - #17 ;
+INFO  09:15:47,498 - #26 int
+INFO  09:15:47,501 - #26 niz
+INFO  09:15:47,501 - #22 [
+INFO  09:15:47,501 - #23 ]
+INFO  09:15:47,501 - #18 ,
+INFO  09:15:47,503 - #26 drugiNiz
+INFO  09:15:47,503 - #22 [
+INFO  09:15:47,503 - #23 ]
+INFO  09:15:47,503 - #17 ;
+INFO  09:15:47,503 - #24 {
+INFO  09:15:47,504 - #7 void
+INFO  09:15:47,505 - #26 main
+INFO  09:15:47,505 - #20 (
+INFO  09:15:47,506 - #21 )
+INFO  09:15:47,506 - #24 {
+INFO  09:15:47,509 - #26 char
+INFO  09:15:47,511 - #26 karakteri
+ERROR 09:15:47,512 - 
+Sintaksna greska na liniji 6
+INFO  09:15:47,512 - #22 [
+INFO  09:15:47,512 - #23 ]
+INFO  09:15:47,512 - #17 ;
+INFO  09:15:47,514 - #25 }
+INFO  09:15:47,514 - #25 }
+ERROR 09:15:47,514 - Oporavak od greske u DS. Linija 16
+INFO  09:15:47,518 - Program(
+  ProgramI(
+   Test6
+  ) [ProgramI]
+  ConVarV(
+    ConVarC(
+      ConVarE(
+      ) [ConVarE]
+      ConC(
+        ConCC(
+          Type(
+           int
+          ) [Type]
+         broj
+          NumCharBoolN(
+           10
+          ) [NumCharBoolN]
+        ) [ConCC]
+        ConEndE(
+        ) [ConEndE]
+      ) [ConC]
+    ) [ConVarC]
+    Var(
+      Type(
+       int
+      ) [Type]
+      VarAG(
+       niz
+      ) [VarAG]
+      VarEndR(
+        VarEndE(
+        ) [VarEndE]
+        VarAG(
+         drugiNiz
+        ) [VarAG]
+      ) [VarEndR]
+    ) [Var]
+  ) [ConVarV]
+  MethodDecl(
+    MethodSignature(
+     main
+    ) [MethodSignature]
+    VarMDE(
+    ) [VarMDE]
+    StatementMDR(
+      StatementMDE(
+      ) [StatementMDE]
+      StatementDS(
+        DesignatorStatementErr(
+        ) [DesignatorStatementErr]
+      ) [StatementDS]
+    ) [StatementMDR]
+  ) [MethodDecl]
+) [Program]
+INFO  09:15:47,519 - =====================================================================
+INFO  09:15:47,531 - =====================================================================
+INFO  09:15:47,532 - Parsiranje NIJE uspesno zavrsseno

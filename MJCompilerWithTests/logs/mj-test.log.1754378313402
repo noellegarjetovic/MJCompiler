@@ -1,0 +1,94 @@
+INFO  09:16:07,427 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJProject\test\program.mj
+INFO  09:16:07,490 - #2 program
+INFO  09:16:07,490 - #26 Test6
+INFO  09:16:07,490 - #3 const
+INFO  09:16:07,492 - #26 int
+INFO  09:16:07,492 - #26 broj
+INFO  09:16:07,494 - #14 =
+INFO  09:16:07,494 - #27 10
+INFO  09:16:07,494 - #17 ;
+INFO  09:16:07,497 - #26 int
+INFO  09:16:07,498 - #26 niz
+INFO  09:16:07,498 - #22 [
+INFO  09:16:07,500 - #23 ]
+INFO  09:16:07,500 - #18 ,
+INFO  09:16:07,501 - #26 drugiNiz
+INFO  09:16:07,501 - #22 [
+INFO  09:16:07,501 - #23 ]
+INFO  09:16:07,501 - #17 ;
+INFO  09:16:07,502 - #24 {
+INFO  09:16:07,503 - #7 void
+INFO  09:16:07,503 - #26 main
+INFO  09:16:07,503 - #20 (
+INFO  09:16:07,504 - #21 )
+INFO  09:16:07,504 - #26 char
+INFO  09:16:07,507 - #26 karakteri
+INFO  09:16:07,507 - #22 [
+INFO  09:16:07,507 - #23 ]
+INFO  09:16:07,507 - #17 ;
+INFO  09:16:07,508 - #24 {
+INFO  09:16:07,510 - #25 }
+INFO  09:16:07,511 - #25 }
+INFO  09:16:07,515 - Program(
+  ProgramI(
+   Test6
+  ) [ProgramI]
+  ConVarV(
+    ConVarC(
+      ConVarE(
+      ) [ConVarE]
+      ConC(
+        ConCC(
+          Type(
+           int
+          ) [Type]
+         broj
+          NumCharBoolN(
+           10
+          ) [NumCharBoolN]
+        ) [ConCC]
+        ConEndE(
+        ) [ConEndE]
+      ) [ConC]
+    ) [ConVarC]
+    Var(
+      Type(
+       int
+      ) [Type]
+      VarAG(
+       niz
+      ) [VarAG]
+      VarEndR(
+        VarEndE(
+        ) [VarEndE]
+        VarAG(
+         drugiNiz
+        ) [VarAG]
+      ) [VarEndR]
+    ) [Var]
+  ) [ConVarV]
+  MethodDecl(
+    MethodSignature(
+     main
+    ) [MethodSignature]
+    VarMDR(
+      VarMDE(
+      ) [VarMDE]
+      VarL(
+        Type(
+         char
+        ) [Type]
+        VarAL(
+         karakteri
+        ) [VarAL]
+        VarEndEL(
+        ) [VarEndEL]
+      ) [VarL]
+    ) [VarMDR]
+    StatementMDE(
+    ) [StatementMDE]
+  ) [MethodDecl]
+) [Program]
+INFO  09:16:07,515 - =====================================================================
+INFO  09:16:07,528 - =====================================================================
+INFO  09:16:07,528 - Parsiranje uspesno zavrseno

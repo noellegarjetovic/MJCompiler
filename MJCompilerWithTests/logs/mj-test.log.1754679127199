@@ -1,0 +1,179 @@
+INFO  20:51:50,221 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJProject\test\program.mj
+INFO  20:51:50,269 - #2 program
+INFO  20:51:50,270 - #26 test
+INFO  20:51:50,270 - #3 const
+INFO  20:51:50,271 - #26 int
+INFO  20:51:50,272 - #26 ll
+INFO  20:51:50,273 - #14 =
+INFO  20:51:50,273 - #27 5
+INFO  20:51:50,273 - #17 ;
+INFO  20:51:50,276 - #26 int
+INFO  20:51:50,277 - #26 x
+INFO  20:51:50,277 - #18 ,
+INFO  20:51:50,279 - #26 y
+INFO  20:51:50,280 - #17 ;
+INFO  20:51:50,280 - #26 int
+INFO  20:51:50,281 - #26 a
+INFO  20:51:50,281 - #18 ,
+INFO  20:51:50,281 - #26 n
+INFO  20:51:50,281 - #17 ;
+INFO  20:51:50,281 - #26 char
+INFO  20:51:50,281 - #26 p
+INFO  20:51:50,281 - #17 ;
+INFO  20:51:50,282 - #24 {
+INFO  20:51:50,282 - #7 void
+INFO  20:51:50,282 - #26 main
+INFO  20:51:50,282 - #20 (
+INFO  20:51:50,282 - #21 )
+INFO  20:51:50,282 - #26 int
+INFO  20:51:50,285 - #26 c
+INFO  20:51:50,286 - #22 [
+INFO  20:51:50,286 - #23 ]
+INFO  20:51:50,286 - #17 ;
+INFO  20:51:50,287 - #26 int
+INFO  20:51:50,288 - #26 k
+INFO  20:51:50,288 - #17 ;
+INFO  20:51:50,288 - #24 {
+INFO  20:51:50,288 - #26 noelle
+INFO  20:51:50,289 - #20 (
+INFO  20:51:50,289 - #26 p
+INFO  20:51:50,289 - #21 )
+INFO  20:51:50,294 - #17 ;
+INFO  20:51:50,294 - #25 }
+INFO  20:51:50,294 - #25 }
+INFO  20:51:50,298 - Program(
+  ProgramI(
+   test
+  ) [ProgramI]
+  ConVarV(
+    ConVarV(
+      ConVarV(
+        ConVarC(
+          ConVarE(
+          ) [ConVarE]
+          ConC(
+            ConCC(
+              Type(
+               int
+              ) [Type]
+             ll
+              NumCharBoolN(
+               5
+              ) [NumCharBoolN]
+            ) [ConCC]
+            ConEndE(
+            ) [ConEndE]
+          ) [ConC]
+        ) [ConVarC]
+        Var(
+          VarG1V(
+            Type(
+             int
+            ) [Type]
+           x
+          ) [VarG1V]
+          VarEndR(
+            VarEndE(
+            ) [VarEndE]
+            VarVG(
+             y
+            ) [VarVG]
+          ) [VarEndR]
+        ) [Var]
+      ) [ConVarV]
+      Var(
+        VarG1V(
+          Type(
+           int
+          ) [Type]
+         a
+        ) [VarG1V]
+        VarEndR(
+          VarEndE(
+          ) [VarEndE]
+          VarVG(
+           n
+          ) [VarVG]
+        ) [VarEndR]
+      ) [Var]
+    ) [ConVarV]
+    Var(
+      VarG1V(
+        Type(
+         char
+        ) [Type]
+       p
+      ) [VarG1V]
+      VarEndE(
+      ) [VarEndE]
+    ) [Var]
+  ) [ConVarV]
+  MethodDecl(
+    MethodSignature(
+     main
+    ) [MethodSignature]
+    VarMDR(
+      VarMDR(
+        VarMDE(
+        ) [VarMDE]
+        VarL(
+          Type(
+           int
+          ) [Type]
+          VarAL(
+           c
+          ) [VarAL]
+          VarEndEL(
+          ) [VarEndEL]
+        ) [VarL]
+      ) [VarMDR]
+      VarL(
+        Type(
+         int
+        ) [Type]
+        VarVL(
+         k
+        ) [VarVL]
+        VarEndEL(
+        ) [VarEndEL]
+      ) [VarL]
+    ) [VarMDR]
+    StatementMDR(
+      StatementMDE(
+      ) [StatementMDE]
+      StatementDS(
+        DesignatorStMeth(
+          DesignatorV(
+           noelle
+          ) [DesignatorV]
+          ActParsDSAP(
+            ActPars(
+              Expr(
+                AddopTermT(
+                  Term(
+                    MulopFactorF(
+                      FactorE(
+                        FactorDes(
+                          DesignatorV(
+                           p
+                          ) [DesignatorV]
+                        ) [FactorDes]
+                      ) [FactorE]
+                    ) [MulopFactorF]
+                  ) [Term]
+                ) [AddopTermT]
+              ) [Expr]
+              ExprEndE(
+              ) [ExprEndE]
+            ) [ActPars]
+          ) [ActParsDSAP]
+        ) [DesignatorStMeth]
+      ) [StatementDS]
+    ) [StatementMDR]
+  ) [MethodDecl]
+) [Program]
+INFO  20:51:50,299 - =====================================================================
+ERROR 20:51:50,309 - Ne postoji promenljiva: noelle na liniji 8
+ERROR 20:51:50,309 - Ne radi se o metodi pri pokusaju poziva metode: noObj na liniji 8
+INFO  20:51:50,310 - =====================================================================
+INFO  20:51:50,311 - Parsiranje NIJE uspesno zavrsseno

@@ -1,0 +1,62 @@
+INFO  09:18:33,410 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJProject\test\program.mj
+INFO  09:18:33,465 - #2 program
+INFO  09:18:33,466 - #26 test
+INFO  09:18:33,466 - #3 const
+INFO  09:18:33,468 - #26 bool
+INFO  09:18:33,468 - #26 a
+INFO  09:18:33,469 - #14 =
+INFO  09:18:33,470 - #28 1
+INFO  09:18:33,470 - #18 ,
+INFO  09:18:33,472 - #26 k
+INFO  09:18:33,473 - #14 =
+INFO  09:18:33,473 - #27 0
+INFO  09:18:33,473 - #17 ;
+INFO  09:18:33,474 - #24 {
+INFO  09:18:33,475 - #7 void
+INFO  09:18:33,475 - #26 main
+INFO  09:18:33,476 - #20 (
+INFO  09:18:33,476 - #21 )
+INFO  09:18:33,476 - #24 {
+INFO  09:18:33,478 - #25 }
+INFO  09:18:33,479 - #25 }
+INFO  09:18:33,482 - Program(
+  ProgramI(
+   test
+  ) [ProgramI]
+  ConVarC(
+    ConVarE(
+    ) [ConVarE]
+    ConC(
+      ConCC(
+        Type(
+         bool
+        ) [Type]
+       a
+        NumCharBoolB(
+         1
+        ) [NumCharBoolB]
+      ) [ConCC]
+      ConEndR(
+        ConEndE(
+        ) [ConEndE]
+       k
+        NumCharBoolN(
+         0
+        ) [NumCharBoolN]
+      ) [ConEndR]
+    ) [ConC]
+  ) [ConVarC]
+  MethodDecl(
+    MethodSignature(
+     main
+    ) [MethodSignature]
+    VarMDE(
+    ) [VarMDE]
+    StatementMDE(
+    ) [StatementMDE]
+  ) [MethodDecl]
+) [Program]
+INFO  09:18:33,489 - =====================================================================
+ERROR 09:18:33,501 - Neadekvatna dodela konstanti: k na liniji 14
+INFO  09:18:33,501 - =====================================================================
+INFO  09:18:33,502 - Parsiranje NIJE uspesno zavrsseno

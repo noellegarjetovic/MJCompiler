@@ -1,0 +1,225 @@
+INFO  18:26:44,727 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJCompilerWithTest\MJCompilerWithTests\test\program.mj
+INFO  18:26:44,775 - #2 program
+INFO  18:26:44,775 - #45 p
+INFO  18:26:44,776 - #44 interface
+INFO  18:26:44,776 - #45 I
+INFO  18:26:44,776 - #24 {
+INFO  18:26:44,777 - #45 int
+INFO  18:26:44,777 - #45 get
+INFO  18:26:44,779 - #20 (
+INFO  18:26:44,779 - #21 )
+INFO  18:26:44,780 - #17 ;
+INFO  18:26:44,781 - #25 }
+INFO  18:26:44,781 - #42 class
+INFO  18:26:44,782 - #45 A
+INFO  18:26:44,782 - #45 implements
+ERROR 18:26:44,782 - 
+Sintaksna greska na liniji 7
+INFO  18:26:44,782 - #45 I
+INFO  18:26:44,782 - #24 {
+INFO  18:26:44,782 - #24 {
+INFO  18:26:44,783 - #45 int
+INFO  18:26:44,783 - #45 get
+ERROR 18:26:44,783 - Oporavak od greske pri deklaraciji prosirenja natklase 7
+INFO  18:26:44,788 - #20 (
+INFO  18:26:44,788 - #21 )
+INFO  18:26:44,788 - #24 {
+INFO  18:26:44,788 - #29 return
+INFO  18:26:44,789 - #46 5
+INFO  18:26:44,789 - #17 ;
+INFO  18:26:44,790 - #25 }
+INFO  18:26:44,790 - #25 }
+INFO  18:26:44,791 - #25 }
+INFO  18:26:44,791 - #24 {
+INFO  18:26:44,791 - #7 void
+INFO  18:26:44,791 - #45 main
+INFO  18:26:44,791 - #20 (
+INFO  18:26:44,791 - #21 )
+INFO  18:26:44,791 - #45 A
+INFO  18:26:44,791 - #45 i
+INFO  18:26:44,791 - #17 ;
+INFO  18:26:44,792 - #24 {
+INFO  18:26:44,793 - #45 i
+INFO  18:26:44,793 - #14 =
+INFO  18:26:44,793 - #4 new
+INFO  18:26:44,793 - #45 A
+INFO  18:26:44,793 - #20 (
+INFO  18:26:44,793 - #21 )
+INFO  18:26:44,794 - #17 ;
+INFO  18:26:44,794 - #5 print
+INFO  18:26:44,797 - #20 (
+INFO  18:26:44,797 - #45 i
+INFO  18:26:44,797 - #19 .
+INFO  18:26:44,797 - #45 get
+INFO  18:26:44,797 - #20 (
+INFO  18:26:44,798 - #21 )
+INFO  18:26:44,798 - #21 )
+INFO  18:26:44,798 - #17 ;
+INFO  18:26:44,798 - #25 }
+INFO  18:26:44,798 - #25 }
+INFO  18:26:44,799 - Program(
+  ProgramName(
+   p
+  ) [ProgramName]
+  ConVarClass(
+    ConVarI(
+      ConVarE(
+      ) [ConVarE]
+      InterfaceDecl(
+        InterfaceName(
+         I
+        ) [InterfaceName]
+        MethodInterfaceSign(
+          MethodInterfaceE(
+          ) [MethodInterfaceE]
+          MethodSignature(
+            MethodSignatureT(
+              Type(
+               int
+              ) [Type]
+             get
+            ) [MethodSignatureT]
+            FormParsMSE(
+            ) [FormParsMSE]
+          ) [MethodSignature]
+          CloseScope(
+          ) [CloseScope]
+        ) [MethodInterfaceSign]
+      ) [InterfaceDecl]
+    ) [ConVarI]
+    ClassDeclM(
+      ClassName(
+       A
+        ExtendsError(
+        ) [ExtendsError]
+      ) [ClassName]
+      VarMDE(
+      ) [VarMDE]
+      Openbrace(
+      ) [Openbrace]
+      MethodDeclR(
+        MethodDeclE(
+        ) [MethodDeclE]
+        MethodDecl(
+          MethodSignature(
+            MethodSignatureT(
+              Type(
+               int
+              ) [Type]
+             get
+            ) [MethodSignatureT]
+            FormParsMSE(
+            ) [FormParsMSE]
+          ) [MethodSignature]
+          VarMDE(
+          ) [VarMDE]
+          StatementMDR(
+            StatementMDE(
+            ) [StatementMDE]
+            StatementReturnExpr(
+              Expr1(
+                AddopTermT(
+                  Term(
+                    MulopFactorF(
+                      FactorE(
+                        FactorNum(
+                         5
+                        ) [FactorNum]
+                      ) [FactorE]
+                    ) [MulopFactorF]
+                  ) [Term]
+                ) [AddopTermT]
+              ) [Expr1]
+            ) [StatementReturnExpr]
+          ) [StatementMDR]
+        ) [MethodDecl]
+      ) [MethodDeclR]
+    ) [ClassDeclM]
+  ) [ConVarClass]
+  MethodDeclR(
+    MethodDeclE(
+    ) [MethodDeclE]
+    MethodDecl(
+      MethodSignature(
+        MethodSignatureV(
+         main
+        ) [MethodSignatureV]
+        FormParsMSE(
+        ) [FormParsMSE]
+      ) [MethodSignature]
+      VarMDR(
+        VarMDE(
+        ) [VarMDE]
+        VarL(
+          Type(
+           A
+          ) [Type]
+          VarVL(
+           i
+          ) [VarVL]
+          VarEndEL(
+          ) [VarEndEL]
+        ) [VarL]
+      ) [VarMDR]
+      StatementMDR(
+        StatementMDR(
+          StatementMDE(
+          ) [StatementMDE]
+          StatementDS(
+            DesignatorStAAE(
+              DesignatorV(
+               i
+              ) [DesignatorV]
+              Assignop(
+              ) [Assignop]
+              DesignatorStA(
+                Expr1(
+                  AddopTermT(
+                    Term(
+                      MulopFactorF(
+                        FactorE(
+                          FactorNewObject(
+                            Type(
+                             A
+                            ) [Type]
+                            ActParsDSE(
+                            ) [ActParsDSE]
+                          ) [FactorNewObject]
+                        ) [FactorE]
+                      ) [MulopFactorF]
+                    ) [Term]
+                  ) [AddopTermT]
+                ) [Expr1]
+              ) [DesignatorStA]
+            ) [DesignatorStAAE]
+          ) [StatementDS]
+        ) [StatementMDR]
+        StatementPrint1(
+          Expr1(
+            AddopTermT(
+              Term(
+                MulopFactorF(
+                  FactorE(
+                    FactorMeth(
+                      FunctionName(
+                        DesignatorDot(
+                          DesignatorV(
+                           i
+                          ) [DesignatorV]
+                         get
+                        ) [DesignatorDot]
+                      ) [FunctionName]
+                      ActParsDSE(
+                      ) [ActParsDSE]
+                    ) [FactorMeth]
+                  ) [FactorE]
+                ) [MulopFactorF]
+              ) [Term]
+            ) [AddopTermT]
+          ) [Expr1]
+        ) [StatementPrint1]
+      ) [StatementMDR]
+    ) [MethodDecl]
+  ) [MethodDeclR]
+) [Program]
+INFO  18:26:44,800 - =====================================================================

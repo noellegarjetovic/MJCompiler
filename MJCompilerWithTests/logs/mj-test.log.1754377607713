@@ -1,0 +1,165 @@
+INFO  09:04:38,939 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJProject\test\program.mj
+INFO  09:04:38,998 - #2 program
+INFO  09:04:38,999 - #26 test301
+INFO  09:04:38,999 - #3 const
+INFO  09:04:39,001 - #26 int
+INFO  09:04:39,002 - #26 nula
+INFO  09:04:39,003 - #14 =
+INFO  09:04:39,004 - #29 j
+INFO  09:04:39,004 - #18 ,
+INFO  09:04:39,005 - #26 k
+INFO  09:04:39,005 - #14 =
+INFO  09:04:39,005 - #29 j
+INFO  09:04:39,006 - #18 ,
+INFO  09:04:39,006 - #26 m
+INFO  09:04:39,006 - #14 =
+INFO  09:04:39,006 - #27 7
+INFO  09:04:39,006 - #17 ;
+INFO  09:04:39,006 - #26 int
+INFO  09:04:39,008 - #26 nina
+INFO  09:04:39,008 - #18 ,
+INFO  09:04:39,009 - #26 petar
+INFO  09:04:39,010 - #22 [
+INFO  09:04:39,010 - #23 ]
+INFO  09:04:39,010 - #18 ,
+INFO  09:04:39,011 - #26 janko
+INFO  09:04:39,011 - #17 ;
+INFO  09:04:39,011 - #26 bool
+INFO  09:04:39,012 - #26 jed
+INFO  09:04:39,013 - #17 ;
+INFO  09:04:39,013 - #26 char
+INFO  09:04:39,013 - #26 bosko
+INFO  09:04:39,013 - #17 ;
+INFO  09:04:39,013 - #3 const
+INFO  09:04:39,013 - #26 bool
+INFO  09:04:39,013 - #26 b
+INFO  09:04:39,013 - #14 =
+INFO  09:04:39,013 - #28 1
+INFO  09:04:39,013 - #17 ;
+INFO  09:04:39,015 - #24 {
+INFO  09:04:39,015 - #7 void
+INFO  09:04:39,015 - #26 main
+INFO  09:04:39,015 - #20 (
+INFO  09:04:39,015 - #21 )
+INFO  09:04:39,016 - #26 int
+INFO  09:04:39,019 - #26 a
+INFO  09:04:39,019 - #17 ;
+INFO  09:04:39,020 - #24 {
+INFO  09:04:39,022 - #25 }
+INFO  09:04:39,024 - #25 }
+INFO  09:04:39,027 - Program(
+  ProgramI(
+   test301
+  ) [ProgramI]
+  ConVarC(
+    ConVarV(
+      ConVarV(
+        ConVarV(
+          ConVarC(
+            ConVarE(
+            ) [ConVarE]
+            ConC(
+              Type(
+               int
+              ) [Type]
+             nula
+              NumCharBoolC(
+               j
+              ) [NumCharBoolC]
+              ConEndR(
+                ConEndR(
+                  ConEndE(
+                  ) [ConEndE]
+                 k
+                  NumCharBoolC(
+                   j
+                  ) [NumCharBoolC]
+                ) [ConEndR]
+               m
+                NumCharBoolN(
+                 7
+                ) [NumCharBoolN]
+              ) [ConEndR]
+            ) [ConC]
+          ) [ConVarC]
+          Var(
+            Type(
+             int
+            ) [Type]
+            VarVG(
+             nina
+            ) [VarVG]
+            VarEndR(
+              VarEndR(
+                VarEndE(
+                ) [VarEndE]
+                VarAG(
+                 petar
+                ) [VarAG]
+              ) [VarEndR]
+              VarVG(
+               janko
+              ) [VarVG]
+            ) [VarEndR]
+          ) [Var]
+        ) [ConVarV]
+        Var(
+          Type(
+           bool
+          ) [Type]
+          VarVG(
+           jed
+          ) [VarVG]
+          VarEndE(
+          ) [VarEndE]
+        ) [Var]
+      ) [ConVarV]
+      Var(
+        Type(
+         char
+        ) [Type]
+        VarVG(
+         bosko
+        ) [VarVG]
+        VarEndE(
+        ) [VarEndE]
+      ) [Var]
+    ) [ConVarV]
+    ConC(
+      Type(
+       bool
+      ) [Type]
+     b
+      NumCharBoolB(
+       1
+      ) [NumCharBoolB]
+      ConEndE(
+      ) [ConEndE]
+    ) [ConC]
+  ) [ConVarC]
+  MethodDecl(
+    MethodSignature(
+     main
+    ) [MethodSignature]
+    VarMDR(
+      VarMDE(
+      ) [VarMDE]
+      VarL(
+        Type(
+         int
+        ) [Type]
+        VarVL(
+         a
+        ) [VarVL]
+        VarEndEL(
+        ) [VarEndEL]
+      ) [VarL]
+    ) [VarMDR]
+    StatementMDE(
+    ) [StatementMDE]
+  ) [MethodDecl]
+) [Program]
+INFO  09:04:39,028 - =====================================================================
+ERROR 09:04:39,039 - Neadekvatna dodela konstanti: k na liniji 17
+INFO  09:04:39,039 - =====================================================================
+INFO  09:04:39,040 - Parsiranje NIJE uspesno zavrsseno

@@ -1,0 +1,17 @@
+program p 
+char[] chars;
+int[] ints;
+{
+    
+	void main() {
+        chars = new char[3];
+        ints = new int[3];
+        
+        
+        ints[0] = 65;
+        ints[1] = 66;
+        ints[2] = 67;
+        
+        chars = ints; 
+    }
+}

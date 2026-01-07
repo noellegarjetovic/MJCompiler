@@ -1,0 +1,84 @@
+INFO  21:25:58,147 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJProject\test\program.mj
+INFO  21:25:58,169 - #2 program
+INFO  21:25:58,169 - #26 test301
+INFO  21:25:58,169 - #3 const
+INFO  21:25:58,171 - #26 int
+INFO  21:25:58,171 - #26 nula
+INFO  21:25:58,172 - #14 =
+INFO  21:25:58,172 - #27 6
+INFO  21:25:58,172 - #17 ;
+INFO  21:25:58,173 - #26 int
+INFO  21:25:58,173 - #26 nina
+INFO  21:25:58,173 - #18 ,
+INFO  21:25:58,174 - #26 petar
+INFO  21:25:58,174 - #22 [
+INFO  21:25:58,174 - #23 ]
+INFO  21:25:58,174 - #18 ,
+INFO  21:25:58,176 - #26 janko
+INFO  21:25:58,176 - #17 ;
+INFO  21:25:58,176 - #24 {
+INFO  21:25:58,177 - #7 void
+INFO  21:25:58,177 - #26 main
+INFO  21:25:58,177 - #20 (
+INFO  21:25:58,177 - #21 )
+INFO  21:25:58,177 - #24 {
+INFO  21:25:58,178 - #25 }
+INFO  21:25:58,178 - #25 }
+INFO  21:25:58,181 - Program(
+  ProgramI(
+   test301
+  ) [ProgramI]
+  ConVarV(
+    ConVarC(
+      ConVarE(
+      ) [ConVarE]
+      ConC(
+        Type(
+         int
+        ) [Type]
+       nula
+        NumCharBoolN(
+         6
+        ) [NumCharBoolN]
+        ConEndE(
+        ) [ConEndE]
+      ) [ConC]
+    ) [ConVarC]
+    Var(
+      Type(
+       int
+      ) [Type]
+     nina
+      BracketsE(
+      ) [BracketsE]
+      VarEndR(
+        VarEndR(
+          VarEndE(
+          ) [VarEndE]
+         petar
+          BracketsB(
+          ) [BracketsB]
+        ) [VarEndR]
+       janko
+        BracketsE(
+        ) [BracketsE]
+      ) [VarEndR]
+    ) [Var]
+  ) [ConVarV]
+  MethodDeclPR(
+    MethodDeclE(
+    ) [MethodDeclE]
+    MethodDecl(
+      MethodSignature(
+       main
+      ) [MethodSignature]
+      VarMDE(
+      ) [VarMDE]
+      StatementMDE(
+      ) [StatementMDE]
+    ) [MethodDecl]
+  ) [MethodDeclPR]
+) [Program]
+INFO  21:25:58,181 - =====================================================================
+INFO  21:25:58,187 - =====================================================================
+INFO  21:25:58,187 - Parsiranje uspesno zavrseno

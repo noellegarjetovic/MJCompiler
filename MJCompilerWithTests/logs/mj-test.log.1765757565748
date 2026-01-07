@@ -1,0 +1,110 @@
+INFO  01:11:52,755 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJCompilerWithTest\MJCompilerWithTests\test\program.mj
+INFO  01:11:52,864 - #2 program
+INFO  01:11:52,864 - #45 p
+INFO  01:11:52,864 - #24 {
+INFO  01:11:52,865 - #7 void
+INFO  01:11:52,868 - #45 main
+INFO  01:11:52,868 - #20 (
+INFO  01:11:52,868 - #21 )
+INFO  01:11:52,869 - #45 int
+INFO  01:11:52,871 - #45 x
+INFO  01:11:52,872 - #17 ;
+INFO  01:11:52,873 - #24 {
+INFO  01:11:52,874 - #45 x
+INFO  01:11:52,875 - #14 =
+INFO  01:11:52,877 - #46 42
+INFO  01:11:52,878 - #17 ;
+INFO  01:11:52,879 - #5 print
+INFO  01:11:52,880 - #20 (
+INFO  01:11:52,880 - #45 x
+INFO  01:11:52,880 - #18 ,
+INFO  01:11:52,880 - #46 5
+INFO  01:11:52,887 - #21 )
+INFO  01:11:52,887 - #17 ;
+INFO  01:11:52,887 - #25 }
+INFO  01:11:52,887 - #25 }
+INFO  01:11:52,891 - Program(
+  ProgramName(
+   p
+  ) [ProgramName]
+  ConVarE(
+  ) [ConVarE]
+  MethodDeclR(
+    MethodDeclE(
+    ) [MethodDeclE]
+    MethodDecl(
+      MethodSignature(
+        MethodSignatureV(
+         main
+        ) [MethodSignatureV]
+        FormParsMSE(
+        ) [FormParsMSE]
+      ) [MethodSignature]
+      VarMDR(
+        VarMDE(
+        ) [VarMDE]
+        VarL(
+          Type(
+           int
+          ) [Type]
+          VarVL(
+           x
+          ) [VarVL]
+          VarEndEL(
+          ) [VarEndEL]
+        ) [VarL]
+      ) [VarMDR]
+      StatementMDR(
+        StatementMDR(
+          StatementMDE(
+          ) [StatementMDE]
+          StatementDS(
+            DesignatorStAAE(
+              DesignatorV(
+               x
+              ) [DesignatorV]
+              Assignop(
+              ) [Assignop]
+              DesignatorStA(
+                Expr1(
+                  AddopTermT(
+                    Term(
+                      MulopFactorF(
+                        FactorE(
+                          FactorNum(
+                           42
+                          ) [FactorNum]
+                        ) [FactorE]
+                      ) [MulopFactorF]
+                    ) [Term]
+                  ) [AddopTermT]
+                ) [Expr1]
+              ) [DesignatorStA]
+            ) [DesignatorStAAE]
+          ) [StatementDS]
+        ) [StatementMDR]
+        StatementPrint2(
+          Expr1(
+            AddopTermT(
+              Term(
+                MulopFactorF(
+                  FactorE(
+                    FactorDes(
+                      DesignatorV(
+                       x
+                      ) [DesignatorV]
+                    ) [FactorDes]
+                  ) [FactorE]
+                ) [MulopFactorF]
+              ) [Term]
+            ) [AddopTermT]
+          ) [Expr1]
+         5
+        ) [StatementPrint2]
+      ) [StatementMDR]
+    ) [MethodDecl]
+  ) [MethodDeclR]
+) [Program]
+INFO  01:11:52,892 - =====================================================================
+INFO  01:11:52,902 - =====================================================================
+INFO  01:11:52,910 - Generisanje uspesno zavrseno

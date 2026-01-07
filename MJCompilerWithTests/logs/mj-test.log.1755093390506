@@ -1,0 +1,168 @@
+INFO  15:54:32,041 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJProject\test\program.mj
+INFO  15:54:32,098 - #2 program
+INFO  15:54:32,098 - #26 test301
+INFO  15:54:32,099 - #3 const
+INFO  15:54:32,101 - #26 int
+INFO  15:54:32,101 - #26 pi
+INFO  15:54:32,104 - #14 =
+INFO  15:54:32,104 - #27 3
+INFO  15:54:32,104 - #17 ;
+INFO  15:54:32,106 - #26 int
+INFO  15:54:32,108 - #26 x
+INFO  15:54:32,108 - #18 ,
+INFO  15:54:32,109 - #26 y
+INFO  15:54:32,110 - #22 [
+INFO  15:54:32,110 - #23 ]
+INFO  15:54:32,110 - #17 ;
+INFO  15:54:32,110 - #24 {
+INFO  15:54:32,111 - #7 void
+INFO  15:54:32,112 - #26 main
+INFO  15:54:32,112 - #20 (
+INFO  15:54:32,112 - #21 )
+INFO  15:54:32,112 - #26 int
+INFO  15:54:32,121 - #26 a
+INFO  15:54:32,121 - #18 ,
+INFO  15:54:32,124 - #26 b
+INFO  15:54:32,124 - #17 ;
+INFO  15:54:32,124 - #26 char
+INFO  15:54:32,126 - #26 carr
+INFO  15:54:32,126 - #22 [
+INFO  15:54:32,126 - #23 ]
+INFO  15:54:32,126 - #17 ;
+INFO  15:54:32,126 - #24 {
+INFO  15:54:32,126 - #26 a
+INFO  15:54:32,127 - #14 =
+INFO  15:54:32,128 - #10 -
+INFO  15:54:32,128 - #27 5
+INFO  15:54:32,129 - #17 ;
+INFO  15:54:32,133 - #5 print
+INFO  15:54:32,134 - #20 (
+INFO  15:54:32,134 - #10 -
+INFO  15:54:32,134 - #26 a
+INFO  15:54:32,134 - #21 )
+INFO  15:54:32,135 - #17 ;
+INFO  15:54:32,135 - #25 }
+INFO  15:54:32,135 - #25 }
+INFO  15:54:32,141 - Program(
+  ProgramI(
+   test301
+  ) [ProgramI]
+  ConVarV(
+    ConVarC(
+      ConVarE(
+      ) [ConVarE]
+      ConC(
+        ConCC(
+          Type(
+           int
+          ) [Type]
+         pi
+          NumCharBoolN(
+           3
+          ) [NumCharBoolN]
+        ) [ConCC]
+        ConEndE(
+        ) [ConEndE]
+      ) [ConC]
+    ) [ConVarC]
+    Var(
+      VarG1V(
+        Type(
+         int
+        ) [Type]
+       x
+      ) [VarG1V]
+      VarEndR(
+        VarEndE(
+        ) [VarEndE]
+        VarAG(
+         y
+        ) [VarAG]
+      ) [VarEndR]
+    ) [Var]
+  ) [ConVarV]
+  MethodDecl(
+    MethodSignature(
+     main
+    ) [MethodSignature]
+    VarMDR(
+      VarMDR(
+        VarMDE(
+        ) [VarMDE]
+        VarL(
+          Type(
+           int
+          ) [Type]
+          VarVL(
+           a
+          ) [VarVL]
+          VarEndRL(
+            VarEndEL(
+            ) [VarEndEL]
+            VarVL(
+             b
+            ) [VarVL]
+          ) [VarEndRL]
+        ) [VarL]
+      ) [VarMDR]
+      VarL(
+        Type(
+         char
+        ) [Type]
+        VarAL(
+         carr
+        ) [VarAL]
+        VarEndEL(
+        ) [VarEndEL]
+      ) [VarL]
+    ) [VarMDR]
+    StatementMDR(
+      StatementMDR(
+        StatementMDE(
+        ) [StatementMDE]
+        StatementDS(
+          DesignatorStA(
+            DesignatorV(
+             a
+            ) [DesignatorV]
+            Assignop(
+            ) [Assignop]
+            Expr(
+              AddopTermT(
+                Term(
+                  MulopFactorF(
+                    FactorM(
+                      FactorNum(
+                       5
+                      ) [FactorNum]
+                    ) [FactorM]
+                  ) [MulopFactorF]
+                ) [Term]
+              ) [AddopTermT]
+            ) [Expr]
+          ) [DesignatorStA]
+        ) [StatementDS]
+      ) [StatementMDR]
+      StatementPrint1(
+        Expr(
+          AddopTermT(
+            Term(
+              MulopFactorF(
+                FactorM(
+                  FactorDes(
+                    DesignatorV(
+                     a
+                    ) [DesignatorV]
+                  ) [FactorDes]
+                ) [FactorM]
+              ) [MulopFactorF]
+            ) [Term]
+          ) [AddopTermT]
+        ) [Expr]
+      ) [StatementPrint1]
+    ) [StatementMDR]
+  ) [MethodDecl]
+) [Program]
+INFO  15:54:32,141 - =====================================================================
+INFO  15:54:32,155 - =====================================================================
+INFO  15:54:32,162 - Generisanje uspesno zavrseno

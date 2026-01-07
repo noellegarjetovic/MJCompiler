@@ -1,0 +1,13 @@
+program test 
+interface Drawable {
+    void draw();
+}
+class Circle extends Drawable {
+    int radius;{
+		void draw() {
+		}
+    }
+}
+{
+    void main() {}
+}

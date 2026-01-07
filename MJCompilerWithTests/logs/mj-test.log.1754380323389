@@ -1,0 +1,119 @@
+INFO  09:51:51,051 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJProject\test\program.mj
+INFO  09:51:51,116 - #2 program
+INFO  09:51:51,116 - #26 test
+INFO  09:51:51,116 - #3 const
+INFO  09:51:51,118 - #26 char
+INFO  09:51:51,118 - #26 k
+INFO  09:51:51,119 - #14 =
+INFO  09:51:51,119 - #29 j
+INFO  09:51:51,119 - #17 ;
+INFO  09:51:51,122 - #26 int
+INFO  09:51:51,124 - #26 x
+INFO  09:51:51,124 - #18 ,
+INFO  09:51:51,125 - #26 y
+INFO  09:51:51,125 - #17 ;
+INFO  09:51:51,125 - #26 bool
+INFO  09:51:51,127 - #26 c
+INFO  09:51:51,127 - #17 ;
+INFO  09:51:51,127 - #24 {
+INFO  09:51:51,127 - #7 void
+INFO  09:51:51,127 - #26 main
+INFO  09:51:51,129 - #20 (
+INFO  09:51:51,129 - #21 )
+INFO  09:51:51,129 - #26 int
+INFO  09:51:51,131 - #26 c
+INFO  09:51:51,131 - #17 ;
+INFO  09:51:51,132 - #26 char
+INFO  09:51:51,133 - #26 c
+INFO  09:51:51,133 - #17 ;
+INFO  09:51:51,133 - #24 {
+INFO  09:51:51,133 - #25 }
+INFO  09:51:51,135 - #25 }
+INFO  09:51:51,138 - Program(
+  ProgramI(
+   test
+  ) [ProgramI]
+  ConVarV(
+    ConVarV(
+      ConVarC(
+        ConVarE(
+        ) [ConVarE]
+        ConC(
+          ConCC(
+            Type(
+             char
+            ) [Type]
+           k
+            NumCharBoolC(
+             j
+            ) [NumCharBoolC]
+          ) [ConCC]
+          ConEndE(
+          ) [ConEndE]
+        ) [ConC]
+      ) [ConVarC]
+      Var(
+        VarVGBC(
+          Type(
+           int
+          ) [Type]
+         x
+        ) [VarVGBC]
+        VarEndR(
+          VarEndE(
+          ) [VarEndE]
+          VarVG(
+           y
+          ) [VarVG]
+        ) [VarEndR]
+      ) [Var]
+    ) [ConVarV]
+    Var(
+      VarVGBC(
+        Type(
+         bool
+        ) [Type]
+       c
+      ) [VarVGBC]
+      VarEndE(
+      ) [VarEndE]
+    ) [Var]
+  ) [ConVarV]
+  MethodDecl(
+    MethodSignature(
+     main
+    ) [MethodSignature]
+    VarMDR(
+      VarMDR(
+        VarMDE(
+        ) [VarMDE]
+        VarL(
+          Type(
+           int
+          ) [Type]
+          VarVL(
+           c
+          ) [VarVL]
+          VarEndEL(
+          ) [VarEndEL]
+        ) [VarL]
+      ) [VarMDR]
+      VarL(
+        Type(
+         char
+        ) [Type]
+        VarVL(
+         c
+        ) [VarVL]
+        VarEndEL(
+        ) [VarEndEL]
+      ) [VarL]
+    ) [VarMDR]
+    StatementMDE(
+    ) [StatementMDE]
+  ) [MethodDecl]
+) [Program]
+INFO  09:51:51,138 - =====================================================================
+ERROR 09:51:51,152 - Vec definisana promenljiva: c na liniji 6
+INFO  09:51:51,153 - =====================================================================
+INFO  09:51:51,153 - Parsiranje NIJE uspesno zavrsseno

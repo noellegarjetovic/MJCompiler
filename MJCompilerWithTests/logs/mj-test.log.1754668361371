@@ -1,0 +1,179 @@
+INFO  17:44:14,052 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJProject\test\program.mj
+INFO  17:44:14,104 - #2 program
+INFO  17:44:14,104 - #26 test
+INFO  17:44:14,104 - #3 const
+INFO  17:44:14,106 - #26 int
+INFO  17:44:14,107 - #26 ll
+INFO  17:44:14,108 - #14 =
+INFO  17:44:14,109 - #27 5
+INFO  17:44:14,109 - #17 ;
+INFO  17:44:14,111 - #26 int
+INFO  17:44:14,113 - #26 x
+INFO  17:44:14,113 - #18 ,
+INFO  17:44:14,114 - #26 y
+INFO  17:44:14,116 - #17 ;
+INFO  17:44:14,116 - #26 int
+INFO  17:44:14,118 - #26 a
+INFO  17:44:14,118 - #18 ,
+INFO  17:44:14,118 - #26 n
+INFO  17:44:14,118 - #17 ;
+INFO  17:44:14,119 - #26 char
+INFO  17:44:14,119 - #26 p
+INFO  17:44:14,119 - #17 ;
+INFO  17:44:14,120 - #24 {
+INFO  17:44:14,120 - #7 void
+INFO  17:44:14,120 - #26 main
+INFO  17:44:14,120 - #20 (
+INFO  17:44:14,120 - #21 )
+INFO  17:44:14,120 - #26 int
+INFO  17:44:14,123 - #26 c
+INFO  17:44:14,123 - #22 [
+INFO  17:44:14,124 - #23 ]
+INFO  17:44:14,124 - #17 ;
+INFO  17:44:14,125 - #26 int
+INFO  17:44:14,126 - #26 k
+INFO  17:44:14,126 - #17 ;
+INFO  17:44:14,126 - #24 {
+INFO  17:44:14,126 - #6 read
+INFO  17:44:14,127 - #20 (
+INFO  17:44:14,127 - #26 k
+INFO  17:44:14,129 - #21 )
+INFO  17:44:14,129 - #17 ;
+INFO  17:44:14,129 - #6 read
+INFO  17:44:14,129 - #20 (
+INFO  17:44:14,129 - #26 p
+INFO  17:44:14,129 - #21 )
+INFO  17:44:14,130 - #17 ;
+INFO  17:44:14,130 - #6 read
+INFO  17:44:14,130 - #20 (
+INFO  17:44:14,131 - #26 c
+INFO  17:44:14,131 - #21 )
+INFO  17:44:14,131 - #17 ;
+INFO  17:44:14,131 - #25 }
+INFO  17:44:14,131 - #25 }
+INFO  17:44:14,134 - Program(
+  ProgramI(
+   test
+  ) [ProgramI]
+  ConVarV(
+    ConVarV(
+      ConVarV(
+        ConVarC(
+          ConVarE(
+          ) [ConVarE]
+          ConC(
+            ConCC(
+              Type(
+               int
+              ) [Type]
+             ll
+              NumCharBoolN(
+               5
+              ) [NumCharBoolN]
+            ) [ConCC]
+            ConEndE(
+            ) [ConEndE]
+          ) [ConC]
+        ) [ConVarC]
+        Var(
+          VarG1V(
+            Type(
+             int
+            ) [Type]
+           x
+          ) [VarG1V]
+          VarEndR(
+            VarEndE(
+            ) [VarEndE]
+            VarVG(
+             y
+            ) [VarVG]
+          ) [VarEndR]
+        ) [Var]
+      ) [ConVarV]
+      Var(
+        VarG1V(
+          Type(
+           int
+          ) [Type]
+         a
+        ) [VarG1V]
+        VarEndR(
+          VarEndE(
+          ) [VarEndE]
+          VarVG(
+           n
+          ) [VarVG]
+        ) [VarEndR]
+      ) [Var]
+    ) [ConVarV]
+    Var(
+      VarG1V(
+        Type(
+         char
+        ) [Type]
+       p
+      ) [VarG1V]
+      VarEndE(
+      ) [VarEndE]
+    ) [Var]
+  ) [ConVarV]
+  MethodDecl(
+    MethodSignature(
+     main
+    ) [MethodSignature]
+    VarMDR(
+      VarMDR(
+        VarMDE(
+        ) [VarMDE]
+        VarL(
+          Type(
+           int
+          ) [Type]
+          VarAL(
+           c
+          ) [VarAL]
+          VarEndEL(
+          ) [VarEndEL]
+        ) [VarL]
+      ) [VarMDR]
+      VarL(
+        Type(
+         int
+        ) [Type]
+        VarVL(
+         k
+        ) [VarVL]
+        VarEndEL(
+        ) [VarEndEL]
+      ) [VarL]
+    ) [VarMDR]
+    StatementMDR(
+      StatementMDR(
+        StatementMDR(
+          StatementMDE(
+          ) [StatementMDE]
+          StatementRead(
+            DesignatorV(
+             k
+            ) [DesignatorV]
+          ) [StatementRead]
+        ) [StatementMDR]
+        StatementRead(
+          DesignatorV(
+           p
+          ) [DesignatorV]
+        ) [StatementRead]
+      ) [StatementMDR]
+      StatementRead(
+        DesignatorV(
+         c
+        ) [DesignatorV]
+      ) [StatementRead]
+    ) [StatementMDR]
+  ) [MethodDecl]
+) [Program]
+INFO  17:44:14,134 - =====================================================================
+ERROR 17:44:14,146 - Pokusaj dekrementiranja neint promenljive: c na liniji 10
+INFO  17:44:14,146 - =====================================================================
+INFO  17:44:14,147 - Parsiranje NIJE uspesno zavrsseno

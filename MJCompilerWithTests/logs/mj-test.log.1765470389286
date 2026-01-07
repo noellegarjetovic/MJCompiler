@@ -1,0 +1,172 @@
+INFO  17:19:37,262 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJCompilerC\test\program.mj
+INFO  17:19:37,354 - #2 program
+INFO  17:19:37,355 - #45 p
+INFO  17:19:37,355 - #24 {
+INFO  17:19:37,357 - #7 void
+INFO  17:19:37,359 - #45 main
+INFO  17:19:37,359 - #20 (
+INFO  17:19:37,359 - #21 )
+INFO  17:19:37,360 - #24 {
+INFO  17:19:37,362 - #5 print
+INFO  17:19:37,363 - #20 (
+INFO  17:19:37,363 - #45 chr
+INFO  17:19:37,363 - #20 (
+INFO  17:19:37,364 - #45 ord
+INFO  17:19:37,365 - #20 (
+INFO  17:19:37,365 - #45 chr
+INFO  17:19:37,365 - #20 (
+INFO  17:19:37,365 - #45 ord
+INFO  17:19:37,365 - #20 (
+INFO  17:19:37,365 - #48 c
+INFO  17:19:37,365 - #21 )
+INFO  17:19:37,370 - #21 )
+INFO  17:19:37,372 - #21 )
+INFO  17:19:37,373 - #21 )
+INFO  17:19:37,373 - #21 )
+INFO  17:19:37,373 - #17 ;
+INFO  17:19:37,373 - #25 }
+INFO  17:19:37,373 - #25 }
+INFO  17:19:37,377 - Program(
+  ProgramName(
+   p
+  ) [ProgramName]
+  ConVarE(
+  ) [ConVarE]
+  MethodDeclR(
+    MethodDeclE(
+    ) [MethodDeclE]
+    MethodDecl(
+      MethodSignature(
+        MethodSignatureV(
+         main
+        ) [MethodSignatureV]
+        FormParsMSE(
+        ) [FormParsMSE]
+      ) [MethodSignature]
+      VarMDE(
+      ) [VarMDE]
+      StatementMDR(
+        StatementMDE(
+        ) [StatementMDE]
+        StatementPrint1(
+          Expr1(
+            AddopTermT(
+              Term(
+                MulopFactorF(
+                  FactorE(
+                    FactorMeth(
+                      FunctionName(
+                        DesignatorV(
+                         chr
+                        ) [DesignatorV]
+                      ) [FunctionName]
+                      ActParsDSAP(
+                        ActPars(
+                          FirstActPars(
+                            Expr1(
+                              AddopTermT(
+                                Term(
+                                  MulopFactorF(
+                                    FactorE(
+                                      FactorMeth(
+                                        FunctionName(
+                                          DesignatorV(
+                                           ord
+                                          ) [DesignatorV]
+                                        ) [FunctionName]
+                                        ActParsDSAP(
+                                          ActPars(
+                                            FirstActPars(
+                                              Expr1(
+                                                AddopTermT(
+                                                  Term(
+                                                    MulopFactorF(
+                                                      FactorE(
+                                                        FactorMeth(
+                                                          FunctionName(
+                                                            DesignatorV(
+                                                             chr
+                                                            ) [DesignatorV]
+                                                          ) [FunctionName]
+                                                          ActParsDSAP(
+                                                            ActPars(
+                                                              FirstActPars(
+                                                                Expr1(
+                                                                  AddopTermT(
+                                                                    Term(
+                                                                      MulopFactorF(
+                                                                        FactorE(
+                                                                          FactorMeth(
+                                                                            FunctionName(
+                                                                              DesignatorV(
+                                                                               ord
+                                                                              ) [DesignatorV]
+                                                                            ) [FunctionName]
+                                                                            ActParsDSAP(
+                                                                              ActPars(
+                                                                                FirstActPars(
+                                                                                  Expr1(
+                                                                                    AddopTermT(
+                                                                                      Term(
+                                                                                        MulopFactorF(
+                                                                                          FactorE(
+                                                                                            FactorChar(
+                                                                                             c
+                                                                                            ) [FactorChar]
+                                                                                          ) [FactorE]
+                                                                                        ) [MulopFactorF]
+                                                                                      ) [Term]
+                                                                                    ) [AddopTermT]
+                                                                                  ) [Expr1]
+                                                                                ) [FirstActPars]
+                                                                                ExprEndE(
+                                                                                ) [ExprEndE]
+                                                                              ) [ActPars]
+                                                                            ) [ActParsDSAP]
+                                                                          ) [FactorMeth]
+                                                                        ) [FactorE]
+                                                                      ) [MulopFactorF]
+                                                                    ) [Term]
+                                                                  ) [AddopTermT]
+                                                                ) [Expr1]
+                                                              ) [FirstActPars]
+                                                              ExprEndE(
+                                                              ) [ExprEndE]
+                                                            ) [ActPars]
+                                                          ) [ActParsDSAP]
+                                                        ) [FactorMeth]
+                                                      ) [FactorE]
+                                                    ) [MulopFactorF]
+                                                  ) [Term]
+                                                ) [AddopTermT]
+                                              ) [Expr1]
+                                            ) [FirstActPars]
+                                            ExprEndE(
+                                            ) [ExprEndE]
+                                          ) [ActPars]
+                                        ) [ActParsDSAP]
+                                      ) [FactorMeth]
+                                    ) [FactorE]
+                                  ) [MulopFactorF]
+                                ) [Term]
+                              ) [AddopTermT]
+                            ) [Expr1]
+                          ) [FirstActPars]
+                          ExprEndE(
+                          ) [ExprEndE]
+                        ) [ActPars]
+                      ) [ActParsDSAP]
+                    ) [FactorMeth]
+                  ) [FactorE]
+                ) [MulopFactorF]
+              ) [Term]
+            ) [AddopTermT]
+          ) [Expr1]
+        ) [StatementPrint1]
+      ) [StatementMDR]
+    ) [MethodDecl]
+  ) [MethodDeclR]
+) [Program]
+INFO  17:19:37,378 - =====================================================================
+INFO  17:19:37,390 - =====================================================================
+INFO  17:19:37,396 - Generisanje uspesno zavrseno

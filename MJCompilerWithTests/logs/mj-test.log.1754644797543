@@ -1,0 +1,156 @@
+INFO  11:11:27,925 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJProject\test\program.mj
+INFO  11:11:27,953 - #2 program
+INFO  11:11:27,953 - #26 test
+INFO  11:11:27,953 - #3 const
+INFO  11:11:27,954 - #26 int
+INFO  11:11:27,954 - #26 k
+INFO  11:11:27,955 - #14 =
+INFO  11:11:27,955 - #27 5
+INFO  11:11:27,955 - #17 ;
+INFO  11:11:27,956 - #26 int
+INFO  11:11:27,957 - #26 x
+INFO  11:11:27,957 - #18 ,
+INFO  11:11:27,959 - #26 y
+INFO  11:11:27,959 - #17 ;
+INFO  11:11:27,959 - #26 int
+INFO  11:11:27,960 - #26 a
+INFO  11:11:27,960 - #18 ,
+INFO  11:11:27,960 - #26 n
+INFO  11:11:27,960 - #17 ;
+INFO  11:11:27,960 - #24 {
+INFO  11:11:27,960 - #7 void
+INFO  11:11:27,960 - #26 main
+INFO  11:11:27,961 - #20 (
+INFO  11:11:27,961 - #21 )
+INFO  11:11:27,961 - #26 int
+INFO  11:11:27,961 - #26 c
+INFO  11:11:27,961 - #22 [
+INFO  11:11:27,961 - #23 ]
+INFO  11:11:27,961 - #17 ;
+INFO  11:11:27,963 - #26 int
+INFO  11:11:27,963 - #26 k
+INFO  11:11:27,963 - #17 ;
+INFO  11:11:27,963 - #24 {
+INFO  11:11:27,963 - #5 print
+INFO  11:11:27,964 - #20 (
+INFO  11:11:27,964 - #26 noelle
+INFO  11:11:27,964 - #21 )
+INFO  11:11:27,967 - #17 ;
+INFO  11:11:27,967 - #25 }
+INFO  11:11:27,967 - #25 }
+INFO  11:11:27,969 - Program(
+  ProgramI(
+   test
+  ) [ProgramI]
+  ConVarV(
+    ConVarV(
+      ConVarC(
+        ConVarE(
+        ) [ConVarE]
+        ConC(
+          ConCC(
+            Type(
+             int
+            ) [Type]
+           k
+            NumCharBoolN(
+             5
+            ) [NumCharBoolN]
+          ) [ConCC]
+          ConEndE(
+          ) [ConEndE]
+        ) [ConC]
+      ) [ConVarC]
+      Var(
+        VarG1V(
+          Type(
+           int
+          ) [Type]
+         x
+        ) [VarG1V]
+        VarEndR(
+          VarEndE(
+          ) [VarEndE]
+          VarVG(
+           y
+          ) [VarVG]
+        ) [VarEndR]
+      ) [Var]
+    ) [ConVarV]
+    Var(
+      VarG1V(
+        Type(
+         int
+        ) [Type]
+       a
+      ) [VarG1V]
+      VarEndR(
+        VarEndE(
+        ) [VarEndE]
+        VarVG(
+         n
+        ) [VarVG]
+      ) [VarEndR]
+    ) [Var]
+  ) [ConVarV]
+  MethodDecl(
+    MethodSignature(
+     main
+    ) [MethodSignature]
+    VarMDR(
+      VarMDR(
+        VarMDE(
+        ) [VarMDE]
+        VarL(
+          Type(
+           int
+          ) [Type]
+          VarAL(
+           c
+          ) [VarAL]
+          VarEndEL(
+          ) [VarEndEL]
+        ) [VarL]
+      ) [VarMDR]
+      VarL(
+        Type(
+         int
+        ) [Type]
+        VarVL(
+         k
+        ) [VarVL]
+        VarEndEL(
+        ) [VarEndEL]
+      ) [VarL]
+    ) [VarMDR]
+    StatementMDR(
+      StatementMDE(
+      ) [StatementMDE]
+      StatementPrint(
+        Expr(
+          Term(
+            FactorE(
+              FactorDes(
+                DesignatorV(
+                 noelle
+                ) [DesignatorV]
+                FactorDEndE(
+                ) [FactorDEndE]
+              ) [FactorDes]
+            ) [FactorE]
+            MulopFactorE(
+            ) [MulopFactorE]
+          ) [Term]
+          AddopTermE(
+          ) [AddopTermE]
+        ) [Expr]
+        NumSPE(
+        ) [NumSPE]
+      ) [StatementPrint]
+    ) [StatementMDR]
+  ) [MethodDecl]
+) [Program]
+INFO  11:11:27,969 - =====================================================================
+ERROR 11:11:27,973 - Ne postoji promenljiva: noelle na liniji 7
+INFO  11:11:27,973 - =====================================================================
+INFO  11:11:27,974 - Parsiranje NIJE uspesno zavrsseno

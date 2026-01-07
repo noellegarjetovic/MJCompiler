@@ -1,0 +1,8 @@
+program test
+{
+    void main() set s;char c[];{
+        s = new set[5];
+        c = new char[5];
+        add(s, c);
+    }
+}

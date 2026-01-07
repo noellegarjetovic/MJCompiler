@@ -1,0 +1,135 @@
+INFO  09:50:02,870 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJProject\test\program.mj
+INFO  09:50:02,933 - #2 program
+INFO  09:50:02,933 - #26 test
+INFO  09:50:02,933 - #3 const
+INFO  09:50:02,935 - #26 char
+INFO  09:50:02,935 - #26 k
+INFO  09:50:02,936 - #14 =
+INFO  09:50:02,936 - #29 j
+INFO  09:50:02,937 - #17 ;
+INFO  09:50:02,938 - #26 int
+INFO  09:50:02,940 - #26 x
+INFO  09:50:02,941 - #18 ,
+INFO  09:50:02,942 - #26 y
+INFO  09:50:02,942 - #17 ;
+INFO  09:50:02,944 - #26 bool
+INFO  09:50:02,945 - #26 l
+INFO  09:50:02,945 - #18 ,
+INFO  09:50:02,945 - #26 c
+INFO  09:50:02,945 - #18 ,
+INFO  09:50:02,945 - #26 x
+INFO  09:50:02,945 - #17 ;
+INFO  09:50:02,946 - #24 {
+INFO  09:50:02,948 - #7 void
+INFO  09:50:02,948 - #26 main
+INFO  09:50:02,948 - #20 (
+INFO  09:50:02,948 - #21 )
+INFO  09:50:02,948 - #24 {
+INFO  09:50:02,950 - #26 x
+INFO  09:50:02,951 - #14 =
+INFO  09:50:02,953 - #27 5
+INFO  09:50:02,954 - #17 ;
+INFO  09:50:02,959 - #25 }
+INFO  09:50:02,960 - #25 }
+INFO  09:50:02,964 - Program(
+  ProgramI(
+   test
+  ) [ProgramI]
+  ConVarV(
+    ConVarV(
+      ConVarC(
+        ConVarE(
+        ) [ConVarE]
+        ConC(
+          ConCC(
+            Type(
+             char
+            ) [Type]
+           k
+            NumCharBoolC(
+             j
+            ) [NumCharBoolC]
+          ) [ConCC]
+          ConEndE(
+          ) [ConEndE]
+        ) [ConC]
+      ) [ConVarC]
+      Var(
+        VarVGBC(
+          Type(
+           int
+          ) [Type]
+         x
+        ) [VarVGBC]
+        VarEndR(
+          VarEndE(
+          ) [VarEndE]
+          VarVG(
+           y
+          ) [VarVG]
+        ) [VarEndR]
+      ) [Var]
+    ) [ConVarV]
+    Var(
+      VarVGBC(
+        Type(
+         bool
+        ) [Type]
+       l
+      ) [VarVGBC]
+      VarEndR(
+        VarEndR(
+          VarEndE(
+          ) [VarEndE]
+          VarVG(
+           c
+          ) [VarVG]
+        ) [VarEndR]
+        VarVG(
+         x
+        ) [VarVG]
+      ) [VarEndR]
+    ) [Var]
+  ) [ConVarV]
+  MethodDecl(
+    MethodSignature(
+     main
+    ) [MethodSignature]
+    VarMDE(
+    ) [VarMDE]
+    StatementMDR(
+      StatementMDE(
+      ) [StatementMDE]
+      StatementDS(
+        DesignatorStatementP(
+          Designator(
+           x
+            DesignatorEndE(
+            ) [DesignatorEndE]
+          ) [Designator]
+          DesignatorStPEndAE(
+            Assignop(
+            ) [Assignop]
+            Expr(
+              Term(
+                FactorE(
+                  FactorNum(
+                   5
+                  ) [FactorNum]
+                ) [FactorE]
+                MulopFactorE(
+                ) [MulopFactorE]
+              ) [Term]
+              AddopTermE(
+              ) [AddopTermE]
+            ) [Expr]
+          ) [DesignatorStPEndAE]
+        ) [DesignatorStatementP]
+      ) [StatementDS]
+    ) [StatementMDR]
+  ) [MethodDecl]
+) [Program]
+INFO  09:50:02,965 - =====================================================================
+ERROR 09:50:02,981 - Vec definisana promenljiva: x na liniji 4
+INFO  09:50:02,982 - =====================================================================
+INFO  09:50:02,983 - Parsiranje NIJE uspesno zavrsseno

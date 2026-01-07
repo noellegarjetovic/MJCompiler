@@ -1,0 +1,110 @@
+INFO  23:30:34,071 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJProject\test\program.mj
+INFO  23:30:34,123 - #2 program
+INFO  23:30:34,123 - #26 test301
+INFO  23:30:34,123 - #3 const
+INFO  23:30:34,125 - #26 int
+INFO  23:30:34,125 - #26 nula
+INFO  23:30:34,127 - #14 =
+INFO  23:30:34,127 - #27 6
+INFO  23:30:34,127 - #17 ;
+INFO  23:30:34,128 - #26 int
+INFO  23:30:34,130 - #26 nina
+INFO  23:30:34,130 - #18 ,
+INFO  23:30:34,131 - #26 petar
+INFO  23:30:34,131 - #22 [
+INFO  23:30:34,131 - #23 ]
+INFO  23:30:34,131 - #18 ,
+INFO  23:30:34,132 - #26 janko
+INFO  23:30:34,132 - #17 ;
+INFO  23:30:34,132 - #26 char
+INFO  23:30:34,133 - #26 bosko
+INFO  23:30:34,133 - #17 ;
+INFO  23:30:34,133 - #24 {
+INFO  23:30:34,141 - #7 void
+INFO  23:30:34,141 - #26 main
+INFO  23:30:34,141 - #20 (
+INFO  23:30:34,141 - #21 )
+INFO  23:30:34,141 - #26 int
+INFO  23:30:34,143 - #26 a
+INFO  23:30:34,143 - #17 ;
+INFO  23:30:34,144 - #24 {
+INFO  23:30:34,145 - #25 }
+INFO  23:30:34,147 - #25 }
+INFO  23:30:34,150 - Program(
+  ProgramI(
+   test301
+  ) [ProgramI]
+  ConVarV(
+    ConVarV(
+      ConVarC(
+        ConVarE(
+        ) [ConVarE]
+        ConC(
+          Type(
+           int
+          ) [Type]
+         nula
+          NumCharBoolN(
+           6
+          ) [NumCharBoolN]
+          ConEndE(
+          ) [ConEndE]
+        ) [ConC]
+      ) [ConVarC]
+      Var(
+        Type(
+         int
+        ) [Type]
+        VarVG(
+         nina
+        ) [VarVG]
+        VarEndR(
+          VarEndR(
+            VarEndE(
+            ) [VarEndE]
+            VarAG(
+             petar
+            ) [VarAG]
+          ) [VarEndR]
+          VarVG(
+           janko
+          ) [VarVG]
+        ) [VarEndR]
+      ) [Var]
+    ) [ConVarV]
+    Var(
+      Type(
+       char
+      ) [Type]
+      VarVG(
+       bosko
+      ) [VarVG]
+      VarEndE(
+      ) [VarEndE]
+    ) [Var]
+  ) [ConVarV]
+  MethodDecl(
+    MethodSignature(
+     main
+    ) [MethodSignature]
+    VarMDR(
+      VarMDE(
+      ) [VarMDE]
+      VarL(
+        Type(
+         int
+        ) [Type]
+        VarVL(
+         a
+        ) [VarVL]
+        VarEndEL(
+        ) [VarEndEL]
+      ) [VarL]
+    ) [VarMDR]
+    StatementMDE(
+    ) [StatementMDE]
+  ) [MethodDecl]
+) [Program]
+INFO  23:30:34,151 - =====================================================================
+INFO  23:30:34,161 - =====================================================================
+INFO  23:30:34,162 - Parsiranje uspesno zavrseno

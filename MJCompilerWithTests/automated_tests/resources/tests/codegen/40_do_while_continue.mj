@@ -1,0 +1,12 @@
+program p
+int i;
+{
+    void main() {
+        i = 0;
+        do {
+            i = i + 1;
+            if (i == 2) {continue;}
+            print(i);
+        } while (i < 4);
+    }
+}

@@ -1,0 +1,768 @@
+enter 2 2
+load_0
+load_1
+putfield 1
+exit
+return
+enter 1 1
+const_1
+exit
+return
+exit
+return
+enter 1 1
+load_0
+dup
+getfield 0
+invokevirtual zapremina
+load_0
+getfield 1
+mul
+exit
+return
+exit
+return
+enter 2 2
+load_0
+load_1
+putfield 2
+exit
+return
+enter 1 1
+load_0
+getfield 2
+exit
+return
+exit
+return
+enter 1 1
+load_0
+getfield 2
+const_0
+bprint
+load_0
+dup
+getfield 0
+invokevirtual Q
+const_0
+print
+exit
+return
+enter 2 2
+load_0
+load_1
+putfield 3
+exit
+return
+enter 1 1
+load_0
+getfield 3
+load_0
+getfield 3
+mul
+load_0
+getfield 3
+mul
+exit
+return
+exit
+return
+enter 4 4
+load_0
+load_1
+putfield 3
+load_0
+load_2
+putfield 4
+load_0
+load_3
+putfield 5
+exit
+return
+enter 1 1
+load_0
+getfield 3
+load_0
+getfield 4
+mul
+load_0
+getfield 5
+mul
+exit
+return
+exit
+return
+enter 1 1
+enter 1 1
+enter 1 1
+const 79
+const_0
+bprint
+exit
+return
+enter 1 1
+load_0
+getfield 1
+exit
+return
+exit
+return
+enter 1 1
+const 45
+const_0
+bprint
+exit
+return
+enter 1 1
+load_0
+getfield 1
+exit
+return
+exit
+return
+enter 1 1
+load_0
+dup
+getfield 0
+invokevirtual ispisi
+exit
+return
+enter 0 6
+const 115
+putstatic 0
+const 101
+putstatic 1
+const 116
+putstatic 2
+const 84
+putstatic 3
+const 101
+putstatic 4
+const 122
+putstatic 5
+const 105
+putstatic 6
+const 110
+putstatic 7
+const 97
+putstatic 8
+const_m1
+putstatic 9
+const 82
+putstatic 10
+const 122
+putstatic 11
+const 97
+putstatic 12
+const 112
+putstatic 13
+const 114
+putstatic 14
+const 101
+putstatic 15
+const 109
+putstatic 16
+const 105
+putstatic 17
+const 110
+putstatic 18
+const 97
+putstatic 19
+const_m1
+putstatic 20
+const 92
+putstatic 21
+const 81
+putstatic 22
+const_m1
+putstatic 23
+const 100
+putstatic 24
+const 115
+putstatic 25
+const 101
+putstatic 26
+const 116
+putstatic 27
+const 86
+putstatic 28
+const 114
+putstatic 29
+const 115
+putstatic 30
+const 116
+putstatic 31
+const 97
+putstatic 32
+const_m1
+putstatic 33
+const 158
+putstatic 34
+const 103
+putstatic 35
+const 101
+putstatic 36
+const 116
+putstatic 37
+const 86
+putstatic 38
+const 114
+putstatic 39
+const 115
+putstatic 40
+const 116
+putstatic 41
+const 97
+putstatic 42
+const_m1
+putstatic 43
+const 168
+putstatic 44
+const 105
+putstatic 45
+const 115
+putstatic 46
+const 112
+putstatic 47
+const 105
+putstatic 48
+const 115
+putstatic 49
+const 105
+putstatic 50
+const_m1
+putstatic 51
+const 179
+putstatic 52
+const -2
+putstatic 53
+const 115
+putstatic 54
+const 101
+putstatic 55
+const 116
+putstatic 56
+const 84
+putstatic 57
+const 101
+putstatic 58
+const 122
+putstatic 59
+const 105
+putstatic 60
+const 110
+putstatic 61
+const 97
+putstatic 62
+const_m1
+putstatic 63
+const 82
+putstatic 64
+const 81
+putstatic 65
+const_m1
+putstatic 66
+const 100
+putstatic 67
+const 115
+putstatic 68
+const 101
+putstatic 69
+const 116
+putstatic 70
+const 86
+putstatic 71
+const 114
+putstatic 72
+const 115
+putstatic 73
+const 116
+putstatic 74
+const 97
+putstatic 75
+const_m1
+putstatic 76
+const 158
+putstatic 77
+const 103
+putstatic 78
+const 101
+putstatic 79
+const 116
+putstatic 80
+const 86
+putstatic 81
+const 114
+putstatic 82
+const 115
+putstatic 83
+const 116
+putstatic 84
+const 97
+putstatic 85
+const_m1
+putstatic 86
+const 168
+putstatic 87
+const 105
+putstatic 88
+const 115
+putstatic 89
+const 112
+putstatic 90
+const 105
+putstatic 91
+const 115
+putstatic 92
+const 105
+putstatic 93
+const_m1
+putstatic 94
+const 179
+putstatic 95
+const 115
+putstatic 96
+const 101
+putstatic 97
+const 116
+putstatic 98
+const 82
+putstatic 99
+const_m1
+putstatic 100
+const 206
+putstatic 101
+const 122
+putstatic 102
+const 97
+putstatic 103
+const 112
+putstatic 104
+const 114
+putstatic 105
+const 101
+putstatic 106
+const 109
+putstatic 107
+const 105
+putstatic 108
+const 110
+putstatic 109
+const 97
+putstatic 110
+const_m1
+putstatic 111
+const 216
+putstatic 112
+const -2
+putstatic 113
+const 115
+putstatic 114
+const 101
+putstatic 115
+const 116
+putstatic 116
+const 84
+putstatic 117
+const 101
+putstatic 118
+const 122
+putstatic 119
+const 105
+putstatic 120
+const 110
+putstatic 121
+const 97
+putstatic 122
+const_m1
+putstatic 123
+const 82
+putstatic 124
+const 81
+putstatic 125
+const_m1
+putstatic 126
+const 100
+putstatic 127
+const 115
+putstatic 128
+const 101
+putstatic 129
+const 116
+putstatic 130
+const 86
+putstatic 131
+const 114
+putstatic 132
+const 115
+putstatic 133
+const 116
+putstatic 134
+const 97
+putstatic 135
+const_m1
+putstatic 136
+const 158
+putstatic 137
+const 103
+putstatic 138
+const 101
+putstatic 139
+const 116
+putstatic 140
+const 86
+putstatic 141
+const 114
+putstatic 142
+const 115
+putstatic 143
+const 116
+putstatic 144
+const 97
+putstatic 145
+const_m1
+putstatic 146
+const 168
+putstatic 147
+const 105
+putstatic 148
+const 115
+putstatic 149
+const 112
+putstatic 150
+const 105
+putstatic 151
+const 115
+putstatic 152
+const 105
+putstatic 153
+const_m1
+putstatic 154
+const 179
+putstatic 155
+const 115
+putstatic 156
+const 101
+putstatic 157
+const 116
+putstatic 158
+const 65
+putstatic 159
+const 66
+putstatic 160
+const 67
+putstatic 161
+const_m1
+putstatic 162
+const 237
+putstatic 163
+const 122
+putstatic 164
+const 97
+putstatic 165
+const 112
+putstatic 166
+const 114
+putstatic 167
+const 101
+putstatic 168
+const 109
+putstatic 169
+const 105
+putstatic 170
+const 110
+putstatic 171
+const 97
+putstatic 172
+const_m1
+putstatic 173
+const 257
+putstatic 174
+const -2
+putstatic 175
+const 100
+putstatic 176
+const 105
+putstatic 177
+const 115
+putstatic 178
+const 112
+putstatic 179
+const 108
+putstatic 180
+const 97
+putstatic 181
+const 121
+putstatic 182
+const_m1
+putstatic 183
+const 278
+putstatic 184
+const 104
+putstatic 185
+const 101
+putstatic 186
+const 105
+putstatic 187
+const 103
+putstatic 188
+const 104
+putstatic 189
+const 116
+putstatic 190
+const_m1
+putstatic 191
+const 281
+putstatic 192
+const -2
+putstatic 193
+const 100
+putstatic 194
+const 105
+putstatic 195
+const 115
+putstatic 196
+const 112
+putstatic 197
+const 108
+putstatic 198
+const 97
+putstatic 199
+const 121
+putstatic 200
+const_m1
+putstatic 201
+const 284
+putstatic 202
+const 104
+putstatic 203
+const 101
+putstatic 204
+const 105
+putstatic 205
+const 103
+putstatic 206
+const 104
+putstatic 207
+const 116
+putstatic 208
+const_m1
+putstatic 209
+const 296
+putstatic 210
+const -2
+putstatic 211
+const 100
+putstatic 212
+const 105
+putstatic 213
+const 115
+putstatic 214
+const 112
+putstatic 215
+const 108
+putstatic 216
+const 97
+putstatic 217
+const 121
+putstatic 218
+const_m1
+putstatic 219
+const 307
+putstatic 220
+const 104
+putstatic 221
+const 101
+putstatic 222
+const 105
+putstatic 223
+const 103
+putstatic 224
+const 104
+putstatic 225
+const 116
+putstatic 226
+const_m1
+putstatic 227
+const 319
+putstatic 228
+const -2
+putstatic 229
+const_4
+newarray 1
+store_2
+new 16
+dup
+const 54
+putfield 0
+store_0
+load_0
+dup
+const_2
+dup_x1
+pop
+getfield 0
+invokevirtual setR
+load_0
+dup
+const 115
+dup_x1
+pop
+getfield 0
+invokevirtual setVrsta
+load_2
+const_0
+load_0
+astore
+new 24
+dup
+const 114
+putfield 0
+store_1
+load_1
+dup
+const_2
+dup_x1
+pop
+const_2
+dup_x1
+pop
+const_2
+dup_x1
+pop
+getfield 0
+invokevirtual setABC
+load_1
+dup
+const 107
+dup_x1
+pop
+getfield 0
+invokevirtual setVrsta
+load_2
+const_1
+load_1
+astore
+new 16
+dup
+const 54
+putfield 0
+store_0
+load_0
+dup
+const_3
+dup_x1
+pop
+getfield 0
+invokevirtual setR
+load_0
+dup
+const 115
+dup_x1
+pop
+getfield 0
+invokevirtual setVrsta
+load_2
+const_2
+load_0
+astore
+new 24
+dup
+const 114
+putfield 0
+store_1
+load_1
+dup
+const_1
+dup_x1
+pop
+const_2
+dup_x1
+pop
+const_3
+dup_x1
+pop
+getfield 0
+invokevirtual setABC
+load_1
+dup
+const 107
+dup_x1
+pop
+getfield 0
+invokevirtual setVrsta
+load_2
+const_3
+load_1
+astore
+const_2
+store 4
+const_0
+store_3
+load_2
+load_3
+aload
+dup
+load 4
+dup_x1
+pop
+getfield 0
+invokevirtual setTezina
+load_3
+const_3
+jge 6 
+jmp 6 
+jmp 10
+load_3
+const_1
+add
+store_3
+jmp -67
+const_0
+store_3
+load_2
+load_3
+aload
+call -2270
+load_3
+const_3
+jge 6 
+jmp 6 
+jmp 10
+load_3
+const_1
+add
+store_3
+jmp -21
+new 8
+dup
+const 194
+putfield 0
+store 5
+load 5
+dup
+getfield 0
+invokevirtual height
+const_0
+print
+load 5
+dup
+getfield 0
+invokevirtual display
+new 8
+dup
+const 212
+putfield 0
+store 5
+load 5
+dup
+getfield 0
+invokevirtual height
+const_0
+print
+load 5
+dup
+getfield 0
+invokevirtual display
+exit
+return

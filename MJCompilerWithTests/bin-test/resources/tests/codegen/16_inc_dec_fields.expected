@@ -1,0 +1,32 @@
+enter 0 2
+const -2
+putstatic 0
+new 8
+dup
+const_0
+putfield 0
+ store_0
+ load_0
+ const_5
+ putfield 1
+ load_0
+ dup
+ getfield 1
+ const_1
+ add
+ putfield 1
+ load_0
+ getfield 1
+ const_0
+ print
+ load_0
+ getfield 1
+ const_1
+ sub
+ putfield 1
+ load_0
+ getfield 1
+ const_0
+ print
+ exit
+ return

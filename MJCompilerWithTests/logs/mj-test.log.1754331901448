@@ -1,0 +1,54 @@
+INFO  20:24:47,951 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJProject\test\program.mj
+INFO  20:24:47,974 - #2 program
+INFO  20:24:47,975 - #26 test301
+INFO  20:24:47,975 - #3 const
+INFO  20:24:47,975 - #26 test301
+INFO  20:24:47,975 - #26 nula
+INFO  20:24:47,977 - #14 =
+INFO  20:24:47,977 - #27 0
+INFO  20:24:47,977 - #17 ;
+INFO  20:24:47,977 - #24 {
+INFO  20:24:47,978 - #7 void
+INFO  20:24:47,978 - #26 main
+INFO  20:24:47,978 - #20 (
+INFO  20:24:47,978 - #21 )
+INFO  20:24:47,978 - #24 {
+INFO  20:24:47,979 - #25 }
+INFO  20:24:47,979 - #25 }
+INFO  20:24:47,980 - Program(
+  ProgramI(
+   test301
+  ) [ProgramI]
+  ConVarC(
+    ConVarE(
+    ) [ConVarE]
+    ConC(
+      Type(
+       test301
+      ) [Type]
+     nula
+      NumCharBoolN(
+       0
+      ) [NumCharBoolN]
+      ConEndE(
+      ) [ConEndE]
+    ) [ConC]
+  ) [ConVarC]
+  MethodDeclPR(
+    MethodDeclE(
+    ) [MethodDeclE]
+    MethodDecl(
+      MethodSignature(
+       main
+      ) [MethodSignature]
+      VarMDE(
+      ) [VarMDE]
+      StatementMDE(
+      ) [StatementMDE]
+    ) [MethodDecl]
+  ) [MethodDeclPR]
+) [Program]
+INFO  20:24:47,986 - =====================================================================
+ERROR 20:24:47,991 - Neadekvatan tip podatka: test301 na liniji 5
+INFO  20:24:47,991 - =====================================================================
+INFO  20:24:47,991 - Parsiranje NIJE uspesno zavrsseno

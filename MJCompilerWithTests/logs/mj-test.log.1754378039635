@@ -1,0 +1,157 @@
+INFO  09:13:40,041 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJProject\test\program.mj
+INFO  09:13:40,095 - #2 program
+INFO  09:13:40,095 - #26 Test1
+INFO  09:13:40,095 - #3 const
+INFO  09:13:40,098 - #26 int
+INFO  09:13:40,098 - #26 x
+INFO  09:13:40,099 - #14 =
+INFO  09:13:40,100 - #27 5
+INFO  09:13:40,100 - #17 ;
+INFO  09:13:40,102 - #3 const
+INFO  09:13:40,103 - #26 int
+INFO  09:13:40,104 - #26 x
+INFO  09:13:40,104 - #14 =
+INFO  09:13:40,104 - #27 10
+INFO  09:13:40,104 - #17 ;
+INFO  09:13:40,104 - #26 int
+INFO  09:13:40,104 - #26 a
+INFO  09:13:40,104 - #18 ,
+INFO  09:13:40,105 - #26 b
+INFO  09:13:40,106 - #17 ;
+INFO  09:13:40,106 - #26 char
+INFO  09:13:40,108 - #26 c
+INFO  09:13:40,117 - #17 ;
+INFO  09:13:40,117 - #26 bool
+INFO  09:13:40,117 - #26 d
+INFO  09:13:40,117 - #17 ;
+INFO  09:13:40,117 - #24 {
+INFO  09:13:40,118 - #7 void
+INFO  09:13:40,118 - #26 main
+INFO  09:13:40,118 - #20 (
+INFO  09:13:40,118 - #21 )
+INFO  09:13:40,118 - #26 int
+INFO  09:13:40,120 - #26 e
+INFO  09:13:40,120 - #17 ;
+INFO  09:13:40,122 - #26 int
+INFO  09:13:40,123 - #26 arr
+INFO  09:13:40,123 - #22 [
+INFO  09:13:40,123 - #23 ]
+INFO  09:13:40,123 - #17 ;
+INFO  09:13:40,124 - #24 {
+INFO  09:13:40,124 - #25 }
+INFO  09:13:40,125 - #25 }
+INFO  09:13:40,130 - Program(
+  ProgramI(
+   Test1
+  ) [ProgramI]
+  ConVarV(
+    ConVarV(
+      ConVarV(
+        ConVarC(
+          ConVarC(
+            ConVarE(
+            ) [ConVarE]
+            ConC(
+              ConCC(
+                Type(
+                 int
+                ) [Type]
+               x
+                NumCharBoolN(
+                 5
+                ) [NumCharBoolN]
+              ) [ConCC]
+              ConEndE(
+              ) [ConEndE]
+            ) [ConC]
+          ) [ConVarC]
+          ConC(
+            ConCC(
+              Type(
+               int
+              ) [Type]
+             x
+              NumCharBoolN(
+               10
+              ) [NumCharBoolN]
+            ) [ConCC]
+            ConEndE(
+            ) [ConEndE]
+          ) [ConC]
+        ) [ConVarC]
+        Var(
+          Type(
+           int
+          ) [Type]
+          VarVG(
+           a
+          ) [VarVG]
+          VarEndR(
+            VarEndE(
+            ) [VarEndE]
+            VarVG(
+             b
+            ) [VarVG]
+          ) [VarEndR]
+        ) [Var]
+      ) [ConVarV]
+      Var(
+        Type(
+         char
+        ) [Type]
+        VarVG(
+         c
+        ) [VarVG]
+        VarEndE(
+        ) [VarEndE]
+      ) [Var]
+    ) [ConVarV]
+    Var(
+      Type(
+       bool
+      ) [Type]
+      VarVG(
+       d
+      ) [VarVG]
+      VarEndE(
+      ) [VarEndE]
+    ) [Var]
+  ) [ConVarV]
+  MethodDecl(
+    MethodSignature(
+     main
+    ) [MethodSignature]
+    VarMDR(
+      VarMDR(
+        VarMDE(
+        ) [VarMDE]
+        VarL(
+          Type(
+           int
+          ) [Type]
+          VarVL(
+           e
+          ) [VarVL]
+          VarEndEL(
+          ) [VarEndEL]
+        ) [VarL]
+      ) [VarMDR]
+      VarL(
+        Type(
+         int
+        ) [Type]
+        VarAL(
+         arr
+        ) [VarAL]
+        VarEndEL(
+        ) [VarEndEL]
+      ) [VarL]
+    ) [VarMDR]
+    StatementMDE(
+    ) [StatementMDE]
+  ) [MethodDecl]
+) [Program]
+INFO  09:13:40,130 - =====================================================================
+ERROR 09:13:40,141 - Vec definisana konstanta: x na liniji 3
+INFO  09:13:40,142 - =====================================================================
+INFO  09:13:40,144 - Parsiranje NIJE uspesno zavrsseno

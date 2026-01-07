@@ -1,0 +1,59 @@
+INFO  10:29:05,073 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJCompilerC\test\program.mj
+INFO  10:29:05,148 - #2 program
+INFO  10:29:05,149 - #45 p
+INFO  10:29:05,149 - #24 {
+INFO  10:29:05,150 - #7 void
+INFO  10:29:05,151 - #45 main
+INFO  10:29:05,152 - #20 (
+INFO  10:29:05,152 - #21 )
+INFO  10:29:05,152 - #24 {
+INFO  10:29:05,154 - #29 return
+INFO  10:29:05,155 - #46 5
+INFO  10:29:05,155 - #17 ;
+INFO  10:29:05,156 - #25 }
+INFO  10:29:05,156 - #25 }
+INFO  10:29:05,159 - Program(
+  ProgramName(
+   p
+  ) [ProgramName]
+  ConVarE(
+  ) [ConVarE]
+  MethodDeclR(
+    MethodDeclE(
+    ) [MethodDeclE]
+    MethodDecl(
+      MethodSignature(
+        MethodSignatureV(
+         main
+        ) [MethodSignatureV]
+        FormParsMSE(
+        ) [FormParsMSE]
+      ) [MethodSignature]
+      VarMDE(
+      ) [VarMDE]
+      StatementMDR(
+        StatementMDE(
+        ) [StatementMDE]
+        StatementReturnExpr(
+          Expr1(
+            AddopTermT(
+              Term(
+                MulopFactorF(
+                  FactorE(
+                    FactorNum(
+                     5
+                    ) [FactorNum]
+                  ) [FactorE]
+                ) [MulopFactorF]
+              ) [Term]
+            ) [AddopTermT]
+          ) [Expr1]
+        ) [StatementReturnExpr]
+      ) [StatementMDR]
+    ) [MethodDecl]
+  ) [MethodDeclR]
+) [Program]
+INFO  10:29:05,160 - =====================================================================
+ERROR 10:29:05,168 - Return vraca ispravan tip vrednosti u metodi koja je void main na liniji 5
+INFO  10:29:05,168 - =====================================================================
+INFO  10:29:05,169 - Generisanje NIJE uspesno zavrseno

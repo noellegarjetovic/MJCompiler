@@ -1,0 +1,13 @@
+program p
+{
+    int f(int x) {
+        return x + 1;
+    }
+
+    void main() int a[],r;{
+
+        a = new int[0];
+        r = f map a;
+        print(r);
+    }
+}

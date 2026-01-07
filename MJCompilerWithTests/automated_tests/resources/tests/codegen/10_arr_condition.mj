@@ -1,0 +1,16 @@
+program p {
+    int firstOrZero(int a[]) {
+        if (a[0] > 0)
+            return a[0];
+        else
+            return 0;
+    }
+
+    void main() int arr[], r;{
+        arr = new int[1];
+        arr[0] = 5;
+
+        r = firstOrZero(arr);
+        print(r);
+    }
+}

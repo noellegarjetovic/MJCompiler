@@ -1,0 +1,258 @@
+INFO  21:06:27,067 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJCompilerWithTest\MJCompilerWithTests\test\program.mj
+INFO  21:06:27,169 - #2 program
+INFO  21:06:27,170 - #45 p
+INFO  21:06:27,170 - #42 class
+INFO  21:06:27,171 - #45 A
+INFO  21:06:27,171 - #24 {
+INFO  21:06:27,175 - #24 {
+INFO  21:06:27,176 - #45 int
+INFO  21:06:27,178 - #45 get
+INFO  21:06:27,179 - #20 (
+INFO  21:06:27,179 - #21 )
+INFO  21:06:27,181 - #24 {
+INFO  21:06:27,182 - #29 return
+INFO  21:06:27,183 - #46 1
+INFO  21:06:27,183 - #17 ;
+INFO  21:06:27,185 - #25 }
+INFO  21:06:27,185 - #25 }
+INFO  21:06:27,187 - #25 }
+INFO  21:06:27,187 - #42 class
+INFO  21:06:27,189 - #45 B
+INFO  21:06:27,189 - #43 extends
+INFO  21:06:27,189 - #45 A
+INFO  21:06:27,189 - #24 {
+INFO  21:06:27,189 - #24 {
+INFO  21:06:27,189 - #45 int
+INFO  21:06:27,190 - #45 get
+INFO  21:06:27,190 - #20 (
+INFO  21:06:27,190 - #21 )
+INFO  21:06:27,190 - #24 {
+INFO  21:06:27,190 - #29 return
+INFO  21:06:27,190 - #46 2
+INFO  21:06:27,190 - #17 ;
+INFO  21:06:27,190 - #25 }
+INFO  21:06:27,190 - #25 }
+INFO  21:06:27,190 - #25 }
+INFO  21:06:27,190 - #24 {
+INFO  21:06:27,190 - #7 void
+INFO  21:06:27,190 - #45 main
+INFO  21:06:27,190 - #20 (
+INFO  21:06:27,192 - #21 )
+INFO  21:06:27,192 - #45 A
+INFO  21:06:27,192 - #45 a
+INFO  21:06:27,192 - #17 ;
+INFO  21:06:27,193 - #24 {
+INFO  21:06:27,194 - #45 a
+INFO  21:06:27,195 - #14 =
+INFO  21:06:27,195 - #4 new
+INFO  21:06:27,196 - #45 B
+INFO  21:06:27,196 - #20 (
+INFO  21:06:27,196 - #21 )
+INFO  21:06:27,196 - #17 ;
+INFO  21:06:27,198 - #5 print
+INFO  21:06:27,198 - #20 (
+INFO  21:06:27,198 - #45 a
+INFO  21:06:27,198 - #19 .
+INFO  21:06:27,198 - #45 get
+INFO  21:06:27,198 - #20 (
+INFO  21:06:27,199 - #21 )
+INFO  21:06:27,200 - #21 )
+INFO  21:06:27,200 - #17 ;
+INFO  21:06:27,200 - #25 }
+INFO  21:06:27,200 - #25 }
+INFO  21:06:27,202 - Program(
+  ProgramName(
+   p
+  ) [ProgramName]
+  ConVarClass(
+    ConVarClass(
+      ConVarE(
+      ) [ConVarE]
+      ClassDeclM(
+        ClassName(
+         A
+          ExtendsE(
+          ) [ExtendsE]
+        ) [ClassName]
+        VarMDE(
+        ) [VarMDE]
+        Openbrace(
+        ) [Openbrace]
+        MethodDeclR(
+          MethodDeclE(
+          ) [MethodDeclE]
+          MethodDecl(
+            MethodSignature(
+              MethodSignatureT(
+                Type(
+                 int
+                ) [Type]
+               get
+              ) [MethodSignatureT]
+              FormParsMSE(
+              ) [FormParsMSE]
+            ) [MethodSignature]
+            VarMDE(
+            ) [VarMDE]
+            StatementMDR(
+              StatementMDE(
+              ) [StatementMDE]
+              StatementReturnExpr(
+                Expr1(
+                  AddopTermT(
+                    Term(
+                      MulopFactorF(
+                        FactorE(
+                          FactorNum(
+                           1
+                          ) [FactorNum]
+                        ) [FactorE]
+                      ) [MulopFactorF]
+                    ) [Term]
+                  ) [AddopTermT]
+                ) [Expr1]
+              ) [StatementReturnExpr]
+            ) [StatementMDR]
+          ) [MethodDecl]
+        ) [MethodDeclR]
+      ) [ClassDeclM]
+    ) [ConVarClass]
+    ClassDeclM(
+      ClassName(
+       B
+        ExtendsT(
+          Type(
+           A
+          ) [Type]
+        ) [ExtendsT]
+      ) [ClassName]
+      VarMDE(
+      ) [VarMDE]
+      Openbrace(
+      ) [Openbrace]
+      MethodDeclR(
+        MethodDeclE(
+        ) [MethodDeclE]
+        MethodDecl(
+          MethodSignature(
+            MethodSignatureT(
+              Type(
+               int
+              ) [Type]
+             get
+            ) [MethodSignatureT]
+            FormParsMSE(
+            ) [FormParsMSE]
+          ) [MethodSignature]
+          VarMDE(
+          ) [VarMDE]
+          StatementMDR(
+            StatementMDE(
+            ) [StatementMDE]
+            StatementReturnExpr(
+              Expr1(
+                AddopTermT(
+                  Term(
+                    MulopFactorF(
+                      FactorE(
+                        FactorNum(
+                         2
+                        ) [FactorNum]
+                      ) [FactorE]
+                    ) [MulopFactorF]
+                  ) [Term]
+                ) [AddopTermT]
+              ) [Expr1]
+            ) [StatementReturnExpr]
+          ) [StatementMDR]
+        ) [MethodDecl]
+      ) [MethodDeclR]
+    ) [ClassDeclM]
+  ) [ConVarClass]
+  MethodDeclR(
+    MethodDeclE(
+    ) [MethodDeclE]
+    MethodDecl(
+      MethodSignature(
+        MethodSignatureV(
+         main
+        ) [MethodSignatureV]
+        FormParsMSE(
+        ) [FormParsMSE]
+      ) [MethodSignature]
+      VarMDR(
+        VarMDE(
+        ) [VarMDE]
+        VarL(
+          Type(
+           A
+          ) [Type]
+          VarVL(
+           a
+          ) [VarVL]
+          VarEndEL(
+          ) [VarEndEL]
+        ) [VarL]
+      ) [VarMDR]
+      StatementMDR(
+        StatementMDR(
+          StatementMDE(
+          ) [StatementMDE]
+          StatementDS(
+            DesignatorStAAE(
+              DesignatorV(
+               a
+              ) [DesignatorV]
+              Assignop(
+              ) [Assignop]
+              DesignatorStA(
+                Expr1(
+                  AddopTermT(
+                    Term(
+                      MulopFactorF(
+                        FactorE(
+                          FactorNewObject(
+                            Type(
+                             B
+                            ) [Type]
+                            ActParsDSE(
+                            ) [ActParsDSE]
+                          ) [FactorNewObject]
+                        ) [FactorE]
+                      ) [MulopFactorF]
+                    ) [Term]
+                  ) [AddopTermT]
+                ) [Expr1]
+              ) [DesignatorStA]
+            ) [DesignatorStAAE]
+          ) [StatementDS]
+        ) [StatementMDR]
+        StatementPrint1(
+          Expr1(
+            AddopTermT(
+              Term(
+                MulopFactorF(
+                  FactorE(
+                    FactorMeth(
+                      FunctionName(
+                        DesignatorDot(
+                          DesignatorV(
+                           a
+                          ) [DesignatorV]
+                         get
+                        ) [DesignatorDot]
+                      ) [FunctionName]
+                      ActParsDSE(
+                      ) [ActParsDSE]
+                    ) [FactorMeth]
+                  ) [FactorE]
+                ) [MulopFactorF]
+              ) [Term]
+            ) [AddopTermT]
+          ) [Expr1]
+        ) [StatementPrint1]
+      ) [StatementMDR]
+    ) [MethodDecl]
+  ) [MethodDeclR]
+) [Program]
+INFO  21:06:27,203 - =====================================================================

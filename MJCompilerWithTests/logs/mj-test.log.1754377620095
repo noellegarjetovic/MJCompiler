@@ -1,0 +1,170 @@
+INFO  09:06:47,720 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJProject\test\program.mj
+INFO  09:06:47,776 - #2 program
+INFO  09:06:47,776 - #26 test301
+INFO  09:06:47,776 - #3 const
+INFO  09:06:47,778 - #26 int
+INFO  09:06:47,778 - #26 nula
+INFO  09:06:47,779 - #14 =
+INFO  09:06:47,779 - #29 j
+INFO  09:06:47,780 - #18 ,
+INFO  09:06:47,783 - #26 k
+INFO  09:06:47,783 - #14 =
+INFO  09:06:47,783 - #29 j
+INFO  09:06:47,783 - #18 ,
+INFO  09:06:47,784 - #26 m
+INFO  09:06:47,784 - #14 =
+INFO  09:06:47,784 - #27 7
+INFO  09:06:47,784 - #17 ;
+INFO  09:06:47,784 - #26 int
+INFO  09:06:47,786 - #26 nina
+INFO  09:06:47,786 - #18 ,
+INFO  09:06:47,787 - #26 petar
+INFO  09:06:47,788 - #22 [
+INFO  09:06:47,800 - #23 ]
+INFO  09:06:47,800 - #18 ,
+INFO  09:06:47,800 - #26 janko
+INFO  09:06:47,800 - #17 ;
+INFO  09:06:47,801 - #26 bool
+INFO  09:06:47,802 - #26 jed
+INFO  09:06:47,803 - #17 ;
+INFO  09:06:47,803 - #26 char
+INFO  09:06:47,803 - #26 bosko
+INFO  09:06:47,803 - #17 ;
+INFO  09:06:47,803 - #3 const
+INFO  09:06:47,803 - #26 bool
+INFO  09:06:47,803 - #26 b
+INFO  09:06:47,803 - #14 =
+INFO  09:06:47,803 - #28 1
+INFO  09:06:47,804 - #17 ;
+INFO  09:06:47,804 - #24 {
+INFO  09:06:47,804 - #7 void
+INFO  09:06:47,804 - #26 main
+INFO  09:06:47,805 - #20 (
+INFO  09:06:47,805 - #21 )
+INFO  09:06:47,805 - #26 int
+INFO  09:06:47,808 - #26 a
+INFO  09:06:47,808 - #17 ;
+INFO  09:06:47,809 - #24 {
+INFO  09:06:47,811 - #25 }
+INFO  09:06:47,812 - #25 }
+INFO  09:06:47,816 - Program(
+  ProgramI(
+   test301
+  ) [ProgramI]
+  ConVarC(
+    ConVarV(
+      ConVarV(
+        ConVarV(
+          ConVarC(
+            ConVarE(
+            ) [ConVarE]
+            ConC(
+              ConCC(
+                Type(
+                 int
+                ) [Type]
+               nula
+                NumCharBoolC(
+                 j
+                ) [NumCharBoolC]
+              ) [ConCC]
+              ConEndR(
+                ConEndR(
+                  ConEndE(
+                  ) [ConEndE]
+                 k
+                  NumCharBoolC(
+                   j
+                  ) [NumCharBoolC]
+                ) [ConEndR]
+               m
+                NumCharBoolN(
+                 7
+                ) [NumCharBoolN]
+              ) [ConEndR]
+            ) [ConC]
+          ) [ConVarC]
+          Var(
+            Type(
+             int
+            ) [Type]
+            VarVG(
+             nina
+            ) [VarVG]
+            VarEndR(
+              VarEndR(
+                VarEndE(
+                ) [VarEndE]
+                VarAG(
+                 petar
+                ) [VarAG]
+              ) [VarEndR]
+              VarVG(
+               janko
+              ) [VarVG]
+            ) [VarEndR]
+          ) [Var]
+        ) [ConVarV]
+        Var(
+          Type(
+           bool
+          ) [Type]
+          VarVG(
+           jed
+          ) [VarVG]
+          VarEndE(
+          ) [VarEndE]
+        ) [Var]
+      ) [ConVarV]
+      Var(
+        Type(
+         char
+        ) [Type]
+        VarVG(
+         bosko
+        ) [VarVG]
+        VarEndE(
+        ) [VarEndE]
+      ) [Var]
+    ) [ConVarV]
+    ConC(
+      ConCC(
+        Type(
+         bool
+        ) [Type]
+       b
+        NumCharBoolB(
+         1
+        ) [NumCharBoolB]
+      ) [ConCC]
+      ConEndE(
+      ) [ConEndE]
+    ) [ConC]
+  ) [ConVarC]
+  MethodDecl(
+    MethodSignature(
+     main
+    ) [MethodSignature]
+    VarMDR(
+      VarMDE(
+      ) [VarMDE]
+      VarL(
+        Type(
+         int
+        ) [Type]
+        VarVL(
+         a
+        ) [VarVL]
+        VarEndEL(
+        ) [VarEndEL]
+      ) [VarL]
+    ) [VarMDR]
+    StatementMDE(
+    ) [StatementMDE]
+  ) [MethodDecl]
+) [Program]
+INFO  09:06:47,817 - =====================================================================
+ERROR 09:06:47,828 - Neadekvatna dodela konstanti: nula na liniji 5
+ERROR 09:06:47,828 - Neadekvatna dodela konstanti: k na liniji 17
+INFO  09:06:47,828 - =====================================================================
+INFO  09:06:47,831 - Parsiranje NIJE uspesno zavrsseno

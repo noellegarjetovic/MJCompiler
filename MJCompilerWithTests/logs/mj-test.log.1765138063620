@@ -1,0 +1,92 @@
+INFO  21:07:11,065 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJCompilerC\test\program.mj
+INFO  21:07:11,107 - #2 program
+INFO  21:07:11,107 - #45 p
+INFO  21:07:11,107 - #44 interface
+INFO  21:07:11,109 - #45 I
+INFO  21:07:11,109 - #24 {
+INFO  21:07:11,110 - #7 void
+INFO  21:07:11,110 - #45 method
+INFO  21:07:11,110 - #20 (
+INFO  21:07:11,110 - #21 )
+INFO  21:07:11,112 - #24 {
+INFO  21:07:11,113 - #25 }
+INFO  21:07:11,113 - #45 int
+INFO  21:07:11,114 - #45 h
+INFO  21:07:11,114 - #20 (
+INFO  21:07:11,116 - #21 )
+INFO  21:07:11,116 - #17 ;
+INFO  21:07:11,116 - #25 }
+INFO  21:07:11,116 - #24 {
+INFO  21:07:11,117 - #7 void
+INFO  21:07:11,117 - #45 main
+INFO  21:07:11,117 - #20 (
+INFO  21:07:11,124 - #21 )
+INFO  21:07:11,124 - #24 {
+INFO  21:07:11,125 - #25 }
+INFO  21:07:11,125 - #25 }
+INFO  21:07:11,126 - Program(
+  ProgramName(
+   p
+  ) [ProgramName]
+  ConVarI(
+    ConVarE(
+    ) [ConVarE]
+    InterfaceDecl(
+      InterfaceName(
+       I
+      ) [InterfaceName]
+      MethodInterfaceSign(
+        MethodInterfaceDecl(
+          MethodInterfaceE(
+          ) [MethodInterfaceE]
+          MethodDecl(
+            MethodSignature(
+              MethodSignatureV(
+               method
+              ) [MethodSignatureV]
+              FormParsMSE(
+              ) [FormParsMSE]
+            ) [MethodSignature]
+            VarMDE(
+            ) [VarMDE]
+            StatementMDE(
+            ) [StatementMDE]
+          ) [MethodDecl]
+        ) [MethodInterfaceDecl]
+        MethodSignature(
+          MethodSignatureT(
+            Type(
+             int
+            ) [Type]
+           h
+          ) [MethodSignatureT]
+          FormParsMSE(
+          ) [FormParsMSE]
+        ) [MethodSignature]
+        CloseScope(
+        ) [CloseScope]
+      ) [MethodInterfaceSign]
+    ) [InterfaceDecl]
+  ) [ConVarI]
+  MethodDeclR(
+    MethodDeclE(
+    ) [MethodDeclE]
+    MethodDecl(
+      MethodSignature(
+        MethodSignatureV(
+         main
+        ) [MethodSignatureV]
+        FormParsMSE(
+        ) [FormParsMSE]
+      ) [MethodSignature]
+      VarMDE(
+      ) [VarMDE]
+      StatementMDE(
+      ) [StatementMDE]
+    ) [MethodDecl]
+  ) [MethodDeclR]
+) [Program]
+INFO  21:07:11,127 - =====================================================================
+ERROR 21:07:11,133 - Neadekvatna main metoda na liniji 1
+INFO  21:07:11,133 - =====================================================================
+INFO  21:07:11,133 - Generisanje NIJE uspesno zavrseno

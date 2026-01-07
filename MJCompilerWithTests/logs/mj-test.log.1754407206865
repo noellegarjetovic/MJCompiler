@@ -1,0 +1,152 @@
+INFO  17:19:30,951 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJProject\test\program.mj
+INFO  17:19:30,974 - #2 program
+INFO  17:19:30,974 - #26 test
+INFO  17:19:30,974 - #3 const
+INFO  17:19:30,975 - #26 int
+INFO  17:19:30,975 - #26 k
+INFO  17:19:30,975 - #14 =
+INFO  17:19:30,975 - #27 5
+INFO  17:19:30,975 - #17 ;
+INFO  17:19:30,976 - #26 int
+INFO  17:19:30,977 - #26 x
+INFO  17:19:30,977 - #18 ,
+INFO  17:19:30,978 - #26 y
+INFO  17:19:30,978 - #17 ;
+INFO  17:19:30,978 - #26 int
+INFO  17:19:30,979 - #27 123
+ERROR 17:19:30,979 - 
+Sintaksna greska na liniji 4
+INFO  17:19:30,979 - #18 ,
+INFO  17:19:30,979 - #26 n
+INFO  17:19:30,979 - #17 ;
+INFO  17:19:30,979 - #24 {
+ERROR 17:19:30,981 - Oporavak od greske u globalnoj promenljivoj. Linija 8
+INFO  17:19:30,981 - #7 void
+INFO  17:19:30,981 - #26 main
+INFO  17:19:30,981 - #20 (
+INFO  17:19:30,981 - #21 )
+INFO  17:19:30,981 - #26 int
+INFO  17:19:30,982 - #26 c
+INFO  17:19:30,982 - #22 [
+INFO  17:19:30,982 - #23 ]
+INFO  17:19:30,983 - #17 ;
+INFO  17:19:30,983 - #26 int
+INFO  17:19:30,984 - #26 k
+INFO  17:19:30,984 - #17 ;
+INFO  17:19:30,984 - #24 {
+INFO  17:19:30,984 - #5 print
+INFO  17:19:30,984 - #20 (
+INFO  17:19:30,984 - #10 -
+INFO  17:19:30,984 - #29 a
+INFO  17:19:30,984 - #21 )
+INFO  17:19:30,986 - #17 ;
+INFO  17:19:30,986 - #25 }
+INFO  17:19:30,986 - #25 }
+INFO  17:19:30,988 - Program(
+  ProgramI(
+   test
+  ) [ProgramI]
+  ConVarV(
+    ConVarV(
+      ConVarC(
+        ConVarE(
+        ) [ConVarE]
+        ConC(
+          ConCC(
+            Type(
+             int
+            ) [Type]
+           k
+            NumCharBoolN(
+             5
+            ) [NumCharBoolN]
+          ) [ConCC]
+          ConEndE(
+          ) [ConEndE]
+        ) [ConC]
+      ) [ConVarC]
+      Var(
+        VarG1V(
+          Type(
+           int
+          ) [Type]
+         x
+        ) [VarG1V]
+        VarEndR(
+          VarEndE(
+          ) [VarEndE]
+          VarVG(
+           y
+          ) [VarVG]
+        ) [VarEndR]
+      ) [Var]
+    ) [ConVarV]
+    Var(
+      VarErrG1(
+      ) [VarErrG1]
+      VarEndR(
+        VarEndE(
+        ) [VarEndE]
+        VarVG(
+         n
+        ) [VarVG]
+      ) [VarEndR]
+    ) [Var]
+  ) [ConVarV]
+  MethodDecl(
+    MethodSignature(
+     main
+    ) [MethodSignature]
+    VarMDR(
+      VarMDR(
+        VarMDE(
+        ) [VarMDE]
+        VarL(
+          Type(
+           int
+          ) [Type]
+          VarAL(
+           c
+          ) [VarAL]
+          VarEndEL(
+          ) [VarEndEL]
+        ) [VarL]
+      ) [VarMDR]
+      VarL(
+        Type(
+         int
+        ) [Type]
+        VarVL(
+         k
+        ) [VarVL]
+        VarEndEL(
+        ) [VarEndEL]
+      ) [VarL]
+    ) [VarMDR]
+    StatementMDR(
+      StatementMDE(
+      ) [StatementMDE]
+      StatementPrint(
+        Expr(
+          Term(
+            FactorM(
+              FactorChar(
+               a
+              ) [FactorChar]
+            ) [FactorM]
+            MulopFactorE(
+            ) [MulopFactorE]
+          ) [Term]
+          AddopTermE(
+          ) [AddopTermE]
+        ) [Expr]
+        NumSPE(
+        ) [NumSPE]
+      ) [StatementPrint]
+    ) [StatementMDR]
+  ) [MethodDecl]
+) [Program]
+INFO  17:19:30,989 - =====================================================================
+ERROR 17:19:30,993 - Factor nije tipa int vec: rs.etf.pp1.symboltable.concepts.Struct@4df828d7 na liniji 7
+INFO  17:19:30,993 - =====================================================================
+INFO  17:19:30,994 - Parsiranje NIJE uspesno zavrsseno

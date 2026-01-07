@@ -1,0 +1,51 @@
+enter 0 3
+const 10
+store_0
+const_5
+load_0
+add
+store_1
+load_1
+const_0
+print
+load_1
+const_5
+ sub
+ store_2
+ load_2
+ const_0
+ print
+ load_0
+ const_2
+ mul
+ store_0
+ const_5
+ const_0
+ print
+ const_5
+ const_4
+ div
+ store_0
+ load_0
+ const_0
+ print
+ const_5
+ load_0
+ sub
+ const_3
+ add
+ store_1
+ load_1
+ const_0
+ print
+ const_5
+ load_0
+ mul
+ load_1
+ sub
+ store_2
+ load_2
+ const_0
+ print
+ exit
+ return

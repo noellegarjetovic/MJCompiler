@@ -1,0 +1,24 @@
+enter 0 2
+const_5
+newarray 0
+store_0
+const_5
+newarray 0
+store_1
+load_0
+load_1
+jne 11
+load_0
+load_1
+jeq 6 
+jmp 6 
+jmp 9 
+const_1
+const_0
+print
+jmp 10
+const 9
+const_0
+print
+exit
+return

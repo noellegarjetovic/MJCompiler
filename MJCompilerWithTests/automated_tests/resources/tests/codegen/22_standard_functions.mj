@@ -1,0 +1,18 @@
+program p {
+    void main() char c,y;int x, z, arr[];{
+        arr=new int[5];
+
+        c = 'A';
+        x = ord(c);     
+        print(x);
+
+        y = chr(66);    
+        print(y);
+
+        arr[0] = 1;
+        arr[1] = 2;
+        arr[2] = 3;
+        z = len(arr);   
+        print(z);
+    }
+}

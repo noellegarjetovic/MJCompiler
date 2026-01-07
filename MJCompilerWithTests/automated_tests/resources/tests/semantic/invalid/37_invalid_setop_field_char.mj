@@ -1,0 +1,14 @@
+program p 
+set s, t;
+class C {
+    char value;
+    set data;
+}
+{
+    
+    void main() C obj; { 
+        obj = new C();
+        s = t union obj.data;  
+        s = obj.value union t; 
+    }
+}

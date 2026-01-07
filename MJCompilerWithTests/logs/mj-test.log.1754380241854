@@ -1,0 +1,120 @@
+INFO  09:50:19,798 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJProject\test\program.mj
+INFO  09:50:19,853 - #2 program
+INFO  09:50:19,854 - #26 test
+INFO  09:50:19,854 - #3 const
+INFO  09:50:19,856 - #26 char
+INFO  09:50:19,856 - #26 k
+INFO  09:50:19,857 - #14 =
+INFO  09:50:19,857 - #29 j
+INFO  09:50:19,858 - #17 ;
+INFO  09:50:19,861 - #26 int
+INFO  09:50:19,862 - #26 x
+INFO  09:50:19,863 - #18 ,
+INFO  09:50:19,864 - #26 y
+INFO  09:50:19,864 - #17 ;
+INFO  09:50:19,864 - #26 bool
+INFO  09:50:19,866 - #22 [
+ERROR 09:50:19,866 - 
+Sintaksna greska na liniji 4
+INFO  09:50:19,867 - #23 ]
+INFO  09:50:19,867 - #17 ;
+INFO  09:50:19,867 - #24 {
+INFO  09:50:19,869 - #7 void
+INFO  09:50:19,870 - #26 main
+ERROR 09:50:19,870 - Oporavak od greske u globalnoj promenljivoj Linija 8
+INFO  09:50:19,872 - #20 (
+INFO  09:50:19,872 - #21 )
+INFO  09:50:19,872 - #24 {
+INFO  09:50:19,875 - #26 x
+INFO  09:50:19,877 - #14 =
+INFO  09:50:19,880 - #27 5
+INFO  09:50:19,882 - #17 ;
+INFO  09:50:19,886 - #25 }
+INFO  09:50:19,887 - #25 }
+INFO  09:50:19,892 - Program(
+  ProgramI(
+   test
+  ) [ProgramI]
+  ConVarV(
+    ConVarV(
+      ConVarC(
+        ConVarE(
+        ) [ConVarE]
+        ConC(
+          ConCC(
+            Type(
+             char
+            ) [Type]
+           k
+            NumCharBoolC(
+             j
+            ) [NumCharBoolC]
+          ) [ConCC]
+          ConEndE(
+          ) [ConEndE]
+        ) [ConC]
+      ) [ConVarC]
+      Var(
+        VarVGBC(
+          Type(
+           int
+          ) [Type]
+         x
+        ) [VarVGBC]
+        VarEndR(
+          VarEndE(
+          ) [VarEndE]
+          VarVG(
+           y
+          ) [VarVG]
+        ) [VarEndR]
+      ) [Var]
+    ) [ConVarV]
+    Var(
+      VarErrG(
+      ) [VarErrG]
+      VarEndE(
+      ) [VarEndE]
+    ) [Var]
+  ) [ConVarV]
+  MethodDecl(
+    MethodSignature(
+     main
+    ) [MethodSignature]
+    VarMDE(
+    ) [VarMDE]
+    StatementMDR(
+      StatementMDE(
+      ) [StatementMDE]
+      StatementDS(
+        DesignatorStatementP(
+          Designator(
+           x
+            DesignatorEndE(
+            ) [DesignatorEndE]
+          ) [Designator]
+          DesignatorStPEndAE(
+            Assignop(
+            ) [Assignop]
+            Expr(
+              Term(
+                FactorE(
+                  FactorNum(
+                   5
+                  ) [FactorNum]
+                ) [FactorE]
+                MulopFactorE(
+                ) [MulopFactorE]
+              ) [Term]
+              AddopTermE(
+              ) [AddopTermE]
+            ) [Expr]
+          ) [DesignatorStPEndAE]
+        ) [DesignatorStatementP]
+      ) [StatementDS]
+    ) [StatementMDR]
+  ) [MethodDecl]
+) [Program]
+INFO  09:50:19,892 - =====================================================================
+INFO  09:50:19,905 - =====================================================================
+INFO  09:50:19,906 - Parsiranje NIJE uspesno zavrsseno

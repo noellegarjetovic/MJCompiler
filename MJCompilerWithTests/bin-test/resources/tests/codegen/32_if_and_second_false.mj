@@ -1,0 +1,9 @@
+program p 
+{
+    void main() char c[], k[];{
+    	 c=new char[5];
+    	 k=new char[5];
+        if (c==k && c!=k) {print(1);}
+        else {print(9);}
+    }
+}

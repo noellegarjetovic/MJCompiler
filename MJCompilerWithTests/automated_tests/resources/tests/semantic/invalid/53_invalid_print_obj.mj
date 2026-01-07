@@ -1,0 +1,8 @@
+program p 
+class C {}
+{
+    void main() C obj; { 
+        obj = new C();
+        print(obj);  
+    }
+}

@@ -1,0 +1,2381 @@
+INFO  15:21:47,264 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJCompiler\test\program.mj
+INFO  15:21:47,349 - #2 program
+INFO  15:21:47,349 - #45 test303
+INFO  15:21:47,349 - #3 const
+INFO  15:21:47,351 - #45 int
+INFO  15:21:47,351 - #45 cinilac
+INFO  15:21:47,352 - #14 =
+INFO  15:21:47,352 - #46 4
+INFO  15:21:47,352 - #18 ,
+INFO  15:21:47,354 - #45 delilac
+INFO  15:21:47,354 - #14 =
+INFO  15:21:47,354 - #46 3
+INFO  15:21:47,354 - #17 ;
+INFO  15:21:47,355 - #42 class
+INFO  15:21:47,355 - #45 Predmet
+INFO  15:21:47,355 - #24 {
+INFO  15:21:47,357 - #45 int
+INFO  15:21:47,358 - #45 tezina
+INFO  15:21:47,359 - #17 ;
+INFO  15:21:47,360 - #45 char
+INFO  15:21:47,360 - #45 vrsta
+INFO  15:21:47,369 - #17 ;
+INFO  15:21:47,369 - #24 {
+INFO  15:21:47,369 - #7 void
+INFO  15:21:47,370 - #45 postaviTezinu
+INFO  15:21:47,370 - #20 (
+INFO  15:21:47,371 - #45 int
+INFO  15:21:47,371 - #45 tezina
+INFO  15:21:47,371 - #21 )
+INFO  15:21:47,371 - #24 {
+INFO  15:21:47,372 - #45 this
+INFO  15:21:47,373 - #19 .
+INFO  15:21:47,373 - #45 tezina
+INFO  15:21:47,373 - #14 =
+INFO  15:21:47,375 - #45 tezina
+INFO  15:21:47,375 - #17 ;
+INFO  15:21:47,376 - #25 }
+INFO  15:21:47,377 - #7 void
+INFO  15:21:47,378 - #45 ucitajTezinu
+INFO  15:21:47,378 - #20 (
+INFO  15:21:47,378 - #21 )
+INFO  15:21:47,379 - #24 {
+INFO  15:21:47,379 - #6 read
+INFO  15:21:47,379 - #20 (
+INFO  15:21:47,379 - #45 tezina
+INFO  15:21:47,379 - #21 )
+INFO  15:21:47,379 - #17 ;
+INFO  15:21:47,379 - #25 }
+INFO  15:21:47,380 - #45 int
+INFO  15:21:47,380 - #45 zapremina
+INFO  15:21:47,380 - #20 (
+INFO  15:21:47,380 - #21 )
+INFO  15:21:47,380 - #24 {
+INFO  15:21:47,380 - #29 return
+INFO  15:21:47,380 - #46 0
+INFO  15:21:47,381 - #17 ;
+INFO  15:21:47,381 - #25 }
+INFO  15:21:47,381 - #45 int
+INFO  15:21:47,382 - #45 Q
+INFO  15:21:47,382 - #20 (
+INFO  15:21:47,382 - #21 )
+INFO  15:21:47,382 - #24 {
+INFO  15:21:47,382 - #29 return
+INFO  15:21:47,382 - #45 zapremina
+INFO  15:21:47,382 - #20 (
+INFO  15:21:47,383 - #21 )
+INFO  15:21:47,385 - #11 *
+INFO  15:21:47,385 - #45 tezina
+INFO  15:21:47,386 - #17 ;
+INFO  15:21:47,386 - #25 }
+INFO  15:21:47,387 - #7 void
+INFO  15:21:47,387 - #45 postaviVrstu
+INFO  15:21:47,387 - #20 (
+INFO  15:21:47,387 - #45 char
+INFO  15:21:47,387 - #45 vrsta
+INFO  15:21:47,387 - #21 )
+INFO  15:21:47,387 - #24 {
+INFO  15:21:47,387 - #45 this
+INFO  15:21:47,387 - #19 .
+INFO  15:21:47,387 - #45 vrsta
+INFO  15:21:47,387 - #14 =
+INFO  15:21:47,387 - #45 vrsta
+INFO  15:21:47,388 - #17 ;
+INFO  15:21:47,388 - #25 }
+INFO  15:21:47,388 - #45 char
+INFO  15:21:47,388 - #45 dohvVrstu
+INFO  15:21:47,388 - #20 (
+INFO  15:21:47,388 - #21 )
+INFO  15:21:47,388 - #24 {
+INFO  15:21:47,388 - #29 return
+INFO  15:21:47,388 - #45 vrsta
+INFO  15:21:47,388 - #17 ;
+INFO  15:21:47,388 - #25 }
+INFO  15:21:47,389 - #45 int
+INFO  15:21:47,389 - #45 dohvTezinu
+INFO  15:21:47,389 - #20 (
+INFO  15:21:47,389 - #21 )
+INFO  15:21:47,389 - #24 {
+INFO  15:21:47,389 - #29 return
+INFO  15:21:47,389 - #45 tezina
+INFO  15:21:47,389 - #17 ;
+INFO  15:21:47,390 - #25 }
+INFO  15:21:47,390 - #7 void
+INFO  15:21:47,390 - #45 ispisi
+INFO  15:21:47,390 - #20 (
+INFO  15:21:47,390 - #21 )
+INFO  15:21:47,390 - #24 {
+INFO  15:21:47,390 - #5 print
+INFO  15:21:47,390 - #20 (
+INFO  15:21:47,390 - #45 vrsta
+INFO  15:21:47,390 - #21 )
+INFO  15:21:47,390 - #17 ;
+INFO  15:21:47,390 - #5 print
+INFO  15:21:47,391 - #20 (
+INFO  15:21:47,391 - #45 Q
+INFO  15:21:47,391 - #20 (
+INFO  15:21:47,391 - #21 )
+INFO  15:21:47,391 - #21 )
+INFO  15:21:47,391 - #17 ;
+INFO  15:21:47,391 - #25 }
+INFO  15:21:47,391 - #25 }
+INFO  15:21:47,392 - #25 }
+INFO  15:21:47,392 - #42 class
+INFO  15:21:47,395 - #45 Sfera
+INFO  15:21:47,396 - #43 extends
+INFO  15:21:47,396 - #45 Predmet
+INFO  15:21:47,396 - #24 {
+INFO  15:21:47,396 - #45 int
+INFO  15:21:47,396 - #45 r
+INFO  15:21:47,396 - #17 ;
+INFO  15:21:47,396 - #24 {
+INFO  15:21:47,396 - #7 void
+INFO  15:21:47,396 - #45 postaviPoluprecnik
+INFO  15:21:47,396 - #20 (
+INFO  15:21:47,396 - #45 int
+INFO  15:21:47,396 - #45 r
+INFO  15:21:47,396 - #21 )
+INFO  15:21:47,396 - #24 {
+INFO  15:21:47,397 - #45 this
+INFO  15:21:47,397 - #19 .
+INFO  15:21:47,397 - #45 r
+INFO  15:21:47,397 - #14 =
+INFO  15:21:47,397 - #45 r
+INFO  15:21:47,397 - #17 ;
+INFO  15:21:47,397 - #25 }
+INFO  15:21:47,397 - #45 int
+INFO  15:21:47,397 - #45 zapremina
+INFO  15:21:47,397 - #20 (
+INFO  15:21:47,397 - #21 )
+INFO  15:21:47,397 - #45 int
+INFO  15:21:47,397 - #45 z
+INFO  15:21:47,397 - #17 ;
+INFO  15:21:47,397 - #24 {
+INFO  15:21:47,397 - #45 z
+INFO  15:21:47,397 - #14 =
+INFO  15:21:47,397 - #45 cinilac
+INFO  15:21:47,397 - #17 ;
+INFO  15:21:47,397 - #29 return
+INFO  15:21:47,399 - #45 z
+INFO  15:21:47,399 - #11 *
+INFO  15:21:47,399 - #20 (
+INFO  15:21:47,399 - #20 (
+INFO  15:21:47,399 - #45 r
+INFO  15:21:47,399 - #11 *
+INFO  15:21:47,399 - #45 r
+INFO  15:21:47,399 - #11 *
+INFO  15:21:47,399 - #45 r
+INFO  15:21:47,399 - #21 )
+INFO  15:21:47,399 - #12 /
+INFO  15:21:47,399 - #45 delilac
+INFO  15:21:47,400 - #21 )
+INFO  15:21:47,400 - #17 ;
+INFO  15:21:47,400 - #25 }
+INFO  15:21:47,400 - #25 }
+INFO  15:21:47,401 - #25 }
+INFO  15:21:47,401 - #45 int
+INFO  15:21:47,401 - #45 zapreminaK
+INFO  15:21:47,401 - #18 ,
+INFO  15:21:47,402 - #45 zapreminaS
+INFO  15:21:47,402 - #17 ;
+INFO  15:21:47,402 - #45 int
+INFO  15:21:47,402 - #45 tezinaK
+INFO  15:21:47,402 - #18 ,
+INFO  15:21:47,402 - #45 tezinaS
+INFO  15:21:47,402 - #17 ;
+INFO  15:21:47,402 - #24 {
+INFO  15:21:47,402 - #7 void
+INFO  15:21:47,402 - #45 ispis
+INFO  15:21:47,402 - #20 (
+INFO  15:21:47,402 - #45 Predmet
+INFO  15:21:47,402 - #45 p
+INFO  15:21:47,402 - #21 )
+INFO  15:21:47,402 - #24 {
+INFO  15:21:47,402 - #45 p
+INFO  15:21:47,404 - #19 .
+INFO  15:21:47,404 - #45 ispisi
+INFO  15:21:47,404 - #20 (
+INFO  15:21:47,404 - #21 )
+INFO  15:21:47,404 - #17 ;
+INFO  15:21:47,404 - #5 print
+INFO  15:21:47,404 - #20 (
+INFO  15:21:47,404 - #45 eol
+INFO  15:21:47,404 - #21 )
+INFO  15:21:47,404 - #17 ;
+INFO  15:21:47,405 - #5 print
+INFO  15:21:47,405 - #20 (
+INFO  15:21:47,405 - #45 p
+INFO  15:21:47,405 - #19 .
+INFO  15:21:47,405 - #45 dohvTezinu
+INFO  15:21:47,405 - #20 (
+INFO  15:21:47,405 - #21 )
+INFO  15:21:47,405 - #21 )
+INFO  15:21:47,405 - #17 ;
+INFO  15:21:47,405 - #25 }
+INFO  15:21:47,405 - #7 void
+INFO  15:21:47,405 - #45 main
+INFO  15:21:47,405 - #20 (
+INFO  15:21:47,405 - #21 )
+INFO  15:21:47,405 - #45 Predmet
+INFO  15:21:47,405 - #45 predmeti
+INFO  15:21:47,405 - #22 [
+INFO  15:21:47,406 - #23 ]
+INFO  15:21:47,406 - #17 ;
+INFO  15:21:47,406 - #45 int
+INFO  15:21:47,406 - #45 i
+INFO  15:21:47,406 - #17 ;
+INFO  15:21:47,406 - #45 Sfera
+INFO  15:21:47,406 - #45 s1
+INFO  15:21:47,406 - #18 ,
+INFO  15:21:47,406 - #45 s2
+INFO  15:21:47,406 - #18 ,
+INFO  15:21:47,406 - #45 s3
+INFO  15:21:47,406 - #17 ;
+INFO  15:21:47,406 - #24 {
+INFO  15:21:47,408 - #45 predmeti
+INFO  15:21:47,408 - #14 =
+INFO  15:21:47,408 - #4 new
+INFO  15:21:47,408 - #45 Predmet
+INFO  15:21:47,408 - #22 [
+INFO  15:21:47,408 - #46 6
+INFO  15:21:47,408 - #23 ]
+INFO  15:21:47,408 - #17 ;
+INFO  15:21:47,408 - #45 s1
+INFO  15:21:47,408 - #14 =
+INFO  15:21:47,408 - #4 new
+INFO  15:21:47,408 - #45 Sfera
+INFO  15:21:47,408 - #20 (
+INFO  15:21:47,408 - #21 )
+INFO  15:21:47,408 - #17 ;
+INFO  15:21:47,408 - #45 s1
+INFO  15:21:47,408 - #19 .
+INFO  15:21:47,409 - #45 postaviPoluprecnik
+INFO  15:21:47,409 - #20 (
+INFO  15:21:47,409 - #46 3
+INFO  15:21:47,409 - #21 )
+INFO  15:21:47,410 - #17 ;
+INFO  15:21:47,410 - #45 s1
+INFO  15:21:47,410 - #19 .
+INFO  15:21:47,410 - #45 postaviVrstu
+INFO  15:21:47,410 - #20 (
+INFO  15:21:47,410 - #48 s
+INFO  15:21:47,410 - #21 )
+INFO  15:21:47,411 - #17 ;
+INFO  15:21:47,411 - #45 s2
+INFO  15:21:47,411 - #14 =
+INFO  15:21:47,411 - #4 new
+INFO  15:21:47,411 - #45 Sfera
+INFO  15:21:47,411 - #20 (
+INFO  15:21:47,411 - #21 )
+INFO  15:21:47,411 - #17 ;
+INFO  15:21:47,411 - #45 s2
+INFO  15:21:47,411 - #19 .
+INFO  15:21:47,411 - #45 postaviPoluprecnik
+INFO  15:21:47,411 - #20 (
+INFO  15:21:47,411 - #46 5
+INFO  15:21:47,411 - #21 )
+INFO  15:21:47,411 - #17 ;
+INFO  15:21:47,411 - #45 s2
+INFO  15:21:47,411 - #19 .
+INFO  15:21:47,411 - #45 postaviVrstu
+INFO  15:21:47,411 - #20 (
+INFO  15:21:47,411 - #48 s
+INFO  15:21:47,411 - #21 )
+INFO  15:21:47,411 - #17 ;
+INFO  15:21:47,411 - #45 s3
+INFO  15:21:47,411 - #14 =
+INFO  15:21:47,411 - #4 new
+INFO  15:21:47,411 - #45 Sfera
+INFO  15:21:47,411 - #20 (
+INFO  15:21:47,411 - #21 )
+INFO  15:21:47,411 - #17 ;
+INFO  15:21:47,412 - #45 s3
+INFO  15:21:47,412 - #19 .
+INFO  15:21:47,412 - #45 postaviPoluprecnik
+INFO  15:21:47,412 - #20 (
+INFO  15:21:47,412 - #46 7
+INFO  15:21:47,412 - #21 )
+INFO  15:21:47,412 - #17 ;
+INFO  15:21:47,412 - #45 s3
+INFO  15:21:47,412 - #19 .
+INFO  15:21:47,412 - #45 postaviVrstu
+INFO  15:21:47,412 - #20 (
+INFO  15:21:47,412 - #48 s
+INFO  15:21:47,412 - #21 )
+INFO  15:21:47,412 - #17 ;
+INFO  15:21:47,412 - #45 predmeti
+INFO  15:21:47,412 - #22 [
+INFO  15:21:47,413 - #46 0
+INFO  15:21:47,413 - #23 ]
+INFO  15:21:47,413 - #14 =
+INFO  15:21:47,413 - #45 s1
+INFO  15:21:47,413 - #17 ;
+INFO  15:21:47,413 - #45 predmeti
+INFO  15:21:47,413 - #22 [
+INFO  15:21:47,413 - #46 2
+INFO  15:21:47,413 - #23 ]
+INFO  15:21:47,413 - #14 =
+INFO  15:21:47,413 - #45 s2
+INFO  15:21:47,413 - #17 ;
+INFO  15:21:47,413 - #45 predmeti
+INFO  15:21:47,413 - #22 [
+INFO  15:21:47,413 - #46 4
+INFO  15:21:47,413 - #23 ]
+INFO  15:21:47,415 - #14 =
+INFO  15:21:47,415 - #45 s3
+INFO  15:21:47,415 - #17 ;
+INFO  15:21:47,415 - #6 read
+INFO  15:21:47,415 - #20 (
+INFO  15:21:47,415 - #45 t
+INFO  15:21:47,415 - #21 )
+INFO  15:21:47,415 - #17 ;
+INFO  15:21:47,415 - #45 i
+INFO  15:21:47,415 - #14 =
+INFO  15:21:47,415 - #46 0
+INFO  15:21:47,415 - #17 ;
+INFO  15:21:47,415 - #31 do
+INFO  15:21:47,415 - #24 {
+INFO  15:21:47,416 - #45 predmeti
+INFO  15:21:47,417 - #22 [
+INFO  15:21:47,417 - #45 i
+INFO  15:21:47,417 - #23 ]
+INFO  15:21:47,417 - #19 .
+INFO  15:21:47,417 - #45 postaviTezinu
+INFO  15:21:47,417 - #20 (
+INFO  15:21:47,417 - #45 t
+INFO  15:21:47,418 - #21 )
+INFO  15:21:47,418 - #17 ;
+INFO  15:21:47,418 - #25 }
+INFO  15:21:47,418 - #32 while
+INFO  15:21:47,418 - #20 (
+INFO  15:21:47,418 - #45 i
+INFO  15:21:47,418 - #38 <
+INFO  15:21:47,418 - #46 5
+INFO  15:21:47,420 - #18 ,
+INFO  15:21:47,421 - #45 i
+INFO  15:21:47,421 - #15 ++
+INFO  15:21:47,421 - #21 )
+INFO  15:21:47,422 - #17 ;
+INFO  15:21:47,422 - #45 zapreminaS
+INFO  15:21:47,422 - #14 =
+INFO  15:21:47,422 - #46 0
+INFO  15:21:47,422 - #17 ;
+INFO  15:21:47,422 - #45 tezinaS
+INFO  15:21:47,422 - #14 =
+INFO  15:21:47,422 - #46 0
+INFO  15:21:47,422 - #17 ;
+INFO  15:21:47,422 - #45 i
+INFO  15:21:47,422 - #14 =
+INFO  15:21:47,422 - #46 0
+INFO  15:21:47,422 - #17 ;
+INFO  15:21:47,422 - #31 do
+INFO  15:21:47,422 - #24 {
+INFO  15:21:47,422 - #28 if
+INFO  15:21:47,422 - #20 (
+INFO  15:21:47,422 - #45 i
+INFO  15:21:47,422 - #13 %
+INFO  15:21:47,422 - #46 2
+INFO  15:21:47,423 - #34 ==
+INFO  15:21:47,423 - #46 1
+INFO  15:21:47,424 - #21 )
+INFO  15:21:47,424 - #24 {
+INFO  15:21:47,424 - #45 i
+INFO  15:21:47,424 - #15 ++
+INFO  15:21:47,424 - #17 ;
+INFO  15:21:47,424 - #30 continue
+INFO  15:21:47,424 - #17 ;
+INFO  15:21:47,424 - #25 }
+INFO  15:21:47,425 - #28 if
+INFO  15:21:47,426 - #20 (
+INFO  15:21:47,426 - #45 i
+INFO  15:21:47,426 - #34 ==
+INFO  15:21:47,426 - #46 6
+INFO  15:21:47,426 - #21 )
+INFO  15:21:47,426 - #24 {
+INFO  15:21:47,426 - #26 break
+INFO  15:21:47,426 - #17 ;
+INFO  15:21:47,426 - #25 }
+INFO  15:21:47,426 - #45 zapreminaS
+INFO  15:21:47,428 - #14 =
+INFO  15:21:47,428 - #45 zapreminaS
+INFO  15:21:47,428 - #9 +
+INFO  15:21:47,428 - #45 predmeti
+INFO  15:21:47,429 - #22 [
+INFO  15:21:47,429 - #45 i
+INFO  15:21:47,429 - #23 ]
+INFO  15:21:47,429 - #19 .
+INFO  15:21:47,429 - #45 zapremina
+INFO  15:21:47,429 - #20 (
+INFO  15:21:47,429 - #21 )
+INFO  15:21:47,429 - #17 ;
+INFO  15:21:47,429 - #45 tezinaS
+INFO  15:21:47,429 - #14 =
+INFO  15:21:47,429 - #45 tezinaS
+INFO  15:21:47,429 - #9 +
+INFO  15:21:47,429 - #45 predmeti
+INFO  15:21:47,429 - #22 [
+INFO  15:21:47,429 - #45 i
+INFO  15:21:47,429 - #23 ]
+INFO  15:21:47,429 - #19 .
+INFO  15:21:47,429 - #45 Q
+INFO  15:21:47,429 - #20 (
+INFO  15:21:47,430 - #21 )
+INFO  15:21:47,430 - #17 ;
+INFO  15:21:47,430 - #45 ispis
+INFO  15:21:47,430 - #20 (
+INFO  15:21:47,430 - #45 predmeti
+INFO  15:21:47,430 - #22 [
+INFO  15:21:47,430 - #45 i
+INFO  15:21:47,430 - #23 ]
+INFO  15:21:47,430 - #21 )
+INFO  15:21:47,430 - #17 ;
+INFO  15:21:47,430 - #45 i
+INFO  15:21:47,430 - #15 ++
+INFO  15:21:47,430 - #17 ;
+INFO  15:21:47,430 - #25 }
+INFO  15:21:47,430 - #32 while
+INFO  15:21:47,430 - #20 (
+INFO  15:21:47,430 - #21 )
+INFO  15:21:47,431 - #17 ;
+INFO  15:21:47,431 - #45 zapreminaK
+INFO  15:21:47,431 - #14 =
+INFO  15:21:47,431 - #46 0
+INFO  15:21:47,431 - #17 ;
+INFO  15:21:47,431 - #45 tezinaK
+INFO  15:21:47,431 - #14 =
+INFO  15:21:47,431 - #46 0
+INFO  15:21:47,431 - #17 ;
+INFO  15:21:47,431 - #45 i
+INFO  15:21:47,431 - #14 =
+INFO  15:21:47,431 - #46 0
+INFO  15:21:47,431 - #17 ;
+INFO  15:21:47,431 - #25 }
+INFO  15:21:47,431 - #25 }
+INFO  15:21:47,442 - Program(
+  ProgramName(
+   test303
+  ) [ProgramName]
+  ConVarV(
+    ConVarV(
+      ConVarClass(
+        ConVarClass(
+          ConVarC(
+            ConVarE(
+            ) [ConVarE]
+            ConC(
+              ConCC(
+                Type(
+                 int
+                ) [Type]
+               cinilac
+                NumCharBoolN(
+                 4
+                ) [NumCharBoolN]
+              ) [ConCC]
+              ConEndR(
+                ConEndE(
+                ) [ConEndE]
+               delilac
+                NumCharBoolN(
+                 3
+                ) [NumCharBoolN]
+              ) [ConEndR]
+            ) [ConC]
+          ) [ConVarC]
+          ClassDecl(
+            ClassName(
+             Predmet
+            ) [ClassName]
+            ExtendsE(
+            ) [ExtendsE]
+            VarMDR(
+              VarMDR(
+                VarMDE(
+                ) [VarMDE]
+                VarL(
+                  Type(
+                   int
+                  ) [Type]
+                  VarVL(
+                   tezina
+                  ) [VarVL]
+                  VarEndEL(
+                  ) [VarEndEL]
+                ) [VarL]
+              ) [VarMDR]
+              VarL(
+                Type(
+                 char
+                ) [Type]
+                VarVL(
+                 vrsta
+                ) [VarVL]
+                VarEndEL(
+                ) [VarEndEL]
+              ) [VarL]
+            ) [VarMDR]
+            MehtodOptionM(
+              Openbrace(
+              ) [Openbrace]
+              MethodDeclR(
+                MethodDeclR(
+                  MethodDeclR(
+                    MethodDeclR(
+                      MethodDeclR(
+                        MethodDeclR(
+                          MethodDeclR(
+                            MethodDeclR(
+                              MethodDeclE(
+                              ) [MethodDeclE]
+                              MethodDecl(
+                                MethodSignature(
+                                  MethodSignatureV(
+                                   postaviTezinu
+                                  ) [MethodSignatureV]
+                                  FormParsMSFP(
+                                    FormParsE(
+                                      FormParsHelpV(
+                                        Type(
+                                         int
+                                        ) [Type]
+                                       tezina
+                                      ) [FormParsHelpV]
+                                    ) [FormParsE]
+                                  ) [FormParsMSFP]
+                                ) [MethodSignature]
+                                VarMDE(
+                                ) [VarMDE]
+                                StatementMDR(
+                                  StatementMDE(
+                                  ) [StatementMDE]
+                                  StatementDS(
+                                    DesignatorStAAE(
+                                      DesignatorO(
+                                        DesignatorON(
+                                         this
+                                        ) [DesignatorON]
+                                        DesignatorDot(
+                                         tezina
+                                        ) [DesignatorDot]
+                                      ) [DesignatorO]
+                                      Assignop(
+                                      ) [Assignop]
+                                      DesignatorStA(
+                                        Expr1(
+                                          AddopTermT(
+                                            Term(
+                                              MulopFactorF(
+                                                FactorE(
+                                                  FactorDes(
+                                                    DesignatorV(
+                                                     tezina
+                                                    ) [DesignatorV]
+                                                  ) [FactorDes]
+                                                ) [FactorE]
+                                              ) [MulopFactorF]
+                                            ) [Term]
+                                          ) [AddopTermT]
+                                        ) [Expr1]
+                                      ) [DesignatorStA]
+                                    ) [DesignatorStAAE]
+                                  ) [StatementDS]
+                                ) [StatementMDR]
+                              ) [MethodDecl]
+                            ) [MethodDeclR]
+                            MethodDecl(
+                              MethodSignature(
+                                MethodSignatureV(
+                                 ucitajTezinu
+                                ) [MethodSignatureV]
+                                FormParsMSE(
+                                ) [FormParsMSE]
+                              ) [MethodSignature]
+                              VarMDE(
+                              ) [VarMDE]
+                              StatementMDR(
+                                StatementMDE(
+                                ) [StatementMDE]
+                                StatementRead(
+                                  DesignatorV(
+                                   tezina
+                                  ) [DesignatorV]
+                                ) [StatementRead]
+                              ) [StatementMDR]
+                            ) [MethodDecl]
+                          ) [MethodDeclR]
+                          MethodDecl(
+                            MethodSignature(
+                              MethodSignatureT(
+                                Type(
+                                 int
+                                ) [Type]
+                               zapremina
+                              ) [MethodSignatureT]
+                              FormParsMSE(
+                              ) [FormParsMSE]
+                            ) [MethodSignature]
+                            VarMDE(
+                            ) [VarMDE]
+                            StatementMDR(
+                              StatementMDE(
+                              ) [StatementMDE]
+                              StatementReturnExpr(
+                                Expr1(
+                                  AddopTermT(
+                                    Term(
+                                      MulopFactorF(
+                                        FactorE(
+                                          FactorNum(
+                                           0
+                                          ) [FactorNum]
+                                        ) [FactorE]
+                                      ) [MulopFactorF]
+                                    ) [Term]
+                                  ) [AddopTermT]
+                                ) [Expr1]
+                              ) [StatementReturnExpr]
+                            ) [StatementMDR]
+                          ) [MethodDecl]
+                        ) [MethodDeclR]
+                        MethodDecl(
+                          MethodSignature(
+                            MethodSignatureT(
+                              Type(
+                               int
+                              ) [Type]
+                             Q
+                            ) [MethodSignatureT]
+                            FormParsMSE(
+                            ) [FormParsMSE]
+                          ) [MethodSignature]
+                          VarMDE(
+                          ) [VarMDE]
+                          StatementMDR(
+                            StatementMDE(
+                            ) [StatementMDE]
+                            StatementReturnExpr(
+                              Expr1(
+                                AddopTermT(
+                                  Term(
+                                    MulopFactorR(
+                                      MulopFactorF(
+                                        FactorE(
+                                          FactorMeth(
+                                            DesignatorV(
+                                             zapremina
+                                            ) [DesignatorV]
+                                            ActParsDSE(
+                                            ) [ActParsDSE]
+                                          ) [FactorMeth]
+                                        ) [FactorE]
+                                      ) [MulopFactorF]
+                                      MulopMul(
+                                      ) [MulopMul]
+                                      FactorE(
+                                        FactorDes(
+                                          DesignatorV(
+                                           tezina
+                                          ) [DesignatorV]
+                                        ) [FactorDes]
+                                      ) [FactorE]
+                                    ) [MulopFactorR]
+                                  ) [Term]
+                                ) [AddopTermT]
+                              ) [Expr1]
+                            ) [StatementReturnExpr]
+                          ) [StatementMDR]
+                        ) [MethodDecl]
+                      ) [MethodDeclR]
+                      MethodDecl(
+                        MethodSignature(
+                          MethodSignatureV(
+                           postaviVrstu
+                          ) [MethodSignatureV]
+                          FormParsMSFP(
+                            FormParsE(
+                              FormParsHelpV(
+                                Type(
+                                 char
+                                ) [Type]
+                               vrsta
+                              ) [FormParsHelpV]
+                            ) [FormParsE]
+                          ) [FormParsMSFP]
+                        ) [MethodSignature]
+                        VarMDE(
+                        ) [VarMDE]
+                        StatementMDR(
+                          StatementMDE(
+                          ) [StatementMDE]
+                          StatementDS(
+                            DesignatorStAAE(
+                              DesignatorO(
+                                DesignatorON(
+                                 this
+                                ) [DesignatorON]
+                                DesignatorDot(
+                                 vrsta
+                                ) [DesignatorDot]
+                              ) [DesignatorO]
+                              Assignop(
+                              ) [Assignop]
+                              DesignatorStA(
+                                Expr1(
+                                  AddopTermT(
+                                    Term(
+                                      MulopFactorF(
+                                        FactorE(
+                                          FactorDes(
+                                            DesignatorV(
+                                             vrsta
+                                            ) [DesignatorV]
+                                          ) [FactorDes]
+                                        ) [FactorE]
+                                      ) [MulopFactorF]
+                                    ) [Term]
+                                  ) [AddopTermT]
+                                ) [Expr1]
+                              ) [DesignatorStA]
+                            ) [DesignatorStAAE]
+                          ) [StatementDS]
+                        ) [StatementMDR]
+                      ) [MethodDecl]
+                    ) [MethodDeclR]
+                    MethodDecl(
+                      MethodSignature(
+                        MethodSignatureT(
+                          Type(
+                           char
+                          ) [Type]
+                         dohvVrstu
+                        ) [MethodSignatureT]
+                        FormParsMSE(
+                        ) [FormParsMSE]
+                      ) [MethodSignature]
+                      VarMDE(
+                      ) [VarMDE]
+                      StatementMDR(
+                        StatementMDE(
+                        ) [StatementMDE]
+                        StatementReturnExpr(
+                          Expr1(
+                            AddopTermT(
+                              Term(
+                                MulopFactorF(
+                                  FactorE(
+                                    FactorDes(
+                                      DesignatorV(
+                                       vrsta
+                                      ) [DesignatorV]
+                                    ) [FactorDes]
+                                  ) [FactorE]
+                                ) [MulopFactorF]
+                              ) [Term]
+                            ) [AddopTermT]
+                          ) [Expr1]
+                        ) [StatementReturnExpr]
+                      ) [StatementMDR]
+                    ) [MethodDecl]
+                  ) [MethodDeclR]
+                  MethodDecl(
+                    MethodSignature(
+                      MethodSignatureT(
+                        Type(
+                         int
+                        ) [Type]
+                       dohvTezinu
+                      ) [MethodSignatureT]
+                      FormParsMSE(
+                      ) [FormParsMSE]
+                    ) [MethodSignature]
+                    VarMDE(
+                    ) [VarMDE]
+                    StatementMDR(
+                      StatementMDE(
+                      ) [StatementMDE]
+                      StatementReturnExpr(
+                        Expr1(
+                          AddopTermT(
+                            Term(
+                              MulopFactorF(
+                                FactorE(
+                                  FactorDes(
+                                    DesignatorV(
+                                     tezina
+                                    ) [DesignatorV]
+                                  ) [FactorDes]
+                                ) [FactorE]
+                              ) [MulopFactorF]
+                            ) [Term]
+                          ) [AddopTermT]
+                        ) [Expr1]
+                      ) [StatementReturnExpr]
+                    ) [StatementMDR]
+                  ) [MethodDecl]
+                ) [MethodDeclR]
+                MethodDecl(
+                  MethodSignature(
+                    MethodSignatureV(
+                     ispisi
+                    ) [MethodSignatureV]
+                    FormParsMSE(
+                    ) [FormParsMSE]
+                  ) [MethodSignature]
+                  VarMDE(
+                  ) [VarMDE]
+                  StatementMDR(
+                    StatementMDR(
+                      StatementMDE(
+                      ) [StatementMDE]
+                      StatementPrint1(
+                        Expr1(
+                          AddopTermT(
+                            Term(
+                              MulopFactorF(
+                                FactorE(
+                                  FactorDes(
+                                    DesignatorV(
+                                     vrsta
+                                    ) [DesignatorV]
+                                  ) [FactorDes]
+                                ) [FactorE]
+                              ) [MulopFactorF]
+                            ) [Term]
+                          ) [AddopTermT]
+                        ) [Expr1]
+                      ) [StatementPrint1]
+                    ) [StatementMDR]
+                    StatementPrint1(
+                      Expr1(
+                        AddopTermT(
+                          Term(
+                            MulopFactorF(
+                              FactorE(
+                                FactorMeth(
+                                  DesignatorV(
+                                   Q
+                                  ) [DesignatorV]
+                                  ActParsDSE(
+                                  ) [ActParsDSE]
+                                ) [FactorMeth]
+                              ) [FactorE]
+                            ) [MulopFactorF]
+                          ) [Term]
+                        ) [AddopTermT]
+                      ) [Expr1]
+                    ) [StatementPrint1]
+                  ) [StatementMDR]
+                ) [MethodDecl]
+              ) [MethodDeclR]
+            ) [MehtodOptionM]
+            CloseBraceDerived1(
+            ) [CloseBraceDerived1]
+          ) [ClassDecl]
+        ) [ConVarClass]
+        ClassDecl(
+          ClassName(
+           Sfera
+          ) [ClassName]
+          ExtendsT(
+            Type(
+             Predmet
+            ) [Type]
+          ) [ExtendsT]
+          VarMDR(
+            VarMDE(
+            ) [VarMDE]
+            VarL(
+              Type(
+               int
+              ) [Type]
+              VarVL(
+               r
+              ) [VarVL]
+              VarEndEL(
+              ) [VarEndEL]
+            ) [VarL]
+          ) [VarMDR]
+          MehtodOptionM(
+            Openbrace(
+            ) [Openbrace]
+            MethodDeclR(
+              MethodDeclR(
+                MethodDeclE(
+                ) [MethodDeclE]
+                MethodDecl(
+                  MethodSignature(
+                    MethodSignatureV(
+                     postaviPoluprecnik
+                    ) [MethodSignatureV]
+                    FormParsMSFP(
+                      FormParsE(
+                        FormParsHelpV(
+                          Type(
+                           int
+                          ) [Type]
+                         r
+                        ) [FormParsHelpV]
+                      ) [FormParsE]
+                    ) [FormParsMSFP]
+                  ) [MethodSignature]
+                  VarMDE(
+                  ) [VarMDE]
+                  StatementMDR(
+                    StatementMDE(
+                    ) [StatementMDE]
+                    StatementDS(
+                      DesignatorStAAE(
+                        DesignatorO(
+                          DesignatorON(
+                           this
+                          ) [DesignatorON]
+                          DesignatorDot(
+                           r
+                          ) [DesignatorDot]
+                        ) [DesignatorO]
+                        Assignop(
+                        ) [Assignop]
+                        DesignatorStA(
+                          Expr1(
+                            AddopTermT(
+                              Term(
+                                MulopFactorF(
+                                  FactorE(
+                                    FactorDes(
+                                      DesignatorV(
+                                       r
+                                      ) [DesignatorV]
+                                    ) [FactorDes]
+                                  ) [FactorE]
+                                ) [MulopFactorF]
+                              ) [Term]
+                            ) [AddopTermT]
+                          ) [Expr1]
+                        ) [DesignatorStA]
+                      ) [DesignatorStAAE]
+                    ) [StatementDS]
+                  ) [StatementMDR]
+                ) [MethodDecl]
+              ) [MethodDeclR]
+              MethodDecl(
+                MethodSignature(
+                  MethodSignatureT(
+                    Type(
+                     int
+                    ) [Type]
+                   zapremina
+                  ) [MethodSignatureT]
+                  FormParsMSE(
+                  ) [FormParsMSE]
+                ) [MethodSignature]
+                VarMDR(
+                  VarMDE(
+                  ) [VarMDE]
+                  VarL(
+                    Type(
+                     int
+                    ) [Type]
+                    VarVL(
+                     z
+                    ) [VarVL]
+                    VarEndEL(
+                    ) [VarEndEL]
+                  ) [VarL]
+                ) [VarMDR]
+                StatementMDR(
+                  StatementMDR(
+                    StatementMDE(
+                    ) [StatementMDE]
+                    StatementDS(
+                      DesignatorStAAE(
+                        DesignatorV(
+                         z
+                        ) [DesignatorV]
+                        Assignop(
+                        ) [Assignop]
+                        DesignatorStA(
+                          Expr1(
+                            AddopTermT(
+                              Term(
+                                MulopFactorF(
+                                  FactorE(
+                                    FactorDes(
+                                      DesignatorV(
+                                       cinilac
+                                      ) [DesignatorV]
+                                    ) [FactorDes]
+                                  ) [FactorE]
+                                ) [MulopFactorF]
+                              ) [Term]
+                            ) [AddopTermT]
+                          ) [Expr1]
+                        ) [DesignatorStA]
+                      ) [DesignatorStAAE]
+                    ) [StatementDS]
+                  ) [StatementMDR]
+                  StatementReturnExpr(
+                    Expr1(
+                      AddopTermT(
+                        Term(
+                          MulopFactorR(
+                            MulopFactorF(
+                              FactorE(
+                                FactorDes(
+                                  DesignatorV(
+                                   z
+                                  ) [DesignatorV]
+                                ) [FactorDes]
+                              ) [FactorE]
+                            ) [MulopFactorF]
+                            MulopMul(
+                            ) [MulopMul]
+                            FactorE(
+                              FactorExp(
+                                Expr1(
+                                  AddopTermT(
+                                    Term(
+                                      MulopFactorR(
+                                        MulopFactorF(
+                                          FactorE(
+                                            FactorExp(
+                                              Expr1(
+                                                AddopTermT(
+                                                  Term(
+                                                    MulopFactorR(
+                                                      MulopFactorR(
+                                                        MulopFactorF(
+                                                          FactorE(
+                                                            FactorDes(
+                                                              DesignatorV(
+                                                               r
+                                                              ) [DesignatorV]
+                                                            ) [FactorDes]
+                                                          ) [FactorE]
+                                                        ) [MulopFactorF]
+                                                        MulopMul(
+                                                        ) [MulopMul]
+                                                        FactorE(
+                                                          FactorDes(
+                                                            DesignatorV(
+                                                             r
+                                                            ) [DesignatorV]
+                                                          ) [FactorDes]
+                                                        ) [FactorE]
+                                                      ) [MulopFactorR]
+                                                      MulopMul(
+                                                      ) [MulopMul]
+                                                      FactorE(
+                                                        FactorDes(
+                                                          DesignatorV(
+                                                           r
+                                                          ) [DesignatorV]
+                                                        ) [FactorDes]
+                                                      ) [FactorE]
+                                                    ) [MulopFactorR]
+                                                  ) [Term]
+                                                ) [AddopTermT]
+                                              ) [Expr1]
+                                            ) [FactorExp]
+                                          ) [FactorE]
+                                        ) [MulopFactorF]
+                                        MulopD(
+                                        ) [MulopD]
+                                        FactorE(
+                                          FactorDes(
+                                            DesignatorV(
+                                             delilac
+                                            ) [DesignatorV]
+                                          ) [FactorDes]
+                                        ) [FactorE]
+                                      ) [MulopFactorR]
+                                    ) [Term]
+                                  ) [AddopTermT]
+                                ) [Expr1]
+                              ) [FactorExp]
+                            ) [FactorE]
+                          ) [MulopFactorR]
+                        ) [Term]
+                      ) [AddopTermT]
+                    ) [Expr1]
+                  ) [StatementReturnExpr]
+                ) [StatementMDR]
+              ) [MethodDecl]
+            ) [MethodDeclR]
+          ) [MehtodOptionM]
+          CloseBraceDerived1(
+          ) [CloseBraceDerived1]
+        ) [ClassDecl]
+      ) [ConVarClass]
+      Var(
+        VarG1V(
+          Type(
+           int
+          ) [Type]
+         zapreminaK
+        ) [VarG1V]
+        VarEndR(
+          VarEndE(
+          ) [VarEndE]
+          VarVG(
+           zapreminaS
+          ) [VarVG]
+        ) [VarEndR]
+      ) [Var]
+    ) [ConVarV]
+    Var(
+      VarG1V(
+        Type(
+         int
+        ) [Type]
+       tezinaK
+      ) [VarG1V]
+      VarEndR(
+        VarEndE(
+        ) [VarEndE]
+        VarVG(
+         tezinaS
+        ) [VarVG]
+      ) [VarEndR]
+    ) [Var]
+  ) [ConVarV]
+  MethodDeclR(
+    MethodDeclR(
+      MethodDeclE(
+      ) [MethodDeclE]
+      MethodDecl(
+        MethodSignature(
+          MethodSignatureV(
+           ispis
+          ) [MethodSignatureV]
+          FormParsMSFP(
+            FormParsE(
+              FormParsHelpV(
+                Type(
+                 Predmet
+                ) [Type]
+               p
+              ) [FormParsHelpV]
+            ) [FormParsE]
+          ) [FormParsMSFP]
+        ) [MethodSignature]
+        VarMDE(
+        ) [VarMDE]
+        StatementMDR(
+          StatementMDR(
+            StatementMDR(
+              StatementMDE(
+              ) [StatementMDE]
+              StatementDS(
+                DesignatorStMeth(
+                  DesignatorO(
+                    DesignatorON(
+                     p
+                    ) [DesignatorON]
+                    DesignatorDot(
+                     ispisi
+                    ) [DesignatorDot]
+                  ) [DesignatorO]
+                  ActParsDSE(
+                  ) [ActParsDSE]
+                ) [DesignatorStMeth]
+              ) [StatementDS]
+            ) [StatementMDR]
+            StatementPrint1(
+              Expr1(
+                AddopTermT(
+                  Term(
+                    MulopFactorF(
+                      FactorE(
+                        FactorDes(
+                          DesignatorV(
+                           eol
+                          ) [DesignatorV]
+                        ) [FactorDes]
+                      ) [FactorE]
+                    ) [MulopFactorF]
+                  ) [Term]
+                ) [AddopTermT]
+              ) [Expr1]
+            ) [StatementPrint1]
+          ) [StatementMDR]
+          StatementPrint1(
+            Expr1(
+              AddopTermT(
+                Term(
+                  MulopFactorF(
+                    FactorE(
+                      FactorMeth(
+                        DesignatorO(
+                          DesignatorON(
+                           p
+                          ) [DesignatorON]
+                          DesignatorDot(
+                           dohvTezinu
+                          ) [DesignatorDot]
+                        ) [DesignatorO]
+                        ActParsDSE(
+                        ) [ActParsDSE]
+                      ) [FactorMeth]
+                    ) [FactorE]
+                  ) [MulopFactorF]
+                ) [Term]
+              ) [AddopTermT]
+            ) [Expr1]
+          ) [StatementPrint1]
+        ) [StatementMDR]
+      ) [MethodDecl]
+    ) [MethodDeclR]
+    MethodDecl(
+      MethodSignature(
+        MethodSignatureV(
+         main
+        ) [MethodSignatureV]
+        FormParsMSE(
+        ) [FormParsMSE]
+      ) [MethodSignature]
+      VarMDR(
+        VarMDR(
+          VarMDR(
+            VarMDE(
+            ) [VarMDE]
+            VarL(
+              Type(
+               Predmet
+              ) [Type]
+              VarAL(
+               predmeti
+              ) [VarAL]
+              VarEndEL(
+              ) [VarEndEL]
+            ) [VarL]
+          ) [VarMDR]
+          VarL(
+            Type(
+             int
+            ) [Type]
+            VarVL(
+             i
+            ) [VarVL]
+            VarEndEL(
+            ) [VarEndEL]
+          ) [VarL]
+        ) [VarMDR]
+        VarL(
+          Type(
+           Sfera
+          ) [Type]
+          VarVL(
+           s1
+          ) [VarVL]
+          VarEndRL(
+            VarEndRL(
+              VarEndEL(
+              ) [VarEndEL]
+              VarVL(
+               s2
+              ) [VarVL]
+            ) [VarEndRL]
+            VarVL(
+             s3
+            ) [VarVL]
+          ) [VarEndRL]
+        ) [VarL]
+      ) [VarMDR]
+      StatementMDR(
+        StatementMDR(
+          StatementMDR(
+            StatementMDR(
+              StatementMDR(
+                StatementMDR(
+                  StatementMDR(
+                    StatementMDR(
+                      StatementMDR(
+                        StatementMDR(
+                          StatementMDR(
+                            StatementMDR(
+                              StatementMDR(
+                                StatementMDR(
+                                  StatementMDR(
+                                    StatementMDR(
+                                      StatementMDR(
+                                        StatementMDR(
+                                          StatementMDR(
+                                            StatementMDR(
+                                              StatementMDR(
+                                                StatementMDR(
+                                                  StatementMDR(
+                                                    StatementMDE(
+                                                    ) [StatementMDE]
+                                                    StatementDS(
+                                                      DesignatorStAAE(
+                                                        DesignatorV(
+                                                         predmeti
+                                                        ) [DesignatorV]
+                                                        Assignop(
+                                                        ) [Assignop]
+                                                        DesignatorStA(
+                                                          Expr1(
+                                                            AddopTermT(
+                                                              Term(
+                                                                MulopFactorF(
+                                                                  FactorE(
+                                                                    FactorNew(
+                                                                      Type(
+                                                                       Predmet
+                                                                      ) [Type]
+                                                                      Expr1(
+                                                                        AddopTermT(
+                                                                          Term(
+                                                                            MulopFactorF(
+                                                                              FactorE(
+                                                                                FactorNum(
+                                                                                 6
+                                                                                ) [FactorNum]
+                                                                              ) [FactorE]
+                                                                            ) [MulopFactorF]
+                                                                          ) [Term]
+                                                                        ) [AddopTermT]
+                                                                      ) [Expr1]
+                                                                    ) [FactorNew]
+                                                                  ) [FactorE]
+                                                                ) [MulopFactorF]
+                                                              ) [Term]
+                                                            ) [AddopTermT]
+                                                          ) [Expr1]
+                                                        ) [DesignatorStA]
+                                                      ) [DesignatorStAAE]
+                                                    ) [StatementDS]
+                                                  ) [StatementMDR]
+                                                  StatementDS(
+                                                    DesignatorStAAE(
+                                                      DesignatorV(
+                                                       s1
+                                                      ) [DesignatorV]
+                                                      Assignop(
+                                                      ) [Assignop]
+                                                      DesignatorStA(
+                                                        Expr1(
+                                                          AddopTermT(
+                                                            Term(
+                                                              MulopFactorF(
+                                                                FactorE(
+                                                                  FactorNewObject(
+                                                                    Type(
+                                                                     Sfera
+                                                                    ) [Type]
+                                                                    ActParsDSE(
+                                                                    ) [ActParsDSE]
+                                                                  ) [FactorNewObject]
+                                                                ) [FactorE]
+                                                              ) [MulopFactorF]
+                                                            ) [Term]
+                                                          ) [AddopTermT]
+                                                        ) [Expr1]
+                                                      ) [DesignatorStA]
+                                                    ) [DesignatorStAAE]
+                                                  ) [StatementDS]
+                                                ) [StatementMDR]
+                                                StatementDS(
+                                                  DesignatorStMeth(
+                                                    DesignatorO(
+                                                      DesignatorON(
+                                                       s1
+                                                      ) [DesignatorON]
+                                                      DesignatorDot(
+                                                       postaviPoluprecnik
+                                                      ) [DesignatorDot]
+                                                    ) [DesignatorO]
+                                                    ActParsDSAP(
+                                                      ActPars(
+                                                        Expr1(
+                                                          AddopTermT(
+                                                            Term(
+                                                              MulopFactorF(
+                                                                FactorE(
+                                                                  FactorNum(
+                                                                   3
+                                                                  ) [FactorNum]
+                                                                ) [FactorE]
+                                                              ) [MulopFactorF]
+                                                            ) [Term]
+                                                          ) [AddopTermT]
+                                                        ) [Expr1]
+                                                        ExprEndE(
+                                                        ) [ExprEndE]
+                                                      ) [ActPars]
+                                                    ) [ActParsDSAP]
+                                                  ) [DesignatorStMeth]
+                                                ) [StatementDS]
+                                              ) [StatementMDR]
+                                              StatementDS(
+                                                DesignatorStMeth(
+                                                  DesignatorO(
+                                                    DesignatorON(
+                                                     s1
+                                                    ) [DesignatorON]
+                                                    DesignatorDot(
+                                                     postaviVrstu
+                                                    ) [DesignatorDot]
+                                                  ) [DesignatorO]
+                                                  ActParsDSAP(
+                                                    ActPars(
+                                                      Expr1(
+                                                        AddopTermT(
+                                                          Term(
+                                                            MulopFactorF(
+                                                              FactorE(
+                                                                FactorChar(
+                                                                 s
+                                                                ) [FactorChar]
+                                                              ) [FactorE]
+                                                            ) [MulopFactorF]
+                                                          ) [Term]
+                                                        ) [AddopTermT]
+                                                      ) [Expr1]
+                                                      ExprEndE(
+                                                      ) [ExprEndE]
+                                                    ) [ActPars]
+                                                  ) [ActParsDSAP]
+                                                ) [DesignatorStMeth]
+                                              ) [StatementDS]
+                                            ) [StatementMDR]
+                                            StatementDS(
+                                              DesignatorStAAE(
+                                                DesignatorV(
+                                                 s2
+                                                ) [DesignatorV]
+                                                Assignop(
+                                                ) [Assignop]
+                                                DesignatorStA(
+                                                  Expr1(
+                                                    AddopTermT(
+                                                      Term(
+                                                        MulopFactorF(
+                                                          FactorE(
+                                                            FactorNewObject(
+                                                              Type(
+                                                               Sfera
+                                                              ) [Type]
+                                                              ActParsDSE(
+                                                              ) [ActParsDSE]
+                                                            ) [FactorNewObject]
+                                                          ) [FactorE]
+                                                        ) [MulopFactorF]
+                                                      ) [Term]
+                                                    ) [AddopTermT]
+                                                  ) [Expr1]
+                                                ) [DesignatorStA]
+                                              ) [DesignatorStAAE]
+                                            ) [StatementDS]
+                                          ) [StatementMDR]
+                                          StatementDS(
+                                            DesignatorStMeth(
+                                              DesignatorO(
+                                                DesignatorON(
+                                                 s2
+                                                ) [DesignatorON]
+                                                DesignatorDot(
+                                                 postaviPoluprecnik
+                                                ) [DesignatorDot]
+                                              ) [DesignatorO]
+                                              ActParsDSAP(
+                                                ActPars(
+                                                  Expr1(
+                                                    AddopTermT(
+                                                      Term(
+                                                        MulopFactorF(
+                                                          FactorE(
+                                                            FactorNum(
+                                                             5
+                                                            ) [FactorNum]
+                                                          ) [FactorE]
+                                                        ) [MulopFactorF]
+                                                      ) [Term]
+                                                    ) [AddopTermT]
+                                                  ) [Expr1]
+                                                  ExprEndE(
+                                                  ) [ExprEndE]
+                                                ) [ActPars]
+                                              ) [ActParsDSAP]
+                                            ) [DesignatorStMeth]
+                                          ) [StatementDS]
+                                        ) [StatementMDR]
+                                        StatementDS(
+                                          DesignatorStMeth(
+                                            DesignatorO(
+                                              DesignatorON(
+                                               s2
+                                              ) [DesignatorON]
+                                              DesignatorDot(
+                                               postaviVrstu
+                                              ) [DesignatorDot]
+                                            ) [DesignatorO]
+                                            ActParsDSAP(
+                                              ActPars(
+                                                Expr1(
+                                                  AddopTermT(
+                                                    Term(
+                                                      MulopFactorF(
+                                                        FactorE(
+                                                          FactorChar(
+                                                           s
+                                                          ) [FactorChar]
+                                                        ) [FactorE]
+                                                      ) [MulopFactorF]
+                                                    ) [Term]
+                                                  ) [AddopTermT]
+                                                ) [Expr1]
+                                                ExprEndE(
+                                                ) [ExprEndE]
+                                              ) [ActPars]
+                                            ) [ActParsDSAP]
+                                          ) [DesignatorStMeth]
+                                        ) [StatementDS]
+                                      ) [StatementMDR]
+                                      StatementDS(
+                                        DesignatorStAAE(
+                                          DesignatorV(
+                                           s3
+                                          ) [DesignatorV]
+                                          Assignop(
+                                          ) [Assignop]
+                                          DesignatorStA(
+                                            Expr1(
+                                              AddopTermT(
+                                                Term(
+                                                  MulopFactorF(
+                                                    FactorE(
+                                                      FactorNewObject(
+                                                        Type(
+                                                         Sfera
+                                                        ) [Type]
+                                                        ActParsDSE(
+                                                        ) [ActParsDSE]
+                                                      ) [FactorNewObject]
+                                                    ) [FactorE]
+                                                  ) [MulopFactorF]
+                                                ) [Term]
+                                              ) [AddopTermT]
+                                            ) [Expr1]
+                                          ) [DesignatorStA]
+                                        ) [DesignatorStAAE]
+                                      ) [StatementDS]
+                                    ) [StatementMDR]
+                                    StatementDS(
+                                      DesignatorStMeth(
+                                        DesignatorO(
+                                          DesignatorON(
+                                           s3
+                                          ) [DesignatorON]
+                                          DesignatorDot(
+                                           postaviPoluprecnik
+                                          ) [DesignatorDot]
+                                        ) [DesignatorO]
+                                        ActParsDSAP(
+                                          ActPars(
+                                            Expr1(
+                                              AddopTermT(
+                                                Term(
+                                                  MulopFactorF(
+                                                    FactorE(
+                                                      FactorNum(
+                                                       7
+                                                      ) [FactorNum]
+                                                    ) [FactorE]
+                                                  ) [MulopFactorF]
+                                                ) [Term]
+                                              ) [AddopTermT]
+                                            ) [Expr1]
+                                            ExprEndE(
+                                            ) [ExprEndE]
+                                          ) [ActPars]
+                                        ) [ActParsDSAP]
+                                      ) [DesignatorStMeth]
+                                    ) [StatementDS]
+                                  ) [StatementMDR]
+                                  StatementDS(
+                                    DesignatorStMeth(
+                                      DesignatorO(
+                                        DesignatorON(
+                                         s3
+                                        ) [DesignatorON]
+                                        DesignatorDot(
+                                         postaviVrstu
+                                        ) [DesignatorDot]
+                                      ) [DesignatorO]
+                                      ActParsDSAP(
+                                        ActPars(
+                                          Expr1(
+                                            AddopTermT(
+                                              Term(
+                                                MulopFactorF(
+                                                  FactorE(
+                                                    FactorChar(
+                                                     s
+                                                    ) [FactorChar]
+                                                  ) [FactorE]
+                                                ) [MulopFactorF]
+                                              ) [Term]
+                                            ) [AddopTermT]
+                                          ) [Expr1]
+                                          ExprEndE(
+                                          ) [ExprEndE]
+                                        ) [ActPars]
+                                      ) [ActParsDSAP]
+                                    ) [DesignatorStMeth]
+                                  ) [StatementDS]
+                                ) [StatementMDR]
+                                StatementDS(
+                                  DesignatorStAAE(
+                                    DesignatorA(
+                                      DesignatorAN(
+                                       predmeti
+                                      ) [DesignatorAN]
+                                      Expr1(
+                                        AddopTermT(
+                                          Term(
+                                            MulopFactorF(
+                                              FactorE(
+                                                FactorNum(
+                                                 0
+                                                ) [FactorNum]
+                                              ) [FactorE]
+                                            ) [MulopFactorF]
+                                          ) [Term]
+                                        ) [AddopTermT]
+                                      ) [Expr1]
+                                    ) [DesignatorA]
+                                    Assignop(
+                                    ) [Assignop]
+                                    DesignatorStA(
+                                      Expr1(
+                                        AddopTermT(
+                                          Term(
+                                            MulopFactorF(
+                                              FactorE(
+                                                FactorDes(
+                                                  DesignatorV(
+                                                   s1
+                                                  ) [DesignatorV]
+                                                ) [FactorDes]
+                                              ) [FactorE]
+                                            ) [MulopFactorF]
+                                          ) [Term]
+                                        ) [AddopTermT]
+                                      ) [Expr1]
+                                    ) [DesignatorStA]
+                                  ) [DesignatorStAAE]
+                                ) [StatementDS]
+                              ) [StatementMDR]
+                              StatementDS(
+                                DesignatorStAAE(
+                                  DesignatorA(
+                                    DesignatorAN(
+                                     predmeti
+                                    ) [DesignatorAN]
+                                    Expr1(
+                                      AddopTermT(
+                                        Term(
+                                          MulopFactorF(
+                                            FactorE(
+                                              FactorNum(
+                                               2
+                                              ) [FactorNum]
+                                            ) [FactorE]
+                                          ) [MulopFactorF]
+                                        ) [Term]
+                                      ) [AddopTermT]
+                                    ) [Expr1]
+                                  ) [DesignatorA]
+                                  Assignop(
+                                  ) [Assignop]
+                                  DesignatorStA(
+                                    Expr1(
+                                      AddopTermT(
+                                        Term(
+                                          MulopFactorF(
+                                            FactorE(
+                                              FactorDes(
+                                                DesignatorV(
+                                                 s2
+                                                ) [DesignatorV]
+                                              ) [FactorDes]
+                                            ) [FactorE]
+                                          ) [MulopFactorF]
+                                        ) [Term]
+                                      ) [AddopTermT]
+                                    ) [Expr1]
+                                  ) [DesignatorStA]
+                                ) [DesignatorStAAE]
+                              ) [StatementDS]
+                            ) [StatementMDR]
+                            StatementDS(
+                              DesignatorStAAE(
+                                DesignatorA(
+                                  DesignatorAN(
+                                   predmeti
+                                  ) [DesignatorAN]
+                                  Expr1(
+                                    AddopTermT(
+                                      Term(
+                                        MulopFactorF(
+                                          FactorE(
+                                            FactorNum(
+                                             4
+                                            ) [FactorNum]
+                                          ) [FactorE]
+                                        ) [MulopFactorF]
+                                      ) [Term]
+                                    ) [AddopTermT]
+                                  ) [Expr1]
+                                ) [DesignatorA]
+                                Assignop(
+                                ) [Assignop]
+                                DesignatorStA(
+                                  Expr1(
+                                    AddopTermT(
+                                      Term(
+                                        MulopFactorF(
+                                          FactorE(
+                                            FactorDes(
+                                              DesignatorV(
+                                               s3
+                                              ) [DesignatorV]
+                                            ) [FactorDes]
+                                          ) [FactorE]
+                                        ) [MulopFactorF]
+                                      ) [Term]
+                                    ) [AddopTermT]
+                                  ) [Expr1]
+                                ) [DesignatorStA]
+                              ) [DesignatorStAAE]
+                            ) [StatementDS]
+                          ) [StatementMDR]
+                          StatementRead(
+                            DesignatorV(
+                             t
+                            ) [DesignatorV]
+                          ) [StatementRead]
+                        ) [StatementMDR]
+                        StatementDS(
+                          DesignatorStAAE(
+                            DesignatorV(
+                             i
+                            ) [DesignatorV]
+                            Assignop(
+                            ) [Assignop]
+                            DesignatorStA(
+                              Expr1(
+                                AddopTermT(
+                                  Term(
+                                    MulopFactorF(
+                                      FactorE(
+                                        FactorNum(
+                                         0
+                                        ) [FactorNum]
+                                      ) [FactorE]
+                                    ) [MulopFactorF]
+                                  ) [Term]
+                                ) [AddopTermT]
+                              ) [Expr1]
+                            ) [DesignatorStA]
+                          ) [DesignatorStAAE]
+                        ) [StatementDS]
+                      ) [StatementMDR]
+                      StatementDoWhile(
+                        DoSt(
+                        ) [DoSt]
+                        StatementBrace(
+                          StatementMDR(
+                            StatementMDE(
+                            ) [StatementMDE]
+                            StatementDS(
+                              DesignatorStMeth(
+                                DesignatorOA(
+                                  DesignatorEl(
+                                    DesignatorAN(
+                                     predmeti
+                                    ) [DesignatorAN]
+                                    Expr1(
+                                      AddopTermT(
+                                        Term(
+                                          MulopFactorF(
+                                            FactorE(
+                                              FactorDes(
+                                                DesignatorV(
+                                                 i
+                                                ) [DesignatorV]
+                                              ) [FactorDes]
+                                            ) [FactorE]
+                                          ) [MulopFactorF]
+                                        ) [Term]
+                                      ) [AddopTermT]
+                                    ) [Expr1]
+                                  ) [DesignatorEl]
+                                  DesignatorDot(
+                                   postaviTezinu
+                                  ) [DesignatorDot]
+                                ) [DesignatorOA]
+                                ActParsDSAP(
+                                  ActPars(
+                                    Expr1(
+                                      AddopTermT(
+                                        Term(
+                                          MulopFactorF(
+                                            FactorE(
+                                              FactorDes(
+                                                DesignatorV(
+                                                 t
+                                                ) [DesignatorV]
+                                              ) [FactorDes]
+                                            ) [FactorE]
+                                          ) [MulopFactorF]
+                                        ) [Term]
+                                      ) [AddopTermT]
+                                    ) [Expr1]
+                                    ExprEndE(
+                                    ) [ExprEndE]
+                                  ) [ActPars]
+                                ) [ActParsDSAP]
+                              ) [DesignatorStMeth]
+                            ) [StatementDS]
+                          ) [StatementMDR]
+                        ) [StatementBrace]
+                        While(
+                        ) [While]
+                        DoWhileDS(
+                          Condition(
+                            ConditionEndE(
+                              CondTerm(
+                                CondTermEndE(
+                                  CondFactR(
+                                    Expr1(
+                                      AddopTermT(
+                                        Term(
+                                          MulopFactorF(
+                                            FactorE(
+                                              FactorDes(
+                                                DesignatorV(
+                                                 i
+                                                ) [DesignatorV]
+                                              ) [FactorDes]
+                                            ) [FactorE]
+                                          ) [MulopFactorF]
+                                        ) [Term]
+                                      ) [AddopTermT]
+                                    ) [Expr1]
+                                    RelopLT(
+                                    ) [RelopLT]
+                                    Expr1(
+                                      AddopTermT(
+                                        Term(
+                                          MulopFactorF(
+                                            FactorE(
+                                              FactorNum(
+                                               5
+                                              ) [FactorNum]
+                                            ) [FactorE]
+                                          ) [MulopFactorF]
+                                        ) [Term]
+                                      ) [AddopTermT]
+                                    ) [Expr1]
+                                  ) [CondFactR]
+                                ) [CondTermEndE]
+                              ) [CondTerm]
+                            ) [ConditionEndE]
+                          ) [Condition]
+                          DesignatorStInc(
+                            DesignatorV(
+                             i
+                            ) [DesignatorV]
+                          ) [DesignatorStInc]
+                        ) [DoWhileDS]
+                      ) [StatementDoWhile]
+                    ) [StatementMDR]
+                    StatementDS(
+                      DesignatorStAAE(
+                        DesignatorV(
+                         zapreminaS
+                        ) [DesignatorV]
+                        Assignop(
+                        ) [Assignop]
+                        DesignatorStA(
+                          Expr1(
+                            AddopTermT(
+                              Term(
+                                MulopFactorF(
+                                  FactorE(
+                                    FactorNum(
+                                     0
+                                    ) [FactorNum]
+                                  ) [FactorE]
+                                ) [MulopFactorF]
+                              ) [Term]
+                            ) [AddopTermT]
+                          ) [Expr1]
+                        ) [DesignatorStA]
+                      ) [DesignatorStAAE]
+                    ) [StatementDS]
+                  ) [StatementMDR]
+                  StatementDS(
+                    DesignatorStAAE(
+                      DesignatorV(
+                       tezinaS
+                      ) [DesignatorV]
+                      Assignop(
+                      ) [Assignop]
+                      DesignatorStA(
+                        Expr1(
+                          AddopTermT(
+                            Term(
+                              MulopFactorF(
+                                FactorE(
+                                  FactorNum(
+                                   0
+                                  ) [FactorNum]
+                                ) [FactorE]
+                              ) [MulopFactorF]
+                            ) [Term]
+                          ) [AddopTermT]
+                        ) [Expr1]
+                      ) [DesignatorStA]
+                    ) [DesignatorStAAE]
+                  ) [StatementDS]
+                ) [StatementMDR]
+                StatementDS(
+                  DesignatorStAAE(
+                    DesignatorV(
+                     i
+                    ) [DesignatorV]
+                    Assignop(
+                    ) [Assignop]
+                    DesignatorStA(
+                      Expr1(
+                        AddopTermT(
+                          Term(
+                            MulopFactorF(
+                              FactorE(
+                                FactorNum(
+                                 0
+                                ) [FactorNum]
+                              ) [FactorE]
+                            ) [MulopFactorF]
+                          ) [Term]
+                        ) [AddopTermT]
+                      ) [Expr1]
+                    ) [DesignatorStA]
+                  ) [DesignatorStAAE]
+                ) [StatementDS]
+              ) [StatementMDR]
+              StatementDoWhile(
+                DoSt(
+                ) [DoSt]
+                StatementBrace(
+                  StatementMDR(
+                    StatementMDR(
+                      StatementMDR(
+                        StatementMDR(
+                          StatementMDR(
+                            StatementMDR(
+                              StatementMDE(
+                              ) [StatementMDE]
+                              StatementIfElse(
+                                Condition(
+                                  ConditionEndE(
+                                    CondTerm(
+                                      CondTermEndE(
+                                        CondFactR(
+                                          Expr1(
+                                            AddopTermT(
+                                              Term(
+                                                MulopFactorR(
+                                                  MulopFactorF(
+                                                    FactorE(
+                                                      FactorDes(
+                                                        DesignatorV(
+                                                         i
+                                                        ) [DesignatorV]
+                                                      ) [FactorDes]
+                                                    ) [FactorE]
+                                                  ) [MulopFactorF]
+                                                  MulopM(
+                                                  ) [MulopM]
+                                                  FactorE(
+                                                    FactorNum(
+                                                     2
+                                                    ) [FactorNum]
+                                                  ) [FactorE]
+                                                ) [MulopFactorR]
+                                              ) [Term]
+                                            ) [AddopTermT]
+                                          ) [Expr1]
+                                          RelopEQ(
+                                          ) [RelopEQ]
+                                          Expr1(
+                                            AddopTermT(
+                                              Term(
+                                                MulopFactorF(
+                                                  FactorE(
+                                                    FactorNum(
+                                                     1
+                                                    ) [FactorNum]
+                                                  ) [FactorE]
+                                                ) [MulopFactorF]
+                                              ) [Term]
+                                            ) [AddopTermT]
+                                          ) [Expr1]
+                                        ) [CondFactR]
+                                      ) [CondTermEndE]
+                                    ) [CondTerm]
+                                  ) [ConditionEndE]
+                                ) [Condition]
+                                StatementBrace(
+                                  StatementMDR(
+                                    StatementMDR(
+                                      StatementMDE(
+                                      ) [StatementMDE]
+                                      StatementDS(
+                                        DesignatorStInc(
+                                          DesignatorV(
+                                           i
+                                          ) [DesignatorV]
+                                        ) [DesignatorStInc]
+                                      ) [StatementDS]
+                                    ) [StatementMDR]
+                                    StatementContinue(
+                                    ) [StatementContinue]
+                                  ) [StatementMDR]
+                                ) [StatementBrace]
+                                ElseStE(
+                                ) [ElseStE]
+                              ) [StatementIfElse]
+                            ) [StatementMDR]
+                            StatementIfElse(
+                              Condition(
+                                ConditionEndE(
+                                  CondTerm(
+                                    CondTermEndE(
+                                      CondFactR(
+                                        Expr1(
+                                          AddopTermT(
+                                            Term(
+                                              MulopFactorF(
+                                                FactorE(
+                                                  FactorDes(
+                                                    DesignatorV(
+                                                     i
+                                                    ) [DesignatorV]
+                                                  ) [FactorDes]
+                                                ) [FactorE]
+                                              ) [MulopFactorF]
+                                            ) [Term]
+                                          ) [AddopTermT]
+                                        ) [Expr1]
+                                        RelopEQ(
+                                        ) [RelopEQ]
+                                        Expr1(
+                                          AddopTermT(
+                                            Term(
+                                              MulopFactorF(
+                                                FactorE(
+                                                  FactorNum(
+                                                   6
+                                                  ) [FactorNum]
+                                                ) [FactorE]
+                                              ) [MulopFactorF]
+                                            ) [Term]
+                                          ) [AddopTermT]
+                                        ) [Expr1]
+                                      ) [CondFactR]
+                                    ) [CondTermEndE]
+                                  ) [CondTerm]
+                                ) [ConditionEndE]
+                              ) [Condition]
+                              StatementBrace(
+                                StatementMDR(
+                                  StatementMDE(
+                                  ) [StatementMDE]
+                                  StatementBreak(
+                                  ) [StatementBreak]
+                                ) [StatementMDR]
+                              ) [StatementBrace]
+                              ElseStE(
+                              ) [ElseStE]
+                            ) [StatementIfElse]
+                          ) [StatementMDR]
+                          StatementDS(
+                            DesignatorStAAE(
+                              DesignatorV(
+                               zapreminaS
+                              ) [DesignatorV]
+                              Assignop(
+                              ) [Assignop]
+                              DesignatorStA(
+                                Expr1(
+                                  AddopTermR(
+                                    AddopTermT(
+                                      Term(
+                                        MulopFactorF(
+                                          FactorE(
+                                            FactorDes(
+                                              DesignatorV(
+                                               zapreminaS
+                                              ) [DesignatorV]
+                                            ) [FactorDes]
+                                          ) [FactorE]
+                                        ) [MulopFactorF]
+                                      ) [Term]
+                                    ) [AddopTermT]
+                                    AddopP(
+                                    ) [AddopP]
+                                    Term(
+                                      MulopFactorF(
+                                        FactorE(
+                                          FactorMeth(
+                                            DesignatorOA(
+                                              DesignatorEl(
+                                                DesignatorAN(
+                                                 predmeti
+                                                ) [DesignatorAN]
+                                                Expr1(
+                                                  AddopTermT(
+                                                    Term(
+                                                      MulopFactorF(
+                                                        FactorE(
+                                                          FactorDes(
+                                                            DesignatorV(
+                                                             i
+                                                            ) [DesignatorV]
+                                                          ) [FactorDes]
+                                                        ) [FactorE]
+                                                      ) [MulopFactorF]
+                                                    ) [Term]
+                                                  ) [AddopTermT]
+                                                ) [Expr1]
+                                              ) [DesignatorEl]
+                                              DesignatorDot(
+                                               zapremina
+                                              ) [DesignatorDot]
+                                            ) [DesignatorOA]
+                                            ActParsDSE(
+                                            ) [ActParsDSE]
+                                          ) [FactorMeth]
+                                        ) [FactorE]
+                                      ) [MulopFactorF]
+                                    ) [Term]
+                                  ) [AddopTermR]
+                                ) [Expr1]
+                              ) [DesignatorStA]
+                            ) [DesignatorStAAE]
+                          ) [StatementDS]
+                        ) [StatementMDR]
+                        StatementDS(
+                          DesignatorStAAE(
+                            DesignatorV(
+                             tezinaS
+                            ) [DesignatorV]
+                            Assignop(
+                            ) [Assignop]
+                            DesignatorStA(
+                              Expr1(
+                                AddopTermR(
+                                  AddopTermT(
+                                    Term(
+                                      MulopFactorF(
+                                        FactorE(
+                                          FactorDes(
+                                            DesignatorV(
+                                             tezinaS
+                                            ) [DesignatorV]
+                                          ) [FactorDes]
+                                        ) [FactorE]
+                                      ) [MulopFactorF]
+                                    ) [Term]
+                                  ) [AddopTermT]
+                                  AddopP(
+                                  ) [AddopP]
+                                  Term(
+                                    MulopFactorF(
+                                      FactorE(
+                                        FactorMeth(
+                                          DesignatorOA(
+                                            DesignatorEl(
+                                              DesignatorAN(
+                                               predmeti
+                                              ) [DesignatorAN]
+                                              Expr1(
+                                                AddopTermT(
+                                                  Term(
+                                                    MulopFactorF(
+                                                      FactorE(
+                                                        FactorDes(
+                                                          DesignatorV(
+                                                           i
+                                                          ) [DesignatorV]
+                                                        ) [FactorDes]
+                                                      ) [FactorE]
+                                                    ) [MulopFactorF]
+                                                  ) [Term]
+                                                ) [AddopTermT]
+                                              ) [Expr1]
+                                            ) [DesignatorEl]
+                                            DesignatorDot(
+                                             Q
+                                            ) [DesignatorDot]
+                                          ) [DesignatorOA]
+                                          ActParsDSE(
+                                          ) [ActParsDSE]
+                                        ) [FactorMeth]
+                                      ) [FactorE]
+                                    ) [MulopFactorF]
+                                  ) [Term]
+                                ) [AddopTermR]
+                              ) [Expr1]
+                            ) [DesignatorStA]
+                          ) [DesignatorStAAE]
+                        ) [StatementDS]
+                      ) [StatementMDR]
+                      StatementDS(
+                        DesignatorStMeth(
+                          DesignatorV(
+                           ispis
+                          ) [DesignatorV]
+                          ActParsDSAP(
+                            ActPars(
+                              Expr1(
+                                AddopTermT(
+                                  Term(
+                                    MulopFactorF(
+                                      FactorE(
+                                        FactorDes(
+                                          DesignatorA(
+                                            DesignatorAN(
+                                             predmeti
+                                            ) [DesignatorAN]
+                                            Expr1(
+                                              AddopTermT(
+                                                Term(
+                                                  MulopFactorF(
+                                                    FactorE(
+                                                      FactorDes(
+                                                        DesignatorV(
+                                                         i
+                                                        ) [DesignatorV]
+                                                      ) [FactorDes]
+                                                    ) [FactorE]
+                                                  ) [MulopFactorF]
+                                                ) [Term]
+                                              ) [AddopTermT]
+                                            ) [Expr1]
+                                          ) [DesignatorA]
+                                        ) [FactorDes]
+                                      ) [FactorE]
+                                    ) [MulopFactorF]
+                                  ) [Term]
+                                ) [AddopTermT]
+                              ) [Expr1]
+                              ExprEndE(
+                              ) [ExprEndE]
+                            ) [ActPars]
+                          ) [ActParsDSAP]
+                        ) [DesignatorStMeth]
+                      ) [StatementDS]
+                    ) [StatementMDR]
+                    StatementDS(
+                      DesignatorStInc(
+                        DesignatorV(
+                         i
+                        ) [DesignatorV]
+                      ) [DesignatorStInc]
+                    ) [StatementDS]
+                  ) [StatementMDR]
+                ) [StatementBrace]
+                While(
+                ) [While]
+                DoWhileE(
+                ) [DoWhileE]
+              ) [StatementDoWhile]
+            ) [StatementMDR]
+            StatementDS(
+              DesignatorStAAE(
+                DesignatorV(
+                 zapreminaK
+                ) [DesignatorV]
+                Assignop(
+                ) [Assignop]
+                DesignatorStA(
+                  Expr1(
+                    AddopTermT(
+                      Term(
+                        MulopFactorF(
+                          FactorE(
+                            FactorNum(
+                             0
+                            ) [FactorNum]
+                          ) [FactorE]
+                        ) [MulopFactorF]
+                      ) [Term]
+                    ) [AddopTermT]
+                  ) [Expr1]
+                ) [DesignatorStA]
+              ) [DesignatorStAAE]
+            ) [StatementDS]
+          ) [StatementMDR]
+          StatementDS(
+            DesignatorStAAE(
+              DesignatorV(
+               tezinaK
+              ) [DesignatorV]
+              Assignop(
+              ) [Assignop]
+              DesignatorStA(
+                Expr1(
+                  AddopTermT(
+                    Term(
+                      MulopFactorF(
+                        FactorE(
+                          FactorNum(
+                           0
+                          ) [FactorNum]
+                        ) [FactorE]
+                      ) [MulopFactorF]
+                    ) [Term]
+                  ) [AddopTermT]
+                ) [Expr1]
+              ) [DesignatorStA]
+            ) [DesignatorStAAE]
+          ) [StatementDS]
+        ) [StatementMDR]
+        StatementDS(
+          DesignatorStAAE(
+            DesignatorV(
+             i
+            ) [DesignatorV]
+            Assignop(
+            ) [Assignop]
+            DesignatorStA(
+              Expr1(
+                AddopTermT(
+                  Term(
+                    MulopFactorF(
+                      FactorE(
+                        FactorNum(
+                         0
+                        ) [FactorNum]
+                      ) [FactorE]
+                    ) [MulopFactorF]
+                  ) [Term]
+                ) [AddopTermT]
+              ) [Expr1]
+            ) [DesignatorStA]
+          ) [DesignatorStAAE]
+        ) [StatementDS]
+      ) [StatementMDR]
+    ) [MethodDecl]
+  ) [MethodDeclR]
+) [Program]
+INFO  15:21:47,445 - =====================================================================
+ERROR 15:21:47,460 - Vec definisana metoda: zapremina na liniji 33
+ERROR 15:21:47,460 - Return ne vraca ispravan tip vrednosti u metodi noObj na liniji 37
+ERROR 15:21:47,460 - Nije poslat tacan broj argumenata funkciji Q na liniji 63
+ERROR 15:21:47,460 - Nije poslat tacan broj argumenata funkciji zapremina na liniji 64

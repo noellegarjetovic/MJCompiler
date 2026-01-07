@@ -1,0 +1,16 @@
+program p
+set s;
+int a[];
+{
+    void main() {
+        
+        a = new int[3];
+        a[0] = 5;
+        a[1] = 6;
+        a[2] = 7;
+
+        s = new set[5];
+        addAll(s, a);
+        print(s);
+    }
+}

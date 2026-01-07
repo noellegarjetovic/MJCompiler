@@ -1,0 +1,7 @@
+program p {
+    
+    set getSet() { return s; }
+    void main() set s, t;{  
+        getSet = t union s;   
+    }
+}

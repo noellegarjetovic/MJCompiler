@@ -1,0 +1,11 @@
+program p 
+class C { 
+    int x;{
+    void method() { 
+        this = new C();  
+    }
+    }
+}
+{
+    void main() {}
+}

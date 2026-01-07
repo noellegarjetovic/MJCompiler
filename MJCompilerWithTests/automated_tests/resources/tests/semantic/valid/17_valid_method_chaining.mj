@@ -1,0 +1,20 @@
+program p 
+class B {{
+    int getValue() {
+        return 42;
+    }
+    }
+}
+class A {{
+    B getB() {
+        return new B();
+    }
+    }
+}
+
+{
+    void main() B a;int val;{ 
+        a = new B();
+        print(a.getValue());
+    }
+}

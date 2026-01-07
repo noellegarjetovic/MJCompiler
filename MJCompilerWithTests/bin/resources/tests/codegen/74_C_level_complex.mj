@@ -1,0 +1,125 @@
+program p
+
+const int two = 2;
+
+class Predmet {
+    int tezina;
+    char vrsta;{
+
+    void setTezina(int t) { tezina = t; }
+
+    int zapremina() { return 1; }   // baza
+    int Q() { return zapremina() * tezina; }
+
+    void setVrsta(char v) { vrsta = v; }
+    char getVrsta() { return vrsta; }
+
+    void ispisi() {
+        print(vrsta);
+        print(Q());
+    }}
+}
+
+class Sfera extends Predmet {
+    int r;{
+
+    void setR(int rr) { r = rr; }
+
+    int zapremina() {
+        // bez deljenja, cist int codegen
+        return r * r * r;
+    }}
+}
+
+class Kvadar extends Predmet {
+    int a; int b; int c;
+{
+    void setABC(int aa, int bb, int cc) { a = aa; b = bb; c = cc; }
+
+    int zapremina() {
+        return a * b * c;
+    }}
+}
+
+interface Displayable {
+    void display();
+    int height();
+}
+
+class Dot extends Displayable {
+    int h;
+{
+    void display() { print('O');  }
+    int height() { return h; }}
+}
+
+class Dash extends Displayable {
+    int h;
+{
+    void display() { print('-');  }
+    int height() { return h; }}
+}
+
+{
+    void dump(Predmet p) {
+        p.ispisi();
+        
+    }
+
+    void main() 
+    Sfera s;
+    Kvadar k;
+    Predmet items[];
+    int i;
+    int t;
+    Displayable d;
+    {
+
+        // alokacija niza bazne klase
+        items = new Predmet[4];
+
+        // popunjavanje konkretnim objektima
+        s = new Sfera(); 
+        s.setR(2); 
+        s.setVrsta('s'); 
+        items[0] = s;
+
+        k = new Kvadar(); 
+        k.setABC(2,2,2); 
+        k.setVrsta('k'); 
+        items[1] = k;
+
+        s = new Sfera(); 
+        s.setR(3); 
+        s.setVrsta('s'); 
+        items[2] = s;
+
+        k = new Kvadar(); 
+        k.setABC(1,2,3); 
+        k.setVrsta('k'); 
+        items[3] = k;
+
+        // deterministička tezina (bez read)
+        t = two;
+
+        i = 0;
+        do {
+            items[i].setTezina(t);
+        } while (i < 3, i++);
+
+        // virtualni pozivi preko bazne reference
+        i = 0;
+        do {
+            dump(items[i]);
+        } while (i < 3, i++);
+
+        // interfejs reference + virtual dispatch
+        d = new Dot();
+        print(d.height()); 
+        d.display();
+
+        d = new Dash();
+        print(d.height()); 
+        d.display();
+    }
+}

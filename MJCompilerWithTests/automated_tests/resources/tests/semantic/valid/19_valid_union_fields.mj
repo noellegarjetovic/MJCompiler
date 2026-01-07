@@ -1,0 +1,11 @@
+program p 
+set globalSet;
+class Container {
+    set data;
+}
+{
+    void main() Container c;{ 
+        c = new Container();
+        globalSet = c.data union globalSet;
+    }
+}

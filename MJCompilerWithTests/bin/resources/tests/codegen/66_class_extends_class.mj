@@ -1,0 +1,18 @@
+program p
+
+class A {{
+    int get() {
+        return 1;
+    }}
+}
+
+class B extends A {
+}
+
+{
+    void main() B b;{
+        
+        b = new B();
+        print(b.get());
+    }
+}

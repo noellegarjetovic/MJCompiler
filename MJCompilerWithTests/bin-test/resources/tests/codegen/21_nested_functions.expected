@@ -1,0 +1,34 @@
+enter 1 1
+load_0
+const_2
+mul
+exit
+return
+exit
+return
+enter 1 1
+load_0
+const_3
+add
+exit
+return
+exit
+return
+enter 0 0
+const_4
+call -24 (=82)
+call -17 (=92)
+call -30 (=82)
+putstatic 0
+getstatic 0
+const_0
+print
+const_1
+call -42 (=82)
+const_2
+call -36 (=92)
+add
+const_0
+print
+exit
+return

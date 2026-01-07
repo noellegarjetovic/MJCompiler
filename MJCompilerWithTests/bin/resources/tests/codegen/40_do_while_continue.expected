@@ -1,0 +1,24 @@
+enter 0 0
+const_0
+putstatic 0
+getstatic 0
+const_1
+add
+putstatic 0
+getstatic 0
+const_2
+jne 6
+jmp 6
+jmp 6
+jmp 8
+getstatic 0
+const_0
+print
+getstatic 0
+const_4
+jge 6
+jmp 6
+jmp 6
+jmp -42
+exit
+return

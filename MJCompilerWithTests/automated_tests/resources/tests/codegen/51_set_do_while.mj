@@ -1,0 +1,14 @@
+program p
+{
+    void main() set s; int i;{
+        s = new set[5];
+        i = 0;
+
+        do {
+            add(s, i);
+            i = i + 1;
+        } while (i < 3);
+
+        print(s);
+    }
+}

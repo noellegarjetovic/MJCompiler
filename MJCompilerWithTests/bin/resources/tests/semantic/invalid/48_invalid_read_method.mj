@@ -1,0 +1,6 @@
+program p {
+    int getValue() { return 5; }
+    void main() { 
+        read(getValue); 
+    }
+}

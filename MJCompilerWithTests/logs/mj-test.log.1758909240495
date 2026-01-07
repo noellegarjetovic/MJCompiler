@@ -1,0 +1,88 @@
+INFO  19:51:17,012 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJCompiler\test\program.mj
+INFO  19:51:17,052 - #2 program
+INFO  19:51:17,052 - #45 test302
+INFO  19:51:17,052 - #24 {
+INFO  19:51:17,054 - #7 void
+INFO  19:51:17,054 - #45 main
+INFO  19:51:17,054 - #20 (
+INFO  19:51:17,055 - #21 )
+INFO  19:51:17,055 - #24 {
+INFO  19:51:17,056 - #5 print
+INFO  19:51:17,057 - #20 (
+INFO  19:51:17,057 - #45 ord
+INFO  19:51:17,057 - #20 (
+INFO  19:51:17,058 - #48 a
+INFO  19:51:17,058 - #21 )
+INFO  19:51:17,061 - #21 )
+INFO  19:51:17,062 - #17 ;
+INFO  19:51:17,062 - #25 }
+INFO  19:51:17,062 - #25 }
+INFO  19:51:17,065 - Program(
+  ProgramName(
+   test302
+  ) [ProgramName]
+  ConVarE(
+  ) [ConVarE]
+  MethodDeclR(
+    MethodDeclE(
+    ) [MethodDeclE]
+    MethodDecl(
+      MethodSignature(
+        MethodSignatureV(
+         main
+        ) [MethodSignatureV]
+        FormParsMSE(
+        ) [FormParsMSE]
+      ) [MethodSignature]
+      VarMDE(
+      ) [VarMDE]
+      StatementMDR(
+        StatementMDE(
+        ) [StatementMDE]
+        StatementPrint1(
+          Expr1(
+            AddopTermT(
+              Term(
+                MulopFactorF(
+                  FactorE(
+                    FactorMeth(
+                      FunctionName(
+                        DesignatorV(
+                         ord
+                        ) [DesignatorV]
+                      ) [FunctionName]
+                      ActParsDSAP(
+                        ActPars(
+                          FirstActPars(
+                            Expr1(
+                              AddopTermT(
+                                Term(
+                                  MulopFactorF(
+                                    FactorE(
+                                      FactorChar(
+                                       a
+                                      ) [FactorChar]
+                                    ) [FactorE]
+                                  ) [MulopFactorF]
+                                ) [Term]
+                              ) [AddopTermT]
+                            ) [Expr1]
+                          ) [FirstActPars]
+                          ExprEndE(
+                          ) [ExprEndE]
+                        ) [ActPars]
+                      ) [ActParsDSAP]
+                    ) [FactorMeth]
+                  ) [FactorE]
+                ) [MulopFactorF]
+              ) [Term]
+            ) [AddopTermT]
+          ) [Expr1]
+        ) [StatementPrint1]
+      ) [StatementMDR]
+    ) [MethodDecl]
+  ) [MethodDeclR]
+) [Program]
+INFO  19:51:17,065 - =====================================================================
+INFO  19:51:17,071 - =====================================================================
+INFO  19:51:17,075 - Generisanje uspesno zavrseno

@@ -1,0 +1,55 @@
+enter 1 2
+enter 2 2
+const_3
+exit
+return
+exit
+return
+enter 0 1
+const 102
+putstatic 0
+const_m1
+putstatic 1
+const 82
+putstatic 2
+const -2
+putstatic 3
+const 102
+putstatic 4
+const_m1
+putstatic 5
+const 85
+putstatic 6
+const -2
+putstatic 7
+new 4
+dup
+const_4
+putfield 0
+store_0
+load_0
+dup
+load_0
+dup
+const_5
+dup_x1
+pop
+getfield 0
+invokevirtual f
+dup_x1
+pop
+getfield 0
+invokevirtual f
+const_2
+jle 6 
+jmp 6 
+jmp 9 
+const_1
+const_0
+print
+jmp 6
+const_0
+const_0
+print
+exit
+return

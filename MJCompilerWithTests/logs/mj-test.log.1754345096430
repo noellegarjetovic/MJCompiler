@@ -1,0 +1,111 @@
+INFO  00:04:42,846 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJProject\test\program.mj
+INFO  00:04:42,891 - #2 program
+INFO  00:04:42,892 - #26 test301
+INFO  00:04:42,892 - #3 const
+INFO  00:04:42,893 - #26 int
+INFO  00:04:42,894 - #26 nula
+INFO  00:04:42,894 - #14 =
+INFO  00:04:42,894 - #27 6
+INFO  00:04:42,894 - #17 ;
+INFO  00:04:42,896 - #26 int
+INFO  00:04:42,898 - #26 nina
+INFO  00:04:42,898 - #18 ,
+INFO  00:04:42,899 - #26 petar
+INFO  00:04:42,899 - #22 [
+INFO  00:04:42,899 - #23 ]
+INFO  00:04:42,899 - #18 ,
+INFO  00:04:42,899 - #26 janko
+INFO  00:04:42,899 - #17 ;
+INFO  00:04:42,899 - #26 bool
+INFO  00:04:42,901 - #26 jed
+INFO  00:04:42,901 - #17 ;
+INFO  00:04:42,901 - #26 char
+INFO  00:04:42,902 - #26 bosko
+INFO  00:04:42,902 - #17 ;
+INFO  00:04:42,902 - #24 {
+INFO  00:04:42,902 - #7 void
+INFO  00:04:42,902 - #26 mainnn
+INFO  00:04:42,902 - #20 (
+INFO  00:04:42,902 - #21 )
+INFO  00:04:42,902 - #24 {
+INFO  00:04:42,905 - #25 }
+INFO  00:04:42,905 - #25 }
+INFO  00:04:42,908 - Program(
+  ProgramI(
+   test301
+  ) [ProgramI]
+  ConVarV(
+    ConVarV(
+      ConVarV(
+        ConVarC(
+          ConVarE(
+          ) [ConVarE]
+          ConC(
+            Type(
+             int
+            ) [Type]
+           nula
+            NumCharBoolN(
+             6
+            ) [NumCharBoolN]
+            ConEndE(
+            ) [ConEndE]
+          ) [ConC]
+        ) [ConVarC]
+        Var(
+          Type(
+           int
+          ) [Type]
+          VarVG(
+           nina
+          ) [VarVG]
+          VarEndR(
+            VarEndR(
+              VarEndE(
+              ) [VarEndE]
+              VarAG(
+               petar
+              ) [VarAG]
+            ) [VarEndR]
+            VarVG(
+             janko
+            ) [VarVG]
+          ) [VarEndR]
+        ) [Var]
+      ) [ConVarV]
+      Var(
+        Type(
+         bool
+        ) [Type]
+        VarVG(
+         jed
+        ) [VarVG]
+        VarEndE(
+        ) [VarEndE]
+      ) [Var]
+    ) [ConVarV]
+    Var(
+      Type(
+       char
+      ) [Type]
+      VarVG(
+       bosko
+      ) [VarVG]
+      VarEndE(
+      ) [VarEndE]
+    ) [Var]
+  ) [ConVarV]
+  MethodDecl(
+    MethodSignature(
+     mainnn
+    ) [MethodSignature]
+    VarMDE(
+    ) [VarMDE]
+    StatementMDE(
+    ) [StatementMDE]
+  ) [MethodDecl]
+) [Program]
+INFO  00:04:42,908 - =====================================================================
+ERROR 00:04:42,918 - Neadekvatno definisana metoda: mainnn na liniji 10
+INFO  00:04:42,919 - =====================================================================
+INFO  00:04:42,919 - Parsiranje NIJE uspesno zavrsseno

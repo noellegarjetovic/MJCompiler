@@ -1,0 +1,10 @@
+program p
+int i;
+{
+    void main() {
+        i = 0;
+        do {
+            print(i);
+        } while (i < 3, i = i + 1);
+    }
+}

@@ -1,0 +1,12 @@
+program p 
+class C {
+    int arrayField[];
+    set setField;
+}
+{
+    void main() C obj;{ 
+        obj = new C();
+        read(obj.arrayField); 
+        read(obj.setField);    
+    }
+}

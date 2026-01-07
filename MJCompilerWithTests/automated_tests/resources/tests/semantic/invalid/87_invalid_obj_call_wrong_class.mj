@@ -1,0 +1,9 @@
+program p 
+class Wrong { int y; }
+class C { int x; }
+{
+    void main() C obj;{ 
+        obj = new C();
+        obj.y = 5;
+    }
+}

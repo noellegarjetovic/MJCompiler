@@ -1,0 +1,167 @@
+INFO  15:52:18,828 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJProject\test\program.mj
+INFO  15:52:18,877 - #2 program
+INFO  15:52:18,877 - #26 test301
+INFO  15:52:18,879 - #3 const
+INFO  15:52:18,881 - #26 int
+INFO  15:52:18,881 - #26 pi
+INFO  15:52:18,882 - #14 =
+INFO  15:52:18,882 - #27 3
+INFO  15:52:18,882 - #17 ;
+INFO  15:52:18,884 - #26 int
+INFO  15:52:18,885 - #26 x
+INFO  15:52:18,885 - #18 ,
+INFO  15:52:18,886 - #26 y
+INFO  15:52:18,886 - #22 [
+INFO  15:52:18,887 - #23 ]
+INFO  15:52:18,887 - #17 ;
+INFO  15:52:18,887 - #24 {
+INFO  15:52:18,889 - #7 void
+INFO  15:52:18,889 - #26 main
+INFO  15:52:18,889 - #20 (
+INFO  15:52:18,889 - #21 )
+INFO  15:52:18,889 - #26 int
+INFO  15:52:18,892 - #26 a
+INFO  15:52:18,892 - #18 ,
+INFO  15:52:18,893 - #26 b
+INFO  15:52:18,893 - #17 ;
+INFO  15:52:18,893 - #26 char
+INFO  15:52:18,894 - #26 carr
+INFO  15:52:18,894 - #22 [
+INFO  15:52:18,894 - #23 ]
+INFO  15:52:18,894 - #17 ;
+INFO  15:52:18,895 - #24 {
+INFO  15:52:18,895 - #26 a
+INFO  15:52:18,895 - #14 =
+INFO  15:52:18,896 - #10 -
+INFO  15:52:18,897 - #27 5
+INFO  15:52:18,897 - #17 ;
+INFO  15:52:18,900 - #5 print
+INFO  15:52:18,901 - #20 (
+INFO  15:52:18,901 - #26 a
+INFO  15:52:18,901 - #21 )
+INFO  15:52:18,901 - #17 ;
+INFO  15:52:18,901 - #25 }
+INFO  15:52:18,902 - #25 }
+INFO  15:52:18,905 - Program(
+  ProgramI(
+   test301
+  ) [ProgramI]
+  ConVarV(
+    ConVarC(
+      ConVarE(
+      ) [ConVarE]
+      ConC(
+        ConCC(
+          Type(
+           int
+          ) [Type]
+         pi
+          NumCharBoolN(
+           3
+          ) [NumCharBoolN]
+        ) [ConCC]
+        ConEndE(
+        ) [ConEndE]
+      ) [ConC]
+    ) [ConVarC]
+    Var(
+      VarG1V(
+        Type(
+         int
+        ) [Type]
+       x
+      ) [VarG1V]
+      VarEndR(
+        VarEndE(
+        ) [VarEndE]
+        VarAG(
+         y
+        ) [VarAG]
+      ) [VarEndR]
+    ) [Var]
+  ) [ConVarV]
+  MethodDecl(
+    MethodSignature(
+     main
+    ) [MethodSignature]
+    VarMDR(
+      VarMDR(
+        VarMDE(
+        ) [VarMDE]
+        VarL(
+          Type(
+           int
+          ) [Type]
+          VarVL(
+           a
+          ) [VarVL]
+          VarEndRL(
+            VarEndEL(
+            ) [VarEndEL]
+            VarVL(
+             b
+            ) [VarVL]
+          ) [VarEndRL]
+        ) [VarL]
+      ) [VarMDR]
+      VarL(
+        Type(
+         char
+        ) [Type]
+        VarAL(
+         carr
+        ) [VarAL]
+        VarEndEL(
+        ) [VarEndEL]
+      ) [VarL]
+    ) [VarMDR]
+    StatementMDR(
+      StatementMDR(
+        StatementMDE(
+        ) [StatementMDE]
+        StatementDS(
+          DesignatorStA(
+            DesignatorV(
+             a
+            ) [DesignatorV]
+            Assignop(
+            ) [Assignop]
+            Expr(
+              AddopTermT(
+                Term(
+                  MulopFactorF(
+                    FactorM(
+                      FactorNum(
+                       5
+                      ) [FactorNum]
+                    ) [FactorM]
+                  ) [MulopFactorF]
+                ) [Term]
+              ) [AddopTermT]
+            ) [Expr]
+          ) [DesignatorStA]
+        ) [StatementDS]
+      ) [StatementMDR]
+      StatementPrint1(
+        Expr(
+          AddopTermT(
+            Term(
+              MulopFactorF(
+                FactorE(
+                  FactorDes(
+                    DesignatorV(
+                     a
+                    ) [DesignatorV]
+                  ) [FactorDes]
+                ) [FactorE]
+              ) [MulopFactorF]
+            ) [Term]
+          ) [AddopTermT]
+        ) [Expr]
+      ) [StatementPrint1]
+    ) [StatementMDR]
+  ) [MethodDecl]
+) [Program]
+INFO  15:52:18,906 - =====================================================================
+INFO  15:52:18,919 - =====================================================================
+INFO  15:52:18,926 - Generisanje uspesno zavrseno

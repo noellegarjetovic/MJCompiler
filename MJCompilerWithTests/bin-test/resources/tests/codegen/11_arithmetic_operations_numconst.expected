@@ -1,0 +1,100 @@
+enter 0 5
+const_1
+const_2
+add
+store_0
+load_0
+const_0
+print
+const 10
+const_4
+sub
+store_1
+ load_1
+ const_0
+ print
+ const_3
+ const_5
+ mul
+ store_2
+ load_2
+ const_0
+ print
+ const 20
+ const_4
+ div
+ store_3
+ load_3
+ const_0
+ print
+ const 7
+ neg
+ store 4
+ load 4
+ const_0
+ print
+ const_5
+ const 6
+ const_2
+ mul
+ add
+ store_0
+ load_0
+ const_0
+ print
+ const 20
+ const 6
+ const_3
+ div
+ sub
+ store_1
+ load_1
+ const_0
+ print
+ const_2
+ neg
+ const 8
+ mul
+ store_2
+ load_2
+ const_0
+ print
+ const 9
+ const_3
+ div
+ const_2
+ mul
+ store_3
+ load_3
+ const_0
+ print
+ const_1
+ neg
+ const_4
+ const_3
+ mul
+ add
+ store 4
+ load 4
+ const_0
+ print
+ const 50
+ const_5
+ div
+ const_2
+ div
+ store_0
+ load_0
+ const_0
+ print
+ const 7
+ const_3
+ mul
+ const_5
+ sub
+ store_1
+ load_1
+ const_0
+ print
+ exit
+ return

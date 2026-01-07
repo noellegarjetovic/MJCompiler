@@ -1,0 +1,10 @@
+program p
+{
+    void main() set s;{
+        s = new set[5];
+        add(s, 1);
+        add(s, 2);
+        add(s, 3);
+        print(s);
+    }
+}

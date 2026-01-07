@@ -1,0 +1,9 @@
+program p 
+char x[];
+int result;
+{
+	int f(int x){return x;}
+    void main() { 
+        result = f map x; 
+    }
+}

@@ -1,0 +1,210 @@
+INFO  22:10:14,745 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJCompilerC\test\program.mj
+INFO  22:10:14,844 - #2 program
+INFO  22:10:14,844 - #45 p
+INFO  22:10:14,844 - #42 class
+INFO  22:10:14,846 - #45 C
+INFO  22:10:14,846 - #24 {
+INFO  22:10:14,848 - #45 bool
+INFO  22:10:14,850 - #45 x
+INFO  22:10:14,851 - #17 ;
+INFO  22:10:14,852 - #45 int
+INFO  22:10:14,854 - #45 y
+INFO  22:10:14,854 - #17 ;
+INFO  22:10:14,854 - #25 }
+INFO  22:10:14,854 - #45 C
+INFO  22:10:14,855 - #45 obj
+INFO  22:10:14,856 - #17 ;
+INFO  22:10:14,858 - #24 {
+INFO  22:10:14,858 - #7 void
+INFO  22:10:14,860 - #45 main
+INFO  22:10:14,860 - #20 (
+INFO  22:10:14,860 - #21 )
+INFO  22:10:14,861 - #24 {
+INFO  22:10:14,869 - #45 obj
+INFO  22:10:14,871 - #14 =
+INFO  22:10:14,871 - #4 new
+INFO  22:10:14,872 - #45 Point
+INFO  22:10:14,872 - #20 (
+INFO  22:10:14,872 - #21 )
+INFO  22:10:14,874 - #17 ;
+INFO  22:10:14,876 - #45 obj
+INFO  22:10:14,876 - #19 .
+INFO  22:10:14,876 - #45 x
+INFO  22:10:14,876 - #14 =
+INFO  22:10:14,876 - #47 0
+INFO  22:10:14,876 - #17 ;
+INFO  22:10:14,877 - #45 obj
+INFO  22:10:14,877 - #19 .
+INFO  22:10:14,877 - #45 y
+INFO  22:10:14,877 - #14 =
+INFO  22:10:14,877 - #46 20
+INFO  22:10:14,877 - #17 ;
+INFO  22:10:14,877 - #25 }
+INFO  22:10:14,879 - #25 }
+INFO  22:10:14,882 - Program(
+  ProgramName(
+   p
+  ) [ProgramName]
+  ConVarV(
+    ConVarClass(
+      ConVarE(
+      ) [ConVarE]
+      ClassDeclNM(
+        ClassName(
+         C
+          ExtendsE(
+          ) [ExtendsE]
+        ) [ClassName]
+        VarMDR(
+          VarMDR(
+            VarMDE(
+            ) [VarMDE]
+            VarL(
+              Type(
+               bool
+              ) [Type]
+              VarVL(
+               x
+              ) [VarVL]
+              VarEndEL(
+              ) [VarEndEL]
+            ) [VarL]
+          ) [VarMDR]
+          VarL(
+            Type(
+             int
+            ) [Type]
+            VarVL(
+             y
+            ) [VarVL]
+            VarEndEL(
+            ) [VarEndEL]
+          ) [VarL]
+        ) [VarMDR]
+        CloseBraceDerived1(
+        ) [CloseBraceDerived1]
+      ) [ClassDeclNM]
+    ) [ConVarClass]
+    Var(
+      VarG1V(
+        Type(
+         C
+        ) [Type]
+       obj
+      ) [VarG1V]
+      VarEndE(
+      ) [VarEndE]
+    ) [Var]
+  ) [ConVarV]
+  MethodDeclR(
+    MethodDeclE(
+    ) [MethodDeclE]
+    MethodDecl(
+      MethodSignature(
+        MethodSignatureV(
+         main
+        ) [MethodSignatureV]
+        FormParsMSE(
+        ) [FormParsMSE]
+      ) [MethodSignature]
+      VarMDE(
+      ) [VarMDE]
+      StatementMDR(
+        StatementMDR(
+          StatementMDR(
+            StatementMDE(
+            ) [StatementMDE]
+            StatementDS(
+              DesignatorStAAE(
+                DesignatorV(
+                 obj
+                ) [DesignatorV]
+                Assignop(
+                ) [Assignop]
+                DesignatorStA(
+                  Expr1(
+                    AddopTermT(
+                      Term(
+                        MulopFactorF(
+                          FactorE(
+                            FactorNewObject(
+                              Type(
+                               Point
+                              ) [Type]
+                              ActParsDSE(
+                              ) [ActParsDSE]
+                            ) [FactorNewObject]
+                          ) [FactorE]
+                        ) [MulopFactorF]
+                      ) [Term]
+                    ) [AddopTermT]
+                  ) [Expr1]
+                ) [DesignatorStA]
+              ) [DesignatorStAAE]
+            ) [StatementDS]
+          ) [StatementMDR]
+          StatementDS(
+            DesignatorStAAE(
+              DesignatorDot(
+                DesignatorV(
+                 obj
+                ) [DesignatorV]
+               x
+              ) [DesignatorDot]
+              Assignop(
+              ) [Assignop]
+              DesignatorStA(
+                Expr1(
+                  AddopTermT(
+                    Term(
+                      MulopFactorF(
+                        FactorE(
+                          FactorBool(
+                           0
+                          ) [FactorBool]
+                        ) [FactorE]
+                      ) [MulopFactorF]
+                    ) [Term]
+                  ) [AddopTermT]
+                ) [Expr1]
+              ) [DesignatorStA]
+            ) [DesignatorStAAE]
+          ) [StatementDS]
+        ) [StatementMDR]
+        StatementDS(
+          DesignatorStAAE(
+            DesignatorDot(
+              DesignatorV(
+               obj
+              ) [DesignatorV]
+             y
+            ) [DesignatorDot]
+            Assignop(
+            ) [Assignop]
+            DesignatorStA(
+              Expr1(
+                AddopTermT(
+                  Term(
+                    MulopFactorF(
+                      FactorE(
+                        FactorNum(
+                         20
+                        ) [FactorNum]
+                      ) [FactorE]
+                    ) [MulopFactorF]
+                  ) [Term]
+                ) [AddopTermT]
+              ) [Expr1]
+            ) [DesignatorStA]
+          ) [DesignatorStAAE]
+        ) [StatementDS]
+      ) [StatementMDR]
+    ) [MethodDecl]
+  ) [MethodDeclR]
+) [Program]
+INFO  22:10:14,882 - =====================================================================
+ERROR 22:10:14,895 - Ne postojeci tip podatka :Point na liniji 9
+ERROR 22:10:14,896 - Nije ispravna vrednost tipa za kreiranje novog objekta na liniji 9
+ERROR 22:10:14,896 - Pokusaj dodele neodgovarajucem tipu obj na liniji 9
+INFO  22:10:14,896 - =====================================================================
+INFO  22:10:14,897 - Generisanje NIJE uspesno zavrseno

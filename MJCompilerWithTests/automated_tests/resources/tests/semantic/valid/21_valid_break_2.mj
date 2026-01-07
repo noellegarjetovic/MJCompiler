@@ -1,0 +1,17 @@
+program p 
+int i,j;
+{
+    void main() { 
+        i = 0;
+        j = 0;
+        do {
+            do {
+                if (j > 3) {
+                    break; 
+                }
+                j++;
+            } while (j < 5);
+            i++;
+        } while (i < 10);
+    }
+}

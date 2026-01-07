@@ -1,0 +1,405 @@
+package rs.ac.bg.etf.pp1;
+
+import java_cup.runtime.*;
+import org.apache.log4j.*;
+import rs.ac.bg.etf.pp1.ast.*;
+
+parser code {:
+
+	boolean errorDetected;
+
+	Logger log = Logger.getLogger(getClass());
+   
+   
+    // slede redefinisani metodi za prijavu gresaka radi izmene teksta poruke
+     
+    public void report_fatal_error(String message, Object info) throws java.lang.Exception {
+      done_parsing();
+      report_error(message, info);
+    }
+  
+    public void syntax_error(Symbol cur_token) {
+        report_error("\nSintaksna greska", cur_token);
+    }
+  
+    public void unrecovered_syntax_error(Symbol cur_token) throws java.lang.Exception {
+        report_fatal_error("Fatalna greska, parsiranje se ne moze nastaviti", cur_token);
+    }
+
+    public void report_error(String message, Object info) {
+    	errorDetected=true;
+    	StringBuilder msg = new StringBuilder(message); 
+    	if (info instanceof Symbol)
+            msg.append (" na liniji ").append(((Symbol)info).left);
+        log.error(msg.toString());
+    }
+
+
+:}
+
+init with{:
+	errorDetected=false;
+:}
+
+scan with {:
+	Symbol s = this.getScanner().next_token();
+	if (s != null && s.value != null) 
+		log.info(s.toString() + " " + s.value.toString());
+	return s;
+:}
+
+terminal PROG, CONST, NEW, PRINT, READ, VOID, UNION;
+terminal PLUS, MINUS, MUL, DIV, MOD, ASSIGN, INC, DEC;
+terminal SEMICOLON, COMMA, DOT; 
+terminal OPENPAR, CLOSEPAR, OPENBRACKET, CLOSEBRACKET, OPENBRACE, CLOSEBRACE;
+terminal BREAK, ELSE, IF, RETURN, CONTINUE, DO, WHILE, MAP;
+terminal EQ, NE, GT, GE, LT, LE, AND, OR;
+terminal CLASS, EXTENDS, INTERFACE;
+terminal String IDENT;
+terminal Integer NUM, BOOL;
+terminal Character CHAR;
+
+
+
+
+nonterminal Program, ProgramName, Decl, ConstDecl, ConCC, VarDecl, NumCharBool, ConEnd, VarEnd, Do, Else, While;
+nonterminal MethodOption, MethodInterface, Openbrace, CloseBrace, SemiColon;
+nonterminal VarMD, VarL, VarVAL, VarEndL, VarG1, VarVAG, StatementMD, Statement, MethodDecl;
+nonterminal DesignatorStatement, FormPars, FormParsMS, FormParsHelp, DoWhile, ElseSt, CloseScope;
+nonterminal Assignop, Setop, Addop, Mulop, Relop, ActParsOptional, ActPars, ExprEnd, MethodDeclList;
+nonterminal rs.etf.pp1.symboltable.concepts.Struct Factor, FactorU, MulopFactor, Term, AddopTerm, Expr, ExprF, Type, DesignatorStAE, Condition, CondTerm, ConditionEnd, CondFact, CondTermEnd, ConditionErr, InterfaceDecl, ClassDecl, Extends;
+nonterminal rs.etf.pp1.symboltable.concepts.Obj Designator, MethodSignature, DesignatorAN, MethodName, DesignatorOAN, DesignatorON, DesignatorObject, DesignatorEl, ClassName, FunctionName, InterfaceName;
+
+
+
+precedence left ELSE;
+start with Program;
+
+Program ::= (Program) PROG ProgramName Decl OPENBRACE MethodDeclList CLOSEBRACE;
+ProgramName ::= (ProgramName) IDENT;
+
+MethodDeclList ::= (MethodDeclR) MethodDeclList MethodDecl
+				|
+				(MethodDeclE) /* epsilon */;
+
+
+
+Decl ::= (ConVarC) Decl ConstDecl
+			|
+			(ConVarV) Decl VarDecl
+			|
+			(ConVarClass) Decl ClassDecl
+			|
+			(ConVarI) Decl InterfaceDecl
+			|
+			(ConVarE) /* epsilon */
+			;
+			
+ClassDecl ::= (ClassDeclNM) CLASS ClassName OPENBRACE VarMD CloseBrace
+				|
+				(ClassDeclM) CLASS ClassName OPENBRACE VarMD Openbrace MethodDeclList CLOSEBRACE CLOSEBRACE
+				|
+				(ClassDeclError)CLASS ClassName OPENBRACE error:e
+				{: parser.report_error("Oporavak od greske pri deklarisanju polja unutrasnje klase " + eleft, null); :};
+
+CloseBrace ::= (CloseBrace)CLOSEBRACE;
+
+ClassName ::= (ClassName) IDENT:className Extends;
+
+Extends ::= (ExtendsT) EXTENDS Type:parentClassName
+			|
+			(ExtendsE) /* epsilon */
+			|
+			(ExtendsError)error:e
+			{: parser.report_error("Oporavak od greske pri deklaraciji prosirenja natklase " + eleft, null); :}
+			;
+			
+
+Openbrace ::= (Openbrace) OPENBRACE;
+InterfaceDecl ::= (InterfaceDecl) INTERFACE InterfaceName OPENBRACE MethodInterface CLOSEBRACE;
+
+MethodInterface ::= (MethodInterfaceDecl) MethodInterface MethodDecl
+					|
+					(MethodInterfaceSign) MethodInterface MethodSignature CloseScope SEMICOLON
+					|
+					(MethodInterfaceE) /* epsilon */
+					;
+CloseScope ::= (CloseScope) /* epsilon */ ;
+
+InterfaceName ::= (InterfaceName) IDENT;
+			
+ConstDecl ::= (ConC) CONST ConCC ConEnd SEMICOLON;
+
+ConCC ::= (ConCC) Type IDENT ASSIGN NumCharBool;
+
+
+NumCharBool ::= (NumCharBoolN) NUM
+				|
+				(NumCharBoolC) CHAR
+				|
+				(NumCharBoolB) BOOL
+				;
+				
+Type ::= (Type) IDENT:typeName;
+
+ConEnd ::= (ConEndR) ConEnd COMMA IDENT ASSIGN NumCharBool
+			|
+			(ConEndE) /*epsilon*/
+			;
+			
+VarDecl ::= (Var) VarG1 VarEnd SEMICOLON;
+
+VarG1 ::= (VarG1V) Type IDENT
+			|
+			(VarG1A) Type IDENT OPENBRACKET CLOSEBRACKET
+			|
+			(VarErrG1) error:e
+			{: parser.report_error("Oporavak od greske u globalnoj promenljivoj. Linija " + eleft, null); :}
+			;
+
+VarVAG ::= (VarVG) IDENT
+			|
+			(VarAG) IDENT OPENBRACKET CLOSEBRACKET
+			|
+			(VarErr) error:e
+			{: parser.report_error("Oporavak od greske u globalnoj promenljivoj. Linija " + eleft, null); :}
+			;
+			
+
+VarEnd ::= (VarEndR) VarEnd COMMA VarVAG 
+			| 
+			(VarEndE) /* epsilon */
+			;
+			
+MethodName ::= (MethodSignatureV) VOID IDENT
+				|
+				(MethodSignatureT) Type IDENT
+				;
+
+MethodSignature ::= (MethodSignature) MethodName OPENPAR FormParsMS CLOSEPAR;
+
+
+					
+FormParsMS ::= (FormParsMSFP) FormPars
+				|
+				(FormParsMSE) /* epsilon */
+				;
+					
+
+		
+
+MethodDecl ::= (MethodDecl) MethodSignature VarMD OPENBRACE StatementMD CLOSEBRACE;
+
+VarMD ::= (VarMDR) VarMD VarL
+			| 
+			(VarMDE) /* epsilon */
+			;
+
+VarL ::= (VarL) Type VarVAL VarEndL SEMICOLON;
+
+VarVAL ::= (VarVL) IDENT
+			|
+			(VarAL) IDENT OPENBRACKET CLOSEBRACKET
+			;
+
+
+				
+VarEndL ::= (VarEndRL) VarEndL COMMA VarVAL 
+			| 
+			(VarEndEL) /* epsilon */
+			;
+
+StatementMD ::= (StatementMDR) StatementMD Statement
+				|
+				(StatementMDE) /* epsilon */
+				;
+				
+FormPars ::= (FormParsR) FormPars COMMA FormParsHelp
+			|
+			(FormParsE) FormParsHelp
+			;
+
+FormParsHelp ::= (FormParsHelpV) Type IDENT
+				|
+				(FormParsHelpA) Type IDENT OPENBRACKET CLOSEBRACKET
+				|
+				(FormParsError) error:e
+					{: parser.report_error("Oporavak od greske pri deklaraciji formalnog parametra funkcije " + eleft, null); :}
+				;
+				
+
+				
+Statement ::= (StatementDS) DesignatorStatement SEMICOLON
+				|
+				(StatementRead) READ OPENPAR Designator CLOSEPAR SEMICOLON
+				|
+				(StatementPrint1) PRINT OPENPAR Expr CLOSEPAR SEMICOLON
+				|
+				(StatementPrint2) PRINT OPENPAR Expr COMMA NUM CLOSEPAR SEMICOLON
+				|
+				(StatementIfElse) IF OPENPAR Condition CLOSEPAR Statement ElseSt
+				|
+				(StatementIfElseError) IF OPENPAR error:e
+								{: parser.report_error("Oporavak od greske kod logickog izraza if " + eleft, null); :}
+				|
+				(StatementBreak) BREAK SEMICOLON
+				|
+				(StatementContinue) CONTINUE SEMICOLON
+				|
+				(StatementReturnExpr) RETURN Expr SEMICOLON
+				|
+				(StatementReturn) RETURN SEMICOLON
+				|
+				(StatementDoWhileCon) Do Statement While OPENPAR DoWhile CLOSEPAR SEMICOLON
+				|
+				(StatementDoWhile)Do Statement While OPENPAR CLOSEPAR SemiColon
+				|
+				(StatementBrace) OPENBRACE StatementMD CLOSEBRACE
+				;
+				
+SemiColon ::= (SemiColon) SEMICOLON;
+				
+Do ::= (DoSt) DO;
+While ::= (While) WHILE;
+				
+ElseSt ::= (ElseStR) Else Statement
+			|
+			(ElseStE) /* epsilon */;
+Else ::= (Else) ELSE;
+				
+DoWhile ::= (DoWhileC) Condition
+			|
+			(DoWhileDS) Condition COMMA DesignatorStatement
+			;
+
+				
+DesignatorStatement ::= (DesignatorStAAE) Designator Assignop DesignatorStAE
+						|
+						(DesignatorStInc) Designator INC
+						|
+						(DesignatorStDec) Designator DEC
+						|
+						(DesignatorStMeth) FunctionName OPENPAR ActParsOptional CLOSEPAR
+						|
+						(DesignatorStD) Designator Assignop Designator Setop Designator
+						;
+FunctionName ::= (FunctionName) Designator;
+						
+ DesignatorStAE::= (DesignatorStA) Expr
+					;
+
+							
+ActParsOptional ::= (ActParsDSAP) ActPars
+				|
+				(ActParsDSE) /* epsilon */
+				;
+				
+ActPars ::= (ActPars) ExprF ExprEnd;
+ExprF ::= (FirstActPars) Expr;
+
+ExprEnd ::= (ExprEndR) ExprEnd COMMA Expr
+			|
+			(ExprEndE) /* epsilon */
+			;
+
+Condition ::= (Condition) ConditionEnd;
+ConditionEnd ::= (ConditionEndR) ConditionEnd OR CondTerm 
+					|
+					(ConditionEndE) CondTerm
+					;
+					
+CondTerm ::= (CondTerm) CondTermEnd;
+CondTermEnd ::= (CondTermEndR)CondTermEnd AND CondFact 
+					|
+					(CondTermEndE) CondFact
+					;
+					
+CondFact ::= (CondFactE) Expr
+			|
+			(CondFactR) Expr Relop Expr;
+
+				
+Expr ::= (Expr1) AddopTerm
+		|
+		(Expr2) Designator MAP Designator;
+
+
+			
+AddopTerm ::= (AddopTermR) AddopTerm Addop Term
+				|
+				(AddopTermT) Term
+				;
+				
+Term ::= (Term) MulopFactor;
+
+MulopFactor ::= (MulopFactorR) MulopFactor Mulop Factor
+				|
+				(MulopFactorF) Factor
+				;
+
+			
+Factor ::= (FactorM) MINUS FactorU
+			|
+			(FactorE) FactorU
+			;
+FactorU ::= (FactorDes)  Designator 
+			|
+			(FactorMeth)  FunctionName OPENPAR ActParsOptional CLOSEPAR
+			|
+			(FactorNum)  NUM
+			|
+			(FactorChar)  CHAR
+			|
+			(FactorBool)  BOOL
+			|
+			(FactorNew)  NEW Type OPENBRACKET Expr CLOSEBRACKET
+			|
+			(FactorNewObject)  NEW Type OPENPAR ActParsOptional CLOSEPAR
+			|
+			(FactorExp)  OPENPAR Expr CLOSEPAR
+			;
+		
+
+
+Designator ::= (DesignatorV) IDENT
+				|
+				(DesignatorDot) Designator DOT IDENT:rightField
+				|
+				(DesignatorArr) DesignatorOAN OPENBRACKET Expr CLOSEBRACKET;
+
+				
+				
+
+DesignatorOAN ::= (DesignatorOAN) Designator;
+
+
+
+
+Assignop ::= (Assignop) ASSIGN;
+
+Relop ::= (RelopEQ) EQ
+			|
+			(RelopNE) NE
+			|
+			(RelopGT) GT
+			|
+			(RelopGE) GE
+			|
+			(RelopLT) LT
+			|
+			(RelopLE) LE
+			;
+			
+Addop ::= (AddopP) PLUS
+			|
+			(AddopM) MINUS
+			;
+Mulop ::= (MulopMul) MUL
+			|
+			(MulopD) DIV
+			|
+			(MulopM) MOD
+			;
+Setop ::= (SetopU) UNION;
+				
+

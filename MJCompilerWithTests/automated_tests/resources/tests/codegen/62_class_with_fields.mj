@@ -1,0 +1,12 @@
+program p
+class C{
+	int x,y;
+}
+{
+	void main() C c;{
+		c=new C();
+		c.x=5;
+		c.y=6;
+		print(c.x*c.y);
+	}
+}

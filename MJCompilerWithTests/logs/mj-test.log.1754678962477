@@ -1,0 +1,175 @@
+INFO  20:48:19,462 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJProject\test\program.mj
+INFO  20:48:19,509 - #2 program
+INFO  20:48:19,510 - #26 test
+INFO  20:48:19,510 - #3 const
+INFO  20:48:19,512 - #26 int
+INFO  20:48:19,512 - #26 ll
+INFO  20:48:19,513 - #14 =
+INFO  20:48:19,513 - #27 5
+INFO  20:48:19,513 - #17 ;
+INFO  20:48:19,515 - #26 int
+INFO  20:48:19,516 - #26 x
+INFO  20:48:19,517 - #18 ,
+INFO  20:48:19,518 - #26 y
+INFO  20:48:19,518 - #17 ;
+INFO  20:48:19,519 - #26 int
+INFO  20:48:19,520 - #26 a
+INFO  20:48:19,520 - #18 ,
+INFO  20:48:19,520 - #26 n
+INFO  20:48:19,520 - #17 ;
+INFO  20:48:19,520 - #26 char
+INFO  20:48:19,521 - #26 p
+INFO  20:48:19,521 - #17 ;
+INFO  20:48:19,528 - #24 {
+INFO  20:48:19,529 - #7 void
+INFO  20:48:19,529 - #26 main
+INFO  20:48:19,529 - #20 (
+INFO  20:48:19,529 - #21 )
+INFO  20:48:19,529 - #26 int
+INFO  20:48:19,531 - #26 c
+INFO  20:48:19,531 - #22 [
+INFO  20:48:19,531 - #23 ]
+INFO  20:48:19,531 - #17 ;
+INFO  20:48:19,532 - #26 int
+INFO  20:48:19,533 - #26 k
+INFO  20:48:19,533 - #17 ;
+INFO  20:48:19,533 - #24 {
+INFO  20:48:19,533 - #26 add
+INFO  20:48:19,535 - #20 (
+INFO  20:48:19,535 - #26 p
+INFO  20:48:19,536 - #21 )
+INFO  20:48:19,540 - #17 ;
+INFO  20:48:19,541 - #25 }
+INFO  20:48:19,541 - #25 }
+INFO  20:48:19,545 - Program(
+  ProgramI(
+   test
+  ) [ProgramI]
+  ConVarV(
+    ConVarV(
+      ConVarV(
+        ConVarC(
+          ConVarE(
+          ) [ConVarE]
+          ConC(
+            ConCC(
+              Type(
+               int
+              ) [Type]
+             ll
+              NumCharBoolN(
+               5
+              ) [NumCharBoolN]
+            ) [ConCC]
+            ConEndE(
+            ) [ConEndE]
+          ) [ConC]
+        ) [ConVarC]
+        Var(
+          VarG1V(
+            Type(
+             int
+            ) [Type]
+           x
+          ) [VarG1V]
+          VarEndR(
+            VarEndE(
+            ) [VarEndE]
+            VarVG(
+             y
+            ) [VarVG]
+          ) [VarEndR]
+        ) [Var]
+      ) [ConVarV]
+      Var(
+        VarG1V(
+          Type(
+           int
+          ) [Type]
+         a
+        ) [VarG1V]
+        VarEndR(
+          VarEndE(
+          ) [VarEndE]
+          VarVG(
+           n
+          ) [VarVG]
+        ) [VarEndR]
+      ) [Var]
+    ) [ConVarV]
+    Var(
+      VarG1V(
+        Type(
+         char
+        ) [Type]
+       p
+      ) [VarG1V]
+      VarEndE(
+      ) [VarEndE]
+    ) [Var]
+  ) [ConVarV]
+  MethodDecl(
+    MethodSignature(
+     main
+    ) [MethodSignature]
+    VarMDR(
+      VarMDR(
+        VarMDE(
+        ) [VarMDE]
+        VarL(
+          Type(
+           int
+          ) [Type]
+          VarAL(
+           c
+          ) [VarAL]
+          VarEndEL(
+          ) [VarEndEL]
+        ) [VarL]
+      ) [VarMDR]
+      VarL(
+        Type(
+         int
+        ) [Type]
+        VarVL(
+         k
+        ) [VarVL]
+        VarEndEL(
+        ) [VarEndEL]
+      ) [VarL]
+    ) [VarMDR]
+    StatementMDR(
+      StatementMDE(
+      ) [StatementMDE]
+      StatementDS(
+        DesignatorStMeth(
+          DesignatorV(
+           add
+          ) [DesignatorV]
+          ActParsDSAP(
+            ActPars(
+              Expr(
+                AddopTermT(
+                  Term(
+                    MulopFactorF(
+                      FactorE(
+                        FactorDes(
+                          DesignatorV(
+                           p
+                          ) [DesignatorV]
+                        ) [FactorDes]
+                      ) [FactorE]
+                    ) [MulopFactorF]
+                  ) [Term]
+                ) [AddopTermT]
+              ) [Expr]
+              ExprEndE(
+              ) [ExprEndE]
+            ) [ActPars]
+          ) [ActParsDSAP]
+        ) [DesignatorStMeth]
+      ) [StatementDS]
+    ) [StatementMDR]
+  ) [MethodDecl]
+) [Program]
+INFO  20:48:19,545 - =====================================================================

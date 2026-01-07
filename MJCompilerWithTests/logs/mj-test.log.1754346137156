@@ -1,0 +1,129 @@
+INFO  00:05:50,945 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJProject\test\program.mj
+INFO  00:05:50,992 - #2 program
+INFO  00:05:50,993 - #26 test301
+INFO  00:05:50,993 - #3 const
+INFO  00:05:50,994 - #26 int
+INFO  00:05:50,994 - #26 nula
+INFO  00:05:50,995 - #14 =
+INFO  00:05:50,995 - #27 6
+INFO  00:05:50,995 - #17 ;
+INFO  00:05:50,997 - #26 int
+INFO  00:05:50,998 - #26 nina
+INFO  00:05:50,999 - #18 ,
+INFO  00:05:51,000 - #26 petar
+INFO  00:05:51,000 - #22 [
+INFO  00:05:51,000 - #23 ]
+INFO  00:05:51,000 - #18 ,
+INFO  00:05:51,000 - #26 janko
+INFO  00:05:51,001 - #17 ;
+INFO  00:05:51,001 - #26 bool
+INFO  00:05:51,002 - #26 jed
+INFO  00:05:51,002 - #17 ;
+INFO  00:05:51,002 - #26 char
+INFO  00:05:51,003 - #26 bosko
+INFO  00:05:51,003 - #17 ;
+INFO  00:05:51,003 - #3 const
+INFO  00:05:51,003 - #26 bool
+INFO  00:05:51,003 - #26 b
+INFO  00:05:51,003 - #14 =
+INFO  00:05:51,003 - #28 1
+INFO  00:05:51,003 - #17 ;
+INFO  00:05:51,003 - #24 {
+INFO  00:05:51,003 - #7 void
+INFO  00:05:51,003 - #26 main
+INFO  00:05:51,003 - #20 (
+INFO  00:05:51,003 - #21 )
+INFO  00:05:51,005 - #24 {
+INFO  00:05:51,006 - #25 }
+INFO  00:05:51,007 - #25 }
+INFO  00:05:51,011 - Program(
+  ProgramI(
+   test301
+  ) [ProgramI]
+  ConVarC(
+    ConVarV(
+      ConVarV(
+        ConVarV(
+          ConVarC(
+            ConVarE(
+            ) [ConVarE]
+            ConC(
+              Type(
+               int
+              ) [Type]
+             nula
+              NumCharBoolN(
+               6
+              ) [NumCharBoolN]
+              ConEndE(
+              ) [ConEndE]
+            ) [ConC]
+          ) [ConVarC]
+          Var(
+            Type(
+             int
+            ) [Type]
+            VarVG(
+             nina
+            ) [VarVG]
+            VarEndR(
+              VarEndR(
+                VarEndE(
+                ) [VarEndE]
+                VarAG(
+                 petar
+                ) [VarAG]
+              ) [VarEndR]
+              VarVG(
+               janko
+              ) [VarVG]
+            ) [VarEndR]
+          ) [Var]
+        ) [ConVarV]
+        Var(
+          Type(
+           bool
+          ) [Type]
+          VarVG(
+           jed
+          ) [VarVG]
+          VarEndE(
+          ) [VarEndE]
+        ) [Var]
+      ) [ConVarV]
+      Var(
+        Type(
+         char
+        ) [Type]
+        VarVG(
+         bosko
+        ) [VarVG]
+        VarEndE(
+        ) [VarEndE]
+      ) [Var]
+    ) [ConVarV]
+    ConC(
+      Type(
+       bool
+      ) [Type]
+     b
+      NumCharBoolB(
+       1
+      ) [NumCharBoolB]
+      ConEndE(
+      ) [ConEndE]
+    ) [ConC]
+  ) [ConVarC]
+  MethodDecl(
+    MethodSignature(
+     main
+    ) [MethodSignature]
+    VarMDE(
+    ) [VarMDE]
+    StatementMDE(
+    ) [StatementMDE]
+  ) [MethodDecl]
+) [Program]
+INFO  00:05:51,011 - =====================================================================
+INFO  00:05:51,022 - =====================================================================
+INFO  00:05:51,022 - Parsiranje uspesno zavrseno

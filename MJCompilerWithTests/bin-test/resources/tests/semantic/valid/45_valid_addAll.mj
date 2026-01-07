@@ -1,0 +1,8 @@
+program test
+{
+    void main() set s;int i[];{
+        s = new set[5];
+        i=new int[5];
+        addAll(s, i);
+    }
+}

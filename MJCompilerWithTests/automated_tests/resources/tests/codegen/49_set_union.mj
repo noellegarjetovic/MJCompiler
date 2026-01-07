@@ -1,0 +1,22 @@
+program test
+set a;
+set b;
+set c;
+{
+    void main() {
+        
+
+        a = new set[5];
+        b = new set[5];
+        c = new set[10];
+
+        add(a, 1);
+        add(a, 2);
+
+        add(b, 3);
+        add(b, 4);
+
+        c = a union b;
+        print(c);
+    }
+}

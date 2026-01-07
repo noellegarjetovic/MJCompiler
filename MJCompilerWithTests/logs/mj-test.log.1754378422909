@@ -1,0 +1,61 @@
+INFO  09:19:51,423 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJProject\test\program.mj
+INFO  09:19:51,487 - #2 program
+INFO  09:19:51,488 - #26 test
+INFO  09:19:51,488 - #3 const
+INFO  09:19:51,491 - #26 char
+INFO  09:19:51,491 - #26 a
+INFO  09:19:51,492 - #14 =
+INFO  09:19:51,493 - #29 $
+INFO  09:19:51,493 - #18 ,
+INFO  09:19:51,495 - #26 k
+INFO  09:19:51,496 - #14 =
+INFO  09:19:51,496 - #29 j
+INFO  09:19:51,496 - #17 ;
+INFO  09:19:51,496 - #24 {
+INFO  09:19:51,499 - #7 void
+INFO  09:19:51,499 - #26 main
+INFO  09:19:51,499 - #20 (
+INFO  09:19:51,499 - #21 )
+INFO  09:19:51,499 - #24 {
+INFO  09:19:51,501 - #25 }
+INFO  09:19:51,502 - #25 }
+INFO  09:19:51,506 - Program(
+  ProgramI(
+   test
+  ) [ProgramI]
+  ConVarC(
+    ConVarE(
+    ) [ConVarE]
+    ConC(
+      ConCC(
+        Type(
+         char
+        ) [Type]
+       a
+        NumCharBoolC(
+         $
+        ) [NumCharBoolC]
+      ) [ConCC]
+      ConEndR(
+        ConEndE(
+        ) [ConEndE]
+       k
+        NumCharBoolC(
+         j
+        ) [NumCharBoolC]
+      ) [ConEndR]
+    ) [ConC]
+  ) [ConVarC]
+  MethodDecl(
+    MethodSignature(
+     main
+    ) [MethodSignature]
+    VarMDE(
+    ) [VarMDE]
+    StatementMDE(
+    ) [StatementMDE]
+  ) [MethodDecl]
+) [Program]
+INFO  09:19:51,513 - =====================================================================
+INFO  09:19:51,524 - =====================================================================
+INFO  09:19:51,526 - Parsiranje uspesno zavrseno

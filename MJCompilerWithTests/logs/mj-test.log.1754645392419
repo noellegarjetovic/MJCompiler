@@ -1,0 +1,156 @@
+INFO  11:22:11,789 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJProject\test\program.mj
+INFO  11:22:11,818 - #2 program
+INFO  11:22:11,818 - #26 test
+INFO  11:22:11,818 - #3 const
+INFO  11:22:11,819 - #26 int
+INFO  11:22:11,819 - #26 k
+INFO  11:22:11,820 - #14 =
+INFO  11:22:11,820 - #27 5
+INFO  11:22:11,820 - #17 ;
+INFO  11:22:11,821 - #26 int
+INFO  11:22:11,822 - #26 x
+INFO  11:22:11,822 - #18 ,
+INFO  11:22:11,822 - #26 y
+INFO  11:22:11,822 - #17 ;
+INFO  11:22:11,824 - #26 int
+INFO  11:22:11,824 - #26 a
+INFO  11:22:11,825 - #18 ,
+INFO  11:22:11,825 - #26 n
+INFO  11:22:11,825 - #17 ;
+INFO  11:22:11,825 - #24 {
+INFO  11:22:11,825 - #7 void
+INFO  11:22:11,825 - #26 main
+INFO  11:22:11,826 - #20 (
+INFO  11:22:11,826 - #21 )
+INFO  11:22:11,826 - #26 int
+INFO  11:22:11,827 - #26 c
+INFO  11:22:11,827 - #22 [
+INFO  11:22:11,827 - #23 ]
+INFO  11:22:11,827 - #17 ;
+INFO  11:22:11,827 - #26 int
+INFO  11:22:11,828 - #26 k
+INFO  11:22:11,828 - #17 ;
+INFO  11:22:11,828 - #24 {
+INFO  11:22:11,828 - #5 print
+INFO  11:22:11,828 - #20 (
+INFO  11:22:11,829 - #26 c
+INFO  11:22:11,829 - #21 )
+INFO  11:22:11,832 - #17 ;
+INFO  11:22:11,832 - #25 }
+INFO  11:22:11,832 - #25 }
+INFO  11:22:11,835 - Program(
+  ProgramI(
+   test
+  ) [ProgramI]
+  ConVarV(
+    ConVarV(
+      ConVarC(
+        ConVarE(
+        ) [ConVarE]
+        ConC(
+          ConCC(
+            Type(
+             int
+            ) [Type]
+           k
+            NumCharBoolN(
+             5
+            ) [NumCharBoolN]
+          ) [ConCC]
+          ConEndE(
+          ) [ConEndE]
+        ) [ConC]
+      ) [ConVarC]
+      Var(
+        VarG1V(
+          Type(
+           int
+          ) [Type]
+         x
+        ) [VarG1V]
+        VarEndR(
+          VarEndE(
+          ) [VarEndE]
+          VarVG(
+           y
+          ) [VarVG]
+        ) [VarEndR]
+      ) [Var]
+    ) [ConVarV]
+    Var(
+      VarG1V(
+        Type(
+         int
+        ) [Type]
+       a
+      ) [VarG1V]
+      VarEndR(
+        VarEndE(
+        ) [VarEndE]
+        VarVG(
+         n
+        ) [VarVG]
+      ) [VarEndR]
+    ) [Var]
+  ) [ConVarV]
+  MethodDecl(
+    MethodSignature(
+     main
+    ) [MethodSignature]
+    VarMDR(
+      VarMDR(
+        VarMDE(
+        ) [VarMDE]
+        VarL(
+          Type(
+           int
+          ) [Type]
+          VarAL(
+           c
+          ) [VarAL]
+          VarEndEL(
+          ) [VarEndEL]
+        ) [VarL]
+      ) [VarMDR]
+      VarL(
+        Type(
+         int
+        ) [Type]
+        VarVL(
+         k
+        ) [VarVL]
+        VarEndEL(
+        ) [VarEndEL]
+      ) [VarL]
+    ) [VarMDR]
+    StatementMDR(
+      StatementMDE(
+      ) [StatementMDE]
+      StatementPrint(
+        Expr(
+          Term(
+            FactorE(
+              FactorDes(
+                DesignatorV(
+                 c
+                ) [DesignatorV]
+                FactorDEndE(
+                ) [FactorDEndE]
+              ) [FactorDes]
+            ) [FactorE]
+            MulopFactorE(
+            ) [MulopFactorE]
+          ) [Term]
+          AddopTermE(
+          ) [AddopTermE]
+        ) [Expr]
+        NumSPE(
+        ) [NumSPE]
+      ) [StatementPrint]
+    ) [StatementMDR]
+  ) [MethodDecl]
+) [Program]
+INFO  11:22:11,835 - =====================================================================
+ERROR 11:22:11,839 - Promenljiva c nije odgovarajuceg tipa na liniji 7
+INFO  11:22:11,840 - =====================================================================
+INFO  11:22:11,840 - Parsiranje NIJE uspesno zavrsseno

@@ -1,0 +1,13 @@
+program p 
+class C {
+    bool x;
+    int y;
+}
+C obj;
+{
+    void main() { 
+        obj = new C();
+        obj.x = false;
+        obj.y = 20;
+    }
+}

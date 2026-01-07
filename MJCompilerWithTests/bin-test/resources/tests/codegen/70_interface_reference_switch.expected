@@ -1,0 +1,50 @@
+enter 1 1
+const_5
+exit
+return
+exit
+return
+enter 1 1
+const 10
+exit
+return
+exit
+return
+enter 0 2
+const 102
+putstatic 0
+const_m1
+putstatic 1
+const 82
+putstatic 2
+const -2
+putstatic 3
+const 102
+putstatic 4
+const_m1
+putstatic 5
+const 90
+putstatic 6
+const -2
+putstatic 7
+new 4
+dup
+const_4
+putfield 0
+store_1
+load_1
+store_0
+load_0
+dup
+getfield 0
+invokevirtual f
+const_0
+print
+load_1
+dup
+getfield 0
+invokevirtual f
+const_0
+print
+exit
+return

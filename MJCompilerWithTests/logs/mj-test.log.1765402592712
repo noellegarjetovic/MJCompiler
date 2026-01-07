@@ -1,0 +1,191 @@
+INFO  22:36:21,383 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJCompilerC\test\program.mj
+INFO  22:36:21,483 - #2 program
+INFO  22:36:21,483 - #45 p
+INFO  22:36:21,483 - #45 set
+INFO  22:36:21,485 - #22 [
+ERROR 22:36:21,487 - 
+Sintaksna greska na liniji 2
+INFO  22:36:21,487 - #23 ]
+INFO  22:36:21,488 - #45 sets
+INFO  22:36:21,488 - #17 ;
+INFO  22:36:21,488 - #45 set
+INFO  22:36:21,489 - #45 result
+INFO  22:36:21,489 - #17 ;
+ERROR 22:36:21,489 - Oporavak od greske u globalnoj promenljivoj. Linija 8
+INFO  22:36:21,492 - #24 {
+INFO  22:36:21,492 - #7 void
+INFO  22:36:21,493 - #45 main
+INFO  22:36:21,493 - #20 (
+INFO  22:36:21,493 - #21 )
+INFO  22:36:21,494 - #24 {
+INFO  22:36:21,497 - #45 sets
+INFO  22:36:21,498 - #14 =
+INFO  22:36:21,499 - #4 new
+INFO  22:36:21,500 - #45 set
+INFO  22:36:21,500 - #22 [
+INFO  22:36:21,500 - #46 3
+INFO  22:36:21,500 - #23 ]
+INFO  22:36:21,502 - #17 ;
+INFO  22:36:21,503 - #45 result
+INFO  22:36:21,503 - #14 =
+INFO  22:36:21,503 - #45 sets
+INFO  22:36:21,503 - #22 [
+INFO  22:36:21,505 - #46 0
+INFO  22:36:21,505 - #23 ]
+INFO  22:36:21,506 - #8 union
+INFO  22:36:21,506 - #45 sets
+INFO  22:36:21,508 - #22 [
+INFO  22:36:21,508 - #46 1
+INFO  22:36:21,508 - #23 ]
+INFO  22:36:21,508 - #17 ;
+INFO  22:36:21,508 - #25 }
+INFO  22:36:21,509 - #25 }
+INFO  22:36:21,513 - Program(
+  ProgramName(
+   p
+  ) [ProgramName]
+  ConVarV(
+    ConVarV(
+      ConVarE(
+      ) [ConVarE]
+      Var(
+        VarErrG1(
+        ) [VarErrG1]
+        VarEndE(
+        ) [VarEndE]
+      ) [Var]
+    ) [ConVarV]
+    Var(
+      VarG1V(
+        Type(
+         set
+        ) [Type]
+       result
+      ) [VarG1V]
+      VarEndE(
+      ) [VarEndE]
+    ) [Var]
+  ) [ConVarV]
+  MethodDeclR(
+    MethodDeclE(
+    ) [MethodDeclE]
+    MethodDecl(
+      MethodSignature(
+        MethodSignatureV(
+         main
+        ) [MethodSignatureV]
+        FormParsMSE(
+        ) [FormParsMSE]
+      ) [MethodSignature]
+      VarMDE(
+      ) [VarMDE]
+      StatementMDR(
+        StatementMDR(
+          StatementMDE(
+          ) [StatementMDE]
+          StatementDS(
+            DesignatorStAAE(
+              DesignatorV(
+               sets
+              ) [DesignatorV]
+              Assignop(
+              ) [Assignop]
+              DesignatorStA(
+                Expr1(
+                  AddopTermT(
+                    Term(
+                      MulopFactorF(
+                        FactorE(
+                          FactorNew(
+                            Type(
+                             set
+                            ) [Type]
+                            Expr1(
+                              AddopTermT(
+                                Term(
+                                  MulopFactorF(
+                                    FactorE(
+                                      FactorNum(
+                                       3
+                                      ) [FactorNum]
+                                    ) [FactorE]
+                                  ) [MulopFactorF]
+                                ) [Term]
+                              ) [AddopTermT]
+                            ) [Expr1]
+                          ) [FactorNew]
+                        ) [FactorE]
+                      ) [MulopFactorF]
+                    ) [Term]
+                  ) [AddopTermT]
+                ) [Expr1]
+              ) [DesignatorStA]
+            ) [DesignatorStAAE]
+          ) [StatementDS]
+        ) [StatementMDR]
+        StatementDS(
+          DesignatorStD(
+            DesignatorV(
+             result
+            ) [DesignatorV]
+            Assignop(
+            ) [Assignop]
+            DesignatorArr(
+              DesignatorOAN(
+                DesignatorV(
+                 sets
+                ) [DesignatorV]
+              ) [DesignatorOAN]
+              Expr1(
+                AddopTermT(
+                  Term(
+                    MulopFactorF(
+                      FactorE(
+                        FactorNum(
+                         0
+                        ) [FactorNum]
+                      ) [FactorE]
+                    ) [MulopFactorF]
+                  ) [Term]
+                ) [AddopTermT]
+              ) [Expr1]
+            ) [DesignatorArr]
+            SetopU(
+            ) [SetopU]
+            DesignatorArr(
+              DesignatorOAN(
+                DesignatorV(
+                 sets
+                ) [DesignatorV]
+              ) [DesignatorOAN]
+              Expr1(
+                AddopTermT(
+                  Term(
+                    MulopFactorF(
+                      FactorE(
+                        FactorNum(
+                         1
+                        ) [FactorNum]
+                      ) [FactorE]
+                    ) [MulopFactorF]
+                  ) [Term]
+                ) [AddopTermT]
+              ) [Expr1]
+            ) [DesignatorArr]
+          ) [DesignatorStD]
+        ) [StatementDS]
+      ) [StatementMDR]
+    ) [MethodDecl]
+  ) [MethodDeclR]
+) [Program]
+INFO  22:36:21,513 - =====================================================================
+ERROR 22:36:21,526 - Ne postoji promenljiva: sets na liniji 6
+ERROR 22:36:21,527 - Pokusaj dodele neodgovarajucem tipu noObj na liniji 6
+ERROR 22:36:21,527 - Ne postoji promenljiva: sets na liniji 7
+ERROR 22:36:21,527 - Promenjiva noObj mora biti nizovskog tipa na liniji 7
+ERROR 22:36:21,527 - Ne postoji promenljiva: sets na liniji 7
+ERROR 22:36:21,527 - Promenjiva noObj mora biti nizovskog tipa na liniji 7
+ERROR 22:36:21,527 - Pokusaj skupovne operacije na ne skupu noObj na liniji 7
+ERROR 22:36:21,527 - Pokusaj skupovne operacije na ne skupu noObj na liniji 7
+INFO  22:36:21,527 - =====================================================================
+INFO  22:36:21,528 - Generisanje NIJE uspesno zavrseno

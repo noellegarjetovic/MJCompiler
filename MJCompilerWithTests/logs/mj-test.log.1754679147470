@@ -1,0 +1,178 @@
+INFO  20:52:07,205 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJProject\test\program.mj
+INFO  20:52:07,252 - #2 program
+INFO  20:52:07,252 - #26 test
+INFO  20:52:07,252 - #3 const
+INFO  20:52:07,255 - #26 int
+INFO  20:52:07,255 - #26 ll
+INFO  20:52:07,256 - #14 =
+INFO  20:52:07,256 - #27 5
+INFO  20:52:07,257 - #17 ;
+INFO  20:52:07,260 - #26 int
+INFO  20:52:07,261 - #26 x
+INFO  20:52:07,261 - #18 ,
+INFO  20:52:07,262 - #26 y
+INFO  20:52:07,262 - #17 ;
+INFO  20:52:07,262 - #26 int
+INFO  20:52:07,263 - #26 a
+INFO  20:52:07,264 - #18 ,
+INFO  20:52:07,264 - #26 n
+INFO  20:52:07,264 - #17 ;
+INFO  20:52:07,264 - #26 char
+INFO  20:52:07,264 - #26 p
+INFO  20:52:07,264 - #17 ;
+INFO  20:52:07,272 - #24 {
+INFO  20:52:07,274 - #7 void
+INFO  20:52:07,274 - #26 main
+INFO  20:52:07,274 - #20 (
+INFO  20:52:07,274 - #21 )
+INFO  20:52:07,274 - #26 int
+INFO  20:52:07,276 - #26 c
+INFO  20:52:07,276 - #22 [
+INFO  20:52:07,276 - #23 ]
+INFO  20:52:07,276 - #17 ;
+INFO  20:52:07,277 - #26 int
+INFO  20:52:07,278 - #26 k
+INFO  20:52:07,278 - #17 ;
+INFO  20:52:07,278 - #24 {
+INFO  20:52:07,278 - #26 k
+INFO  20:52:07,279 - #20 (
+INFO  20:52:07,280 - #26 p
+INFO  20:52:07,280 - #21 )
+INFO  20:52:07,284 - #17 ;
+INFO  20:52:07,284 - #25 }
+INFO  20:52:07,286 - #25 }
+INFO  20:52:07,291 - Program(
+  ProgramI(
+   test
+  ) [ProgramI]
+  ConVarV(
+    ConVarV(
+      ConVarV(
+        ConVarC(
+          ConVarE(
+          ) [ConVarE]
+          ConC(
+            ConCC(
+              Type(
+               int
+              ) [Type]
+             ll
+              NumCharBoolN(
+               5
+              ) [NumCharBoolN]
+            ) [ConCC]
+            ConEndE(
+            ) [ConEndE]
+          ) [ConC]
+        ) [ConVarC]
+        Var(
+          VarG1V(
+            Type(
+             int
+            ) [Type]
+           x
+          ) [VarG1V]
+          VarEndR(
+            VarEndE(
+            ) [VarEndE]
+            VarVG(
+             y
+            ) [VarVG]
+          ) [VarEndR]
+        ) [Var]
+      ) [ConVarV]
+      Var(
+        VarG1V(
+          Type(
+           int
+          ) [Type]
+         a
+        ) [VarG1V]
+        VarEndR(
+          VarEndE(
+          ) [VarEndE]
+          VarVG(
+           n
+          ) [VarVG]
+        ) [VarEndR]
+      ) [Var]
+    ) [ConVarV]
+    Var(
+      VarG1V(
+        Type(
+         char
+        ) [Type]
+       p
+      ) [VarG1V]
+      VarEndE(
+      ) [VarEndE]
+    ) [Var]
+  ) [ConVarV]
+  MethodDecl(
+    MethodSignature(
+     main
+    ) [MethodSignature]
+    VarMDR(
+      VarMDR(
+        VarMDE(
+        ) [VarMDE]
+        VarL(
+          Type(
+           int
+          ) [Type]
+          VarAL(
+           c
+          ) [VarAL]
+          VarEndEL(
+          ) [VarEndEL]
+        ) [VarL]
+      ) [VarMDR]
+      VarL(
+        Type(
+         int
+        ) [Type]
+        VarVL(
+         k
+        ) [VarVL]
+        VarEndEL(
+        ) [VarEndEL]
+      ) [VarL]
+    ) [VarMDR]
+    StatementMDR(
+      StatementMDE(
+      ) [StatementMDE]
+      StatementDS(
+        DesignatorStMeth(
+          DesignatorV(
+           k
+          ) [DesignatorV]
+          ActParsDSAP(
+            ActPars(
+              Expr(
+                AddopTermT(
+                  Term(
+                    MulopFactorF(
+                      FactorE(
+                        FactorDes(
+                          DesignatorV(
+                           p
+                          ) [DesignatorV]
+                        ) [FactorDes]
+                      ) [FactorE]
+                    ) [MulopFactorF]
+                  ) [Term]
+                ) [AddopTermT]
+              ) [Expr]
+              ExprEndE(
+              ) [ExprEndE]
+            ) [ActPars]
+          ) [ActParsDSAP]
+        ) [DesignatorStMeth]
+      ) [StatementDS]
+    ) [StatementMDR]
+  ) [MethodDecl]
+) [Program]
+INFO  20:52:07,291 - =====================================================================
+ERROR 20:52:07,300 - Ne radi se o metodi pri pokusaju poziva metode: k na liniji 8
+INFO  20:52:07,300 - =====================================================================
+INFO  20:52:07,301 - Parsiranje NIJE uspesno zavrsseno

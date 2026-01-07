@@ -1,0 +1,8 @@
+program p 
+class C { int field; }
+{
+    void main() C obj; int x;{ 
+        obj = new C();
+        x = obj.field(); 
+    }
+}

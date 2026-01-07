@@ -1,0 +1,35 @@
+enter 1 1
+load_0
+const_0
+aload
+const_0
+jle 6 
+jmp 6 
+jmp 11
+load_0
+const_0
+aload
+exit
+return
+jmp 6 
+const_0
+exit
+return
+exit
+return
+enter 0 2
+const_1
+newarray 1
+store_0
+load_0
+const_0
+const_5
+astore
+load_0
+call -41 
+store_1
+load_1
+const_0
+print
+exit
+return

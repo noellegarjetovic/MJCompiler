@@ -1,0 +1,215 @@
+INFO  19:57:19,102 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJCompilerWithTest\MJCompilerWithTests\test\program.mj
+INFO  19:57:19,154 - #2 program
+INFO  19:57:19,154 - #45 p
+INFO  19:57:19,154 - #42 class
+INFO  19:57:19,155 - #45 A
+INFO  19:57:19,155 - #24 {
+INFO  19:57:19,156 - #24 {
+INFO  19:57:19,157 - #45 int
+INFO  19:57:19,158 - #45 get
+INFO  19:57:19,158 - #20 (
+INFO  19:57:19,158 - #21 )
+INFO  19:57:19,160 - #24 {
+INFO  19:57:19,160 - #29 return
+INFO  19:57:19,161 - #46 1
+INFO  19:57:19,161 - #17 ;
+INFO  19:57:19,162 - #25 }
+INFO  19:57:19,162 - #25 }
+INFO  19:57:19,163 - #25 }
+INFO  19:57:19,163 - #42 class
+INFO  19:57:19,164 - #45 B
+INFO  19:57:19,164 - #43 extends
+INFO  19:57:19,164 - #45 A
+INFO  19:57:19,164 - #24 {
+INFO  19:57:19,164 - #25 }
+INFO  19:57:19,164 - #24 {
+INFO  19:57:19,166 - #7 void
+INFO  19:57:19,166 - #45 main
+INFO  19:57:19,166 - #20 (
+INFO  19:57:19,166 - #21 )
+INFO  19:57:19,166 - #45 B
+INFO  19:57:19,166 - #45 b
+INFO  19:57:19,166 - #17 ;
+INFO  19:57:19,167 - #24 {
+INFO  19:57:19,168 - #45 b
+INFO  19:57:19,168 - #14 =
+INFO  19:57:19,168 - #4 new
+INFO  19:57:19,168 - #45 B
+INFO  19:57:19,168 - #20 (
+INFO  19:57:19,168 - #21 )
+INFO  19:57:19,169 - #17 ;
+INFO  19:57:19,169 - #5 print
+INFO  19:57:19,169 - #20 (
+INFO  19:57:19,169 - #45 b
+INFO  19:57:19,170 - #19 .
+INFO  19:57:19,170 - #45 get
+INFO  19:57:19,170 - #20 (
+INFO  19:57:19,170 - #21 )
+INFO  19:57:19,170 - #21 )
+INFO  19:57:19,170 - #17 ;
+INFO  19:57:19,170 - #25 }
+INFO  19:57:19,171 - #25 }
+INFO  19:57:19,172 - Program(
+  ProgramName(
+   p
+  ) [ProgramName]
+  ConVarClass(
+    ConVarClass(
+      ConVarE(
+      ) [ConVarE]
+      ClassDeclM(
+        ClassName(
+         A
+          ExtendsE(
+          ) [ExtendsE]
+        ) [ClassName]
+        VarMDE(
+        ) [VarMDE]
+        Openbrace(
+        ) [Openbrace]
+        MethodDeclR(
+          MethodDeclE(
+          ) [MethodDeclE]
+          MethodDecl(
+            MethodSignature(
+              MethodSignatureT(
+                Type(
+                 int
+                ) [Type]
+               get
+              ) [MethodSignatureT]
+              FormParsMSE(
+              ) [FormParsMSE]
+            ) [MethodSignature]
+            VarMDE(
+            ) [VarMDE]
+            StatementMDR(
+              StatementMDE(
+              ) [StatementMDE]
+              StatementReturnExpr(
+                Expr1(
+                  AddopTermT(
+                    Term(
+                      MulopFactorF(
+                        FactorE(
+                          FactorNum(
+                           1
+                          ) [FactorNum]
+                        ) [FactorE]
+                      ) [MulopFactorF]
+                    ) [Term]
+                  ) [AddopTermT]
+                ) [Expr1]
+              ) [StatementReturnExpr]
+            ) [StatementMDR]
+          ) [MethodDecl]
+        ) [MethodDeclR]
+      ) [ClassDeclM]
+    ) [ConVarClass]
+    ClassDeclNM(
+      ClassName(
+       B
+        ExtendsT(
+          Type(
+           A
+          ) [Type]
+        ) [ExtendsT]
+      ) [ClassName]
+      VarMDE(
+      ) [VarMDE]
+      CloseBraceDerived1(
+      ) [CloseBraceDerived1]
+    ) [ClassDeclNM]
+  ) [ConVarClass]
+  MethodDeclR(
+    MethodDeclE(
+    ) [MethodDeclE]
+    MethodDecl(
+      MethodSignature(
+        MethodSignatureV(
+         main
+        ) [MethodSignatureV]
+        FormParsMSE(
+        ) [FormParsMSE]
+      ) [MethodSignature]
+      VarMDR(
+        VarMDE(
+        ) [VarMDE]
+        VarL(
+          Type(
+           B
+          ) [Type]
+          VarVL(
+           b
+          ) [VarVL]
+          VarEndEL(
+          ) [VarEndEL]
+        ) [VarL]
+      ) [VarMDR]
+      StatementMDR(
+        StatementMDR(
+          StatementMDE(
+          ) [StatementMDE]
+          StatementDS(
+            DesignatorStAAE(
+              DesignatorV(
+               b
+              ) [DesignatorV]
+              Assignop(
+              ) [Assignop]
+              DesignatorStA(
+                Expr1(
+                  AddopTermT(
+                    Term(
+                      MulopFactorF(
+                        FactorE(
+                          FactorNewObject(
+                            Type(
+                             B
+                            ) [Type]
+                            ActParsDSE(
+                            ) [ActParsDSE]
+                          ) [FactorNewObject]
+                        ) [FactorE]
+                      ) [MulopFactorF]
+                    ) [Term]
+                  ) [AddopTermT]
+                ) [Expr1]
+              ) [DesignatorStA]
+            ) [DesignatorStAAE]
+          ) [StatementDS]
+        ) [StatementMDR]
+        StatementPrint1(
+          Expr1(
+            AddopTermT(
+              Term(
+                MulopFactorF(
+                  FactorE(
+                    FactorMeth(
+                      FunctionName(
+                        DesignatorDot(
+                          DesignatorV(
+                           b
+                          ) [DesignatorV]
+                         get
+                        ) [DesignatorDot]
+                      ) [FunctionName]
+                      ActParsDSE(
+                      ) [ActParsDSE]
+                    ) [FactorMeth]
+                  ) [FactorE]
+                ) [MulopFactorF]
+              ) [Term]
+            ) [AddopTermT]
+          ) [Expr1]
+        ) [StatementPrint1]
+      ) [StatementMDR]
+    ) [MethodDecl]
+  ) [MethodDeclR]
+) [Program]
+INFO  19:57:19,172 - =====================================================================
+ERROR 19:57:19,179 - Ne predstavlja polje klase: get na liniji 16
+ERROR 19:57:19,179 - noObj nije funkcija/metod na liniji 16
+ERROR 19:57:19,179 - Izraz nije odgovaarajuceg tipa za print operaciju  na liniji 16
+INFO  19:57:19,179 - =====================================================================
+INFO  19:57:19,180 - Generisanje NIJE uspesno zavrseno

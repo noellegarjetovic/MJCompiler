@@ -1,0 +1,10 @@
+program p {
+    void showValue(int v) {
+        print(v);
+    }
+
+    void main() {
+        showValue(5);   
+        showValue(10);  
+    }
+}

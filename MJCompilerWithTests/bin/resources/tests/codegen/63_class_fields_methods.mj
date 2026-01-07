@@ -1,0 +1,32 @@
+program Test1
+
+class Kutija {
+    int sirina;
+    int visina;
+    {
+        void postaviDimenzije(int s, int v) {
+            sirina = s;
+            visina = v;
+        }
+        
+        void ispisi() {
+            print(sirina);
+            print(visina);
+        }
+        
+        int obim() {
+            return 2 * (sirina + visina);
+        }
+    }
+}
+
+{
+    void main() Kutija k; int o; {
+        k = new Kutija();
+        k.postaviDimenzije(10, 20);
+        k.ispisi();
+        
+        o = k.obim();
+        print(o);
+    }
+}

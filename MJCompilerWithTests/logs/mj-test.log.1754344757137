@@ -1,0 +1,133 @@
+INFO  23:59:03,893 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJProject\test\program.mj
+INFO  23:59:03,939 - #2 program
+INFO  23:59:03,939 - #26 test301
+INFO  23:59:03,939 - #3 const
+INFO  23:59:03,942 - #26 int
+INFO  23:59:03,942 - #26 nula
+INFO  23:59:03,943 - #14 =
+INFO  23:59:03,944 - #27 6
+INFO  23:59:03,944 - #17 ;
+INFO  23:59:03,945 - #26 int
+INFO  23:59:03,947 - #26 nina
+INFO  23:59:03,947 - #18 ,
+INFO  23:59:03,948 - #26 petar
+INFO  23:59:03,948 - #22 [
+INFO  23:59:03,948 - #23 ]
+INFO  23:59:03,948 - #18 ,
+INFO  23:59:03,948 - #26 janko
+INFO  23:59:03,948 - #17 ;
+INFO  23:59:03,948 - #26 char
+INFO  23:59:03,949 - #26 bosko
+INFO  23:59:03,950 - #17 ;
+INFO  23:59:03,950 - #24 {
+INFO  23:59:03,951 - #7 void
+INFO  23:59:03,951 - #26 main
+INFO  23:59:03,951 - #20 (
+INFO  23:59:03,951 - #21 )
+INFO  23:59:03,951 - #26 int
+INFO  23:59:03,952 - #26 a
+INFO  23:59:03,953 - #17 ;
+INFO  23:59:03,953 - #26 int
+INFO  23:59:03,954 - #26 janko
+INFO  23:59:03,954 - #18 ,
+INFO  23:59:03,954 - #26 a
+INFO  23:59:03,954 - #17 ;
+INFO  23:59:03,956 - #24 {
+INFO  23:59:03,956 - #25 }
+INFO  23:59:03,957 - #25 }
+INFO  23:59:03,960 - Program(
+  ProgramI(
+   test301
+  ) [ProgramI]
+  ConVarV(
+    ConVarV(
+      ConVarC(
+        ConVarE(
+        ) [ConVarE]
+        ConC(
+          Type(
+           int
+          ) [Type]
+         nula
+          NumCharBoolN(
+           6
+          ) [NumCharBoolN]
+          ConEndE(
+          ) [ConEndE]
+        ) [ConC]
+      ) [ConVarC]
+      Var(
+        Type(
+         int
+        ) [Type]
+        VarVG(
+         nina
+        ) [VarVG]
+        VarEndR(
+          VarEndR(
+            VarEndE(
+            ) [VarEndE]
+            VarAG(
+             petar
+            ) [VarAG]
+          ) [VarEndR]
+          VarVG(
+           janko
+          ) [VarVG]
+        ) [VarEndR]
+      ) [Var]
+    ) [ConVarV]
+    Var(
+      Type(
+       char
+      ) [Type]
+      VarVG(
+       bosko
+      ) [VarVG]
+      VarEndE(
+      ) [VarEndE]
+    ) [Var]
+  ) [ConVarV]
+  MethodDecl(
+    MethodSignature(
+     main
+    ) [MethodSignature]
+    VarMDR(
+      VarMDR(
+        VarMDE(
+        ) [VarMDE]
+        VarL(
+          Type(
+           int
+          ) [Type]
+          VarVL(
+           a
+          ) [VarVL]
+          VarEndEL(
+          ) [VarEndEL]
+        ) [VarL]
+      ) [VarMDR]
+      VarL(
+        Type(
+         int
+        ) [Type]
+        VarVL(
+         janko
+        ) [VarVL]
+        VarEndRL(
+          VarEndEL(
+          ) [VarEndEL]
+          VarVL(
+           a
+          ) [VarVL]
+        ) [VarEndRL]
+      ) [VarL]
+    ) [VarMDR]
+    StatementMDE(
+    ) [StatementMDE]
+  ) [MethodDecl]
+) [Program]
+INFO  23:59:03,960 - =====================================================================
+ERROR 23:59:03,971 - Vec definisana promenljiva: a na liniji 9
+INFO  23:59:03,971 - =====================================================================
+INFO  23:59:03,972 - Parsiranje NIJE uspesno zavrsseno

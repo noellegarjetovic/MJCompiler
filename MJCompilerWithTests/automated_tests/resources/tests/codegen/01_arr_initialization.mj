@@ -1,0 +1,7 @@
+program test {
+    void main() bool arr[];{
+        arr = new bool[3];
+        arr[0] = true;
+        print(arr[0]);
+    }
+}

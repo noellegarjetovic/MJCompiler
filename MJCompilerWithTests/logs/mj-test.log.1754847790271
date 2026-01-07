@@ -1,0 +1,216 @@
+INFO  19:32:02,818 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJProject\test\program.mj
+INFO  19:32:02,868 - #2 program
+INFO  19:32:02,869 - #26 semantic_errors_test
+INFO  19:32:02,869 - #3 const
+INFO  19:32:02,870 - #26 int
+INFO  19:32:02,870 - #26 five
+INFO  19:32:02,871 - #14 =
+INFO  19:32:02,871 - #27 5
+INFO  19:32:02,873 - #17 ;
+INFO  19:32:02,874 - #3 const
+INFO  19:32:02,877 - #26 char
+INFO  19:32:02,877 - #26 letter
+INFO  19:32:02,877 - #14 =
+INFO  19:32:02,877 - #29 a
+INFO  19:32:02,877 - #17 ;
+INFO  19:32:02,877 - #26 int
+INFO  19:32:02,877 - #26 arr
+INFO  19:32:02,878 - #22 [
+INFO  19:32:02,878 - #23 ]
+INFO  19:32:02,878 - #17 ;
+INFO  19:32:02,879 - #26 int
+INFO  19:32:02,881 - #26 num
+INFO  19:32:02,881 - #17 ;
+INFO  19:32:02,881 - #26 char
+INFO  19:32:02,881 - #26 ch
+INFO  19:32:02,882 - #17 ;
+INFO  19:32:02,882 - #26 bool
+INFO  19:32:02,882 - #26 flag
+INFO  19:32:02,882 - #17 ;
+INFO  19:32:02,882 - #26 set
+INFO  19:32:02,882 - #26 s1
+INFO  19:32:02,882 - #18 ,
+INFO  19:32:02,882 - #26 s2
+INFO  19:32:02,882 - #17 ;
+INFO  19:32:02,883 - #24 {
+INFO  19:32:02,883 - #7 void
+INFO  19:32:02,883 - #26 main
+INFO  19:32:02,883 - #20 (
+INFO  19:32:02,883 - #21 )
+INFO  19:32:02,883 - #24 {
+INFO  19:32:02,885 - #26 chr
+INFO  19:32:02,887 - #20 (
+INFO  19:32:02,887 - #26 ord
+INFO  19:32:02,887 - #20 (
+INFO  19:32:02,887 - #26 ch
+INFO  19:32:02,887 - #21 )
+INFO  19:32:02,894 - #21 )
+INFO  19:32:02,894 - #17 ;
+INFO  19:32:02,894 - #25 }
+INFO  19:32:02,895 - #25 }
+INFO  19:32:02,898 - Program(
+  ProgramI(
+   semantic_errors_test
+  ) [ProgramI]
+  ConVarV(
+    ConVarV(
+      ConVarV(
+        ConVarV(
+          ConVarV(
+            ConVarC(
+              ConVarC(
+                ConVarE(
+                ) [ConVarE]
+                ConC(
+                  ConCC(
+                    Type(
+                     int
+                    ) [Type]
+                   five
+                    NumCharBoolN(
+                     5
+                    ) [NumCharBoolN]
+                  ) [ConCC]
+                  ConEndE(
+                  ) [ConEndE]
+                ) [ConC]
+              ) [ConVarC]
+              ConC(
+                ConCC(
+                  Type(
+                   char
+                  ) [Type]
+                 letter
+                  NumCharBoolC(
+                   a
+                  ) [NumCharBoolC]
+                ) [ConCC]
+                ConEndE(
+                ) [ConEndE]
+              ) [ConC]
+            ) [ConVarC]
+            Var(
+              VarG1A(
+                Type(
+                 int
+                ) [Type]
+               arr
+              ) [VarG1A]
+              VarEndE(
+              ) [VarEndE]
+            ) [Var]
+          ) [ConVarV]
+          Var(
+            VarG1V(
+              Type(
+               int
+              ) [Type]
+             num
+            ) [VarG1V]
+            VarEndE(
+            ) [VarEndE]
+          ) [Var]
+        ) [ConVarV]
+        Var(
+          VarG1V(
+            Type(
+             char
+            ) [Type]
+           ch
+          ) [VarG1V]
+          VarEndE(
+          ) [VarEndE]
+        ) [Var]
+      ) [ConVarV]
+      Var(
+        VarG1V(
+          Type(
+           bool
+          ) [Type]
+         flag
+        ) [VarG1V]
+        VarEndE(
+        ) [VarEndE]
+      ) [Var]
+    ) [ConVarV]
+    Var(
+      VarG1V(
+        Type(
+         set
+        ) [Type]
+       s1
+      ) [VarG1V]
+      VarEndR(
+        VarEndE(
+        ) [VarEndE]
+        VarVG(
+         s2
+        ) [VarVG]
+      ) [VarEndR]
+    ) [Var]
+  ) [ConVarV]
+  MethodDecl(
+    MethodSignature(
+     main
+    ) [MethodSignature]
+    VarMDE(
+    ) [VarMDE]
+    StatementMDR(
+      StatementMDE(
+      ) [StatementMDE]
+      StatementDS(
+        DesignatorStMeth(
+          DesignatorV(
+           chr
+          ) [DesignatorV]
+          ActParsDSAP(
+            ActPars(
+              Expr(
+                AddopTermT(
+                  Term(
+                    MulopFactorF(
+                      FactorE(
+                        FactorMeth(
+                          DesignatorV(
+                           ord
+                          ) [DesignatorV]
+                          ActParsDSAP(
+                            ActPars(
+                              Expr(
+                                AddopTermT(
+                                  Term(
+                                    MulopFactorF(
+                                      FactorE(
+                                        FactorDes(
+                                          DesignatorV(
+                                           ch
+                                          ) [DesignatorV]
+                                        ) [FactorDes]
+                                      ) [FactorE]
+                                    ) [MulopFactorF]
+                                  ) [Term]
+                                ) [AddopTermT]
+                              ) [Expr]
+                              ExprEndE(
+                              ) [ExprEndE]
+                            ) [ActPars]
+                          ) [ActParsDSAP]
+                        ) [FactorMeth]
+                      ) [FactorE]
+                    ) [MulopFactorF]
+                  ) [Term]
+                ) [AddopTermT]
+              ) [Expr]
+              ExprEndE(
+              ) [ExprEndE]
+            ) [ActPars]
+          ) [ActParsDSAP]
+        ) [DesignatorStMeth]
+      ) [StatementDS]
+    ) [StatementMDR]
+  ) [MethodDecl]
+) [Program]
+INFO  19:32:02,898 - =====================================================================
+ERROR 19:32:02,908 - Pogresan tip argumenata u funkciji ord na liniji 14
+INFO  19:32:02,909 - =====================================================================
+INFO  19:32:02,909 - Parsiranje NIJE uspesno zavrseno

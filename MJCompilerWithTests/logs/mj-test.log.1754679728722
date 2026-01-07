@@ -1,0 +1,178 @@
+INFO  21:01:44,813 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJProject\test\program.mj
+INFO  21:01:44,859 - #2 program
+INFO  21:01:44,860 - #26 test
+INFO  21:01:44,860 - #3 const
+INFO  21:01:44,862 - #26 int
+INFO  21:01:44,862 - #26 ll
+INFO  21:01:44,863 - #14 =
+INFO  21:01:44,863 - #27 5
+INFO  21:01:44,863 - #17 ;
+INFO  21:01:44,865 - #26 int
+INFO  21:01:44,867 - #26 x
+INFO  21:01:44,869 - #18 ,
+INFO  21:01:44,870 - #26 y
+INFO  21:01:44,870 - #17 ;
+INFO  21:01:44,870 - #26 int
+INFO  21:01:44,871 - #26 a
+INFO  21:01:44,871 - #18 ,
+INFO  21:01:44,871 - #26 n
+INFO  21:01:44,872 - #17 ;
+INFO  21:01:44,872 - #26 char
+INFO  21:01:44,872 - #26 p
+INFO  21:01:44,872 - #17 ;
+INFO  21:01:44,880 - #24 {
+INFO  21:01:44,880 - #7 void
+INFO  21:01:44,880 - #26 main
+INFO  21:01:44,880 - #20 (
+INFO  21:01:44,880 - #21 )
+INFO  21:01:44,880 - #26 int
+INFO  21:01:44,882 - #26 c
+INFO  21:01:44,883 - #22 [
+INFO  21:01:44,883 - #23 ]
+INFO  21:01:44,883 - #17 ;
+INFO  21:01:44,884 - #26 int
+INFO  21:01:44,885 - #26 k
+INFO  21:01:44,885 - #17 ;
+INFO  21:01:44,885 - #24 {
+INFO  21:01:44,885 - #26 add
+INFO  21:01:44,886 - #20 (
+INFO  21:01:44,886 - #26 p
+INFO  21:01:44,887 - #21 )
+INFO  21:01:44,892 - #17 ;
+INFO  21:01:44,892 - #25 }
+INFO  21:01:44,892 - #25 }
+INFO  21:01:44,897 - Program(
+  ProgramI(
+   test
+  ) [ProgramI]
+  ConVarV(
+    ConVarV(
+      ConVarV(
+        ConVarC(
+          ConVarE(
+          ) [ConVarE]
+          ConC(
+            ConCC(
+              Type(
+               int
+              ) [Type]
+             ll
+              NumCharBoolN(
+               5
+              ) [NumCharBoolN]
+            ) [ConCC]
+            ConEndE(
+            ) [ConEndE]
+          ) [ConC]
+        ) [ConVarC]
+        Var(
+          VarG1V(
+            Type(
+             int
+            ) [Type]
+           x
+          ) [VarG1V]
+          VarEndR(
+            VarEndE(
+            ) [VarEndE]
+            VarVG(
+             y
+            ) [VarVG]
+          ) [VarEndR]
+        ) [Var]
+      ) [ConVarV]
+      Var(
+        VarG1V(
+          Type(
+           int
+          ) [Type]
+         a
+        ) [VarG1V]
+        VarEndR(
+          VarEndE(
+          ) [VarEndE]
+          VarVG(
+           n
+          ) [VarVG]
+        ) [VarEndR]
+      ) [Var]
+    ) [ConVarV]
+    Var(
+      VarG1V(
+        Type(
+         char
+        ) [Type]
+       p
+      ) [VarG1V]
+      VarEndE(
+      ) [VarEndE]
+    ) [Var]
+  ) [ConVarV]
+  MethodDecl(
+    MethodSignature(
+     main
+    ) [MethodSignature]
+    VarMDR(
+      VarMDR(
+        VarMDE(
+        ) [VarMDE]
+        VarL(
+          Type(
+           int
+          ) [Type]
+          VarAL(
+           c
+          ) [VarAL]
+          VarEndEL(
+          ) [VarEndEL]
+        ) [VarL]
+      ) [VarMDR]
+      VarL(
+        Type(
+         int
+        ) [Type]
+        VarVL(
+         k
+        ) [VarVL]
+        VarEndEL(
+        ) [VarEndEL]
+      ) [VarL]
+    ) [VarMDR]
+    StatementMDR(
+      StatementMDE(
+      ) [StatementMDE]
+      StatementDS(
+        DesignatorStMeth(
+          DesignatorV(
+           add
+          ) [DesignatorV]
+          ActParsDSAP(
+            ActPars(
+              Expr(
+                AddopTermT(
+                  Term(
+                    MulopFactorF(
+                      FactorE(
+                        FactorDes(
+                          DesignatorV(
+                           p
+                          ) [DesignatorV]
+                        ) [FactorDes]
+                      ) [FactorE]
+                    ) [MulopFactorF]
+                  ) [Term]
+                ) [AddopTermT]
+              ) [Expr]
+              ExprEndE(
+              ) [ExprEndE]
+            ) [ActPars]
+          ) [ActParsDSAP]
+        ) [DesignatorStMeth]
+      ) [StatementDS]
+    ) [StatementMDR]
+  ) [MethodDecl]
+) [Program]
+INFO  21:01:44,897 - =====================================================================
+ERROR 21:01:44,907 - Nije poslat tacan broj argumenata funkciji  na liniji 8
+INFO  21:01:44,908 - =====================================================================
+INFO  21:01:44,909 - Parsiranje NIJE uspesno zavrsseno

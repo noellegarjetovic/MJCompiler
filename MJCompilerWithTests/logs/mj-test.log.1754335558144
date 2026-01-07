@@ -1,0 +1,84 @@
+INFO  21:25:45,440 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJProject\test\program.mj
+INFO  21:25:45,465 - #2 program
+INFO  21:25:45,465 - #26 test301
+INFO  21:25:45,466 - #3 const
+INFO  21:25:45,467 - #26 int
+INFO  21:25:45,467 - #26 nula
+INFO  21:25:45,467 - #14 =
+INFO  21:25:45,467 - #27 6
+INFO  21:25:45,467 - #17 ;
+INFO  21:25:45,469 - #26 int
+INFO  21:25:45,469 - #26 nina
+INFO  21:25:45,469 - #17 ;
+INFO  21:25:45,470 - #26 char
+INFO  21:25:45,471 - #26 nina
+INFO  21:25:45,471 - #17 ;
+INFO  21:25:45,471 - #24 {
+INFO  21:25:45,471 - #7 void
+INFO  21:25:45,471 - #26 main
+INFO  21:25:45,471 - #20 (
+INFO  21:25:45,471 - #21 )
+INFO  21:25:45,471 - #24 {
+INFO  21:25:45,473 - #25 }
+INFO  21:25:45,474 - #25 }
+INFO  21:25:45,475 - Program(
+  ProgramI(
+   test301
+  ) [ProgramI]
+  ConVarV(
+    ConVarV(
+      ConVarC(
+        ConVarE(
+        ) [ConVarE]
+        ConC(
+          Type(
+           int
+          ) [Type]
+         nula
+          NumCharBoolN(
+           6
+          ) [NumCharBoolN]
+          ConEndE(
+          ) [ConEndE]
+        ) [ConC]
+      ) [ConVarC]
+      Var(
+        Type(
+         int
+        ) [Type]
+       nina
+        BracketsE(
+        ) [BracketsE]
+        VarEndE(
+        ) [VarEndE]
+      ) [Var]
+    ) [ConVarV]
+    Var(
+      Type(
+       char
+      ) [Type]
+     nina
+      BracketsE(
+      ) [BracketsE]
+      VarEndE(
+      ) [VarEndE]
+    ) [Var]
+  ) [ConVarV]
+  MethodDeclPR(
+    MethodDeclE(
+    ) [MethodDeclE]
+    MethodDecl(
+      MethodSignature(
+       main
+      ) [MethodSignature]
+      VarMDE(
+      ) [VarMDE]
+      StatementMDE(
+      ) [StatementMDE]
+    ) [MethodDecl]
+  ) [MethodDeclPR]
+) [Program]
+INFO  21:25:45,475 - =====================================================================
+ERROR 21:25:45,480 - Vec definisana promenljiva: nina na liniji 7
+INFO  21:25:45,480 - =====================================================================
+INFO  21:25:45,480 - Parsiranje NIJE uspesno zavrsseno

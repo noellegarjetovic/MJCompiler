@@ -1,0 +1,234 @@
+INFO  22:00:15,443 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJProject\test\program.mj
+INFO  22:00:15,471 - #2 program
+INFO  22:00:15,471 - #26 test301
+INFO  22:00:15,471 - #3 const
+INFO  22:00:15,473 - #26 int
+INFO  22:00:15,473 - #26 nula
+INFO  22:00:15,474 - #14 =
+INFO  22:00:15,474 - #27 0
+INFO  22:00:15,474 - #17 ;
+INFO  22:00:15,475 - #3 const
+INFO  22:00:15,476 - #26 int
+INFO  22:00:15,476 - #26 jedan
+INFO  22:00:15,476 - #14 =
+INFO  22:00:15,476 - #27 1
+INFO  22:00:15,476 - #17 ;
+INFO  22:00:15,476 - #3 const
+INFO  22:00:15,476 - #26 int
+INFO  22:00:15,476 - #26 pet
+INFO  22:00:15,476 - #14 =
+INFO  22:00:15,476 - #27 5
+INFO  22:00:15,476 - #17 ;
+INFO  22:00:15,476 - #26 int
+INFO  22:00:15,478 - #26 niz
+INFO  22:00:15,478 - #22 [
+INFO  22:00:15,478 - #23 ]
+INFO  22:00:15,478 - #17 ;
+INFO  22:00:15,478 - #26 char
+INFO  22:00:15,479 - #26 nizch
+INFO  22:00:15,479 - #22 [
+INFO  22:00:15,479 - #23 ]
+INFO  22:00:15,479 - #17 ;
+INFO  22:00:15,479 - #26 int
+INFO  22:00:15,479 - #26 a
+INFO  22:00:15,479 - #17 ;
+INFO  22:00:15,480 - #26 set
+INFO  22:00:15,480 - #26 s1
+INFO  22:00:15,480 - #18 ,
+INFO  22:00:15,480 - #26 s2
+INFO  22:00:15,480 - #18 ,
+INFO  22:00:15,480 - #26 s3
+INFO  22:00:15,480 - #17 ;
+INFO  22:00:15,480 - #24 {
+INFO  22:00:15,480 - #7 void
+INFO  22:00:15,481 - #26 main
+INFO  22:00:15,481 - #20 (
+INFO  22:00:15,481 - #21 )
+INFO  22:00:15,481 - #26 int
+INFO  22:00:15,482 - #26 bodovi
+INFO  22:00:15,482 - #17 ;
+INFO  22:00:15,482 - #26 int
+INFO  22:00:15,483 - #26 temp
+INFO  22:00:15,483 - #17 ;
+INFO  22:00:15,483 - #24 {
+INFO  22:00:15,483 - #26 bodovi
+INFO  22:00:15,485 - #14 =
+INFO  22:00:15,485 - #26 s1
+INFO  22:00:15,485 - #17 ;
+INFO  22:00:15,487 - #25 }
+INFO  22:00:15,487 - #25 }
+INFO  22:00:15,489 - Program(
+  ProgramI(
+   test301
+  ) [ProgramI]
+  ConVarV(
+    ConVarV(
+      ConVarV(
+        ConVarV(
+          ConVarC(
+            ConVarC(
+              ConVarC(
+                ConVarE(
+                ) [ConVarE]
+                ConC(
+                  ConCC(
+                    Type(
+                     int
+                    ) [Type]
+                   nula
+                    NumCharBoolN(
+                     0
+                    ) [NumCharBoolN]
+                  ) [ConCC]
+                  ConEndE(
+                  ) [ConEndE]
+                ) [ConC]
+              ) [ConVarC]
+              ConC(
+                ConCC(
+                  Type(
+                   int
+                  ) [Type]
+                 jedan
+                  NumCharBoolN(
+                   1
+                  ) [NumCharBoolN]
+                ) [ConCC]
+                ConEndE(
+                ) [ConEndE]
+              ) [ConC]
+            ) [ConVarC]
+            ConC(
+              ConCC(
+                Type(
+                 int
+                ) [Type]
+               pet
+                NumCharBoolN(
+                 5
+                ) [NumCharBoolN]
+              ) [ConCC]
+              ConEndE(
+              ) [ConEndE]
+            ) [ConC]
+          ) [ConVarC]
+          Var(
+            VarG1A(
+              Type(
+               int
+              ) [Type]
+             niz
+            ) [VarG1A]
+            VarEndE(
+            ) [VarEndE]
+          ) [Var]
+        ) [ConVarV]
+        Var(
+          VarG1A(
+            Type(
+             char
+            ) [Type]
+           nizch
+          ) [VarG1A]
+          VarEndE(
+          ) [VarEndE]
+        ) [Var]
+      ) [ConVarV]
+      Var(
+        VarG1V(
+          Type(
+           int
+          ) [Type]
+         a
+        ) [VarG1V]
+        VarEndE(
+        ) [VarEndE]
+      ) [Var]
+    ) [ConVarV]
+    Var(
+      VarG1V(
+        Type(
+         set
+        ) [Type]
+       s1
+      ) [VarG1V]
+      VarEndR(
+        VarEndR(
+          VarEndE(
+          ) [VarEndE]
+          VarVG(
+           s2
+          ) [VarVG]
+        ) [VarEndR]
+        VarVG(
+         s3
+        ) [VarVG]
+      ) [VarEndR]
+    ) [Var]
+  ) [ConVarV]
+  MethodDecl(
+    MethodSignature(
+     main
+    ) [MethodSignature]
+    VarMDR(
+      VarMDR(
+        VarMDE(
+        ) [VarMDE]
+        VarL(
+          Type(
+           int
+          ) [Type]
+          VarVL(
+           bodovi
+          ) [VarVL]
+          VarEndEL(
+          ) [VarEndEL]
+        ) [VarL]
+      ) [VarMDR]
+      VarL(
+        Type(
+         int
+        ) [Type]
+        VarVL(
+         temp
+        ) [VarVL]
+        VarEndEL(
+        ) [VarEndEL]
+      ) [VarL]
+    ) [VarMDR]
+    StatementMDR(
+      StatementMDE(
+      ) [StatementMDE]
+      StatementDS(
+        DesignatorStAAE(
+          DesignatorV(
+           bodovi
+          ) [DesignatorV]
+          Assignop(
+          ) [Assignop]
+          DesignatorStA(
+            Expr(
+              AddopTermT(
+                Term(
+                  MulopFactorF(
+                    FactorE(
+                      FactorDes(
+                        DesignatorV(
+                         s1
+                        ) [DesignatorV]
+                      ) [FactorDes]
+                    ) [FactorE]
+                  ) [MulopFactorF]
+                ) [Term]
+              ) [AddopTermT]
+            ) [Expr]
+          ) [DesignatorStA]
+        ) [DesignatorStAAE]
+      ) [StatementDS]
+    ) [StatementMDR]
+  ) [MethodDecl]
+) [Program]
+INFO  22:00:15,489 - =====================================================================
+ERROR 22:00:15,496 - Pokusaj dodele neodgovarajucem tipu bodovi na liniji 21
+INFO  22:00:15,496 - =====================================================================
+INFO  22:00:15,496 - Generisanje NIJE uspesno zavrseno

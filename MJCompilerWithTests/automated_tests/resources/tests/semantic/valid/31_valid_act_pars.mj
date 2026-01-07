@@ -1,0 +1,7 @@
+program p {
+    int getValue() { return 42; }
+    void process(int x) {}
+    void main() { 
+        process(getValue()); 
+    }
+}

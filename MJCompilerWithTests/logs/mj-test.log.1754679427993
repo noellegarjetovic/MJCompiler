@@ -1,0 +1,178 @@
+INFO  20:56:01,937 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJProject\test\program.mj
+INFO  20:56:01,985 - #2 program
+INFO  20:56:01,985 - #26 test
+INFO  20:56:01,985 - #3 const
+INFO  20:56:01,988 - #26 int
+INFO  20:56:01,988 - #26 ll
+INFO  20:56:01,990 - #14 =
+INFO  20:56:01,990 - #27 5
+INFO  20:56:01,990 - #17 ;
+INFO  20:56:01,992 - #26 int
+INFO  20:56:01,994 - #26 x
+INFO  20:56:01,994 - #18 ,
+INFO  20:56:01,996 - #26 y
+INFO  20:56:01,996 - #17 ;
+INFO  20:56:01,996 - #26 int
+INFO  20:56:01,998 - #26 a
+INFO  20:56:01,998 - #18 ,
+INFO  20:56:01,998 - #26 n
+INFO  20:56:01,998 - #17 ;
+INFO  20:56:01,998 - #26 char
+INFO  20:56:01,999 - #26 p
+INFO  20:56:01,999 - #17 ;
+INFO  20:56:02,006 - #24 {
+INFO  20:56:02,006 - #7 void
+INFO  20:56:02,006 - #26 main
+INFO  20:56:02,006 - #20 (
+INFO  20:56:02,006 - #21 )
+INFO  20:56:02,006 - #26 int
+INFO  20:56:02,008 - #26 c
+INFO  20:56:02,008 - #22 [
+INFO  20:56:02,008 - #23 ]
+INFO  20:56:02,010 - #17 ;
+INFO  20:56:02,010 - #26 int
+INFO  20:56:02,012 - #26 k
+INFO  20:56:02,012 - #17 ;
+INFO  20:56:02,012 - #24 {
+INFO  20:56:02,012 - #26 ord
+INFO  20:56:02,013 - #20 (
+INFO  20:56:02,013 - #26 p
+INFO  20:56:02,013 - #21 )
+INFO  20:56:02,019 - #17 ;
+INFO  20:56:02,020 - #25 }
+INFO  20:56:02,020 - #25 }
+INFO  20:56:02,024 - Program(
+  ProgramI(
+   test
+  ) [ProgramI]
+  ConVarV(
+    ConVarV(
+      ConVarV(
+        ConVarC(
+          ConVarE(
+          ) [ConVarE]
+          ConC(
+            ConCC(
+              Type(
+               int
+              ) [Type]
+             ll
+              NumCharBoolN(
+               5
+              ) [NumCharBoolN]
+            ) [ConCC]
+            ConEndE(
+            ) [ConEndE]
+          ) [ConC]
+        ) [ConVarC]
+        Var(
+          VarG1V(
+            Type(
+             int
+            ) [Type]
+           x
+          ) [VarG1V]
+          VarEndR(
+            VarEndE(
+            ) [VarEndE]
+            VarVG(
+             y
+            ) [VarVG]
+          ) [VarEndR]
+        ) [Var]
+      ) [ConVarV]
+      Var(
+        VarG1V(
+          Type(
+           int
+          ) [Type]
+         a
+        ) [VarG1V]
+        VarEndR(
+          VarEndE(
+          ) [VarEndE]
+          VarVG(
+           n
+          ) [VarVG]
+        ) [VarEndR]
+      ) [Var]
+    ) [ConVarV]
+    Var(
+      VarG1V(
+        Type(
+         char
+        ) [Type]
+       p
+      ) [VarG1V]
+      VarEndE(
+      ) [VarEndE]
+    ) [Var]
+  ) [ConVarV]
+  MethodDecl(
+    MethodSignature(
+     main
+    ) [MethodSignature]
+    VarMDR(
+      VarMDR(
+        VarMDE(
+        ) [VarMDE]
+        VarL(
+          Type(
+           int
+          ) [Type]
+          VarAL(
+           c
+          ) [VarAL]
+          VarEndEL(
+          ) [VarEndEL]
+        ) [VarL]
+      ) [VarMDR]
+      VarL(
+        Type(
+         int
+        ) [Type]
+        VarVL(
+         k
+        ) [VarVL]
+        VarEndEL(
+        ) [VarEndEL]
+      ) [VarL]
+    ) [VarMDR]
+    StatementMDR(
+      StatementMDE(
+      ) [StatementMDE]
+      StatementDS(
+        DesignatorStMeth(
+          DesignatorV(
+           ord
+          ) [DesignatorV]
+          ActParsDSAP(
+            ActPars(
+              Expr(
+                AddopTermT(
+                  Term(
+                    MulopFactorF(
+                      FactorE(
+                        FactorDes(
+                          DesignatorV(
+                           p
+                          ) [DesignatorV]
+                        ) [FactorDes]
+                      ) [FactorE]
+                    ) [MulopFactorF]
+                  ) [Term]
+                ) [AddopTermT]
+              ) [Expr]
+              ExprEndE(
+              ) [ExprEndE]
+            ) [ActPars]
+          ) [ActParsDSAP]
+        ) [DesignatorStMeth]
+      ) [StatementDS]
+    ) [StatementMDR]
+  ) [MethodDecl]
+) [Program]
+INFO  20:56:02,025 - =====================================================================
+ERROR 20:56:02,033 - Nije poslat tacan broj argumenata funkciji p na liniji 8
+INFO  20:56:02,034 - =====================================================================
+INFO  20:56:02,035 - Parsiranje NIJE uspesno zavrsseno

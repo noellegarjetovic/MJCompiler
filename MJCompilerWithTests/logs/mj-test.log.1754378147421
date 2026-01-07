@@ -1,0 +1,151 @@
+INFO  09:15:19,371 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJProject\test\program.mj
+INFO  09:15:19,427 - #2 program
+INFO  09:15:19,427 - #26 Test1
+INFO  09:15:19,428 - #3 const
+INFO  09:15:19,430 - #26 int
+INFO  09:15:19,430 - #26 x
+INFO  09:15:19,431 - #14 =
+INFO  09:15:19,431 - #27 5
+INFO  09:15:19,431 - #17 ;
+INFO  09:15:19,435 - #26 int
+INFO  09:15:19,436 - #26 a
+INFO  09:15:19,436 - #18 ,
+INFO  09:15:19,438 - #26 b
+INFO  09:15:19,438 - #17 ;
+INFO  09:15:19,438 - #26 char
+INFO  09:15:19,440 - #26 c
+INFO  09:15:19,440 - #17 ;
+INFO  09:15:19,441 - #26 UnknownType
+INFO  09:15:19,441 - #26 nnn
+INFO  09:15:19,441 - #17 ;
+INFO  09:15:19,441 - #26 bool
+INFO  09:15:19,441 - #26 d
+INFO  09:15:19,448 - #17 ;
+INFO  09:15:19,448 - #24 {
+INFO  09:15:19,448 - #7 void
+INFO  09:15:19,448 - #26 main
+INFO  09:15:19,448 - #20 (
+INFO  09:15:19,448 - #21 )
+INFO  09:15:19,448 - #26 int
+INFO  09:15:19,451 - #26 e
+INFO  09:15:19,451 - #17 ;
+INFO  09:15:19,452 - #26 int
+INFO  09:15:19,454 - #26 arr
+INFO  09:15:19,454 - #22 [
+INFO  09:15:19,454 - #23 ]
+INFO  09:15:19,454 - #17 ;
+INFO  09:15:19,455 - #24 {
+INFO  09:15:19,455 - #25 }
+INFO  09:15:19,457 - #25 }
+INFO  09:15:19,460 - Program(
+  ProgramI(
+   Test1
+  ) [ProgramI]
+  ConVarV(
+    ConVarV(
+      ConVarV(
+        ConVarV(
+          ConVarC(
+            ConVarE(
+            ) [ConVarE]
+            ConC(
+              ConCC(
+                Type(
+                 int
+                ) [Type]
+               x
+                NumCharBoolN(
+                 5
+                ) [NumCharBoolN]
+              ) [ConCC]
+              ConEndE(
+              ) [ConEndE]
+            ) [ConC]
+          ) [ConVarC]
+          Var(
+            Type(
+             int
+            ) [Type]
+            VarVG(
+             a
+            ) [VarVG]
+            VarEndR(
+              VarEndE(
+              ) [VarEndE]
+              VarVG(
+               b
+              ) [VarVG]
+            ) [VarEndR]
+          ) [Var]
+        ) [ConVarV]
+        Var(
+          Type(
+           char
+          ) [Type]
+          VarVG(
+           c
+          ) [VarVG]
+          VarEndE(
+          ) [VarEndE]
+        ) [Var]
+      ) [ConVarV]
+      Var(
+        Type(
+         UnknownType
+        ) [Type]
+        VarVG(
+         nnn
+        ) [VarVG]
+        VarEndE(
+        ) [VarEndE]
+      ) [Var]
+    ) [ConVarV]
+    Var(
+      Type(
+       bool
+      ) [Type]
+      VarVG(
+       d
+      ) [VarVG]
+      VarEndE(
+      ) [VarEndE]
+    ) [Var]
+  ) [ConVarV]
+  MethodDecl(
+    MethodSignature(
+     main
+    ) [MethodSignature]
+    VarMDR(
+      VarMDR(
+        VarMDE(
+        ) [VarMDE]
+        VarL(
+          Type(
+           int
+          ) [Type]
+          VarVL(
+           e
+          ) [VarVL]
+          VarEndEL(
+          ) [VarEndEL]
+        ) [VarL]
+      ) [VarMDR]
+      VarL(
+        Type(
+         int
+        ) [Type]
+        VarAL(
+         arr
+        ) [VarAL]
+        VarEndEL(
+        ) [VarEndEL]
+      ) [VarL]
+    ) [VarMDR]
+    StatementMDE(
+    ) [StatementMDE]
+  ) [MethodDecl]
+) [Program]
+INFO  09:15:19,461 - =====================================================================
+ERROR 09:15:19,473 - Ne postojeci tip podatka :UnknownType na liniji 5
+INFO  09:15:19,474 - =====================================================================
+INFO  09:15:19,474 - Parsiranje NIJE uspesno zavrsseno

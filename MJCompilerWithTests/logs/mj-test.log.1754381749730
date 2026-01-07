@@ -1,0 +1,128 @@
+INFO  10:15:41,771 - Compiling source file: C:\Users\noell\OneDrive\Documents\Faks\4. semestar\etf\MJProject\test\program.mj
+INFO  10:15:41,793 - #2 program
+INFO  10:15:41,793 - #26 test
+INFO  10:15:41,793 - #3 const
+INFO  10:15:41,794 - #26 bool
+INFO  10:15:41,794 - #26 k
+INFO  10:15:41,795 - #14 =
+INFO  10:15:41,795 - #27 5
+INFO  10:15:41,795 - #17 ;
+INFO  10:15:41,796 - #26 int
+INFO  10:15:41,796 - #26 x
+INFO  10:15:41,796 - #18 ,
+INFO  10:15:41,797 - #26 y
+INFO  10:15:41,797 - #17 ;
+INFO  10:15:41,797 - #26 bool
+INFO  10:15:41,797 - #26 c
+INFO  10:15:41,797 - #18 ,
+INFO  10:15:41,797 - #26 l
+INFO  10:15:41,797 - #17 ;
+INFO  10:15:41,798 - #24 {
+INFO  10:15:41,798 - #7 void
+INFO  10:15:41,798 - #26 main
+INFO  10:15:41,798 - #20 (
+INFO  10:15:41,798 - #21 )
+INFO  10:15:41,798 - #26 int
+INFO  10:15:41,799 - #26 c
+INFO  10:15:41,799 - #22 [
+INFO  10:15:41,799 - #23 ]
+INFO  10:15:41,799 - #17 ;
+INFO  10:15:41,799 - #26 char
+INFO  10:15:41,801 - #26 k
+INFO  10:15:41,801 - #17 ;
+INFO  10:15:41,801 - #24 {
+INFO  10:15:41,801 - #25 }
+INFO  10:15:41,801 - #25 }
+INFO  10:15:41,802 - Program(
+  ProgramI(
+   test
+  ) [ProgramI]
+  ConVarV(
+    ConVarV(
+      ConVarC(
+        ConVarE(
+        ) [ConVarE]
+        ConC(
+          ConCC(
+            Type(
+             bool
+            ) [Type]
+           k
+            NumCharBoolN(
+             5
+            ) [NumCharBoolN]
+          ) [ConCC]
+          ConEndE(
+          ) [ConEndE]
+        ) [ConC]
+      ) [ConVarC]
+      Var(
+        VarVGBC(
+          Type(
+           int
+          ) [Type]
+         x
+        ) [VarVGBC]
+        VarEndR(
+          VarEndE(
+          ) [VarEndE]
+          VarVG(
+           y
+          ) [VarVG]
+        ) [VarEndR]
+      ) [Var]
+    ) [ConVarV]
+    Var(
+      VarVGBC(
+        Type(
+         bool
+        ) [Type]
+       c
+      ) [VarVGBC]
+      VarEndR(
+        VarEndE(
+        ) [VarEndE]
+        VarVG(
+         l
+        ) [VarVG]
+      ) [VarEndR]
+    ) [Var]
+  ) [ConVarV]
+  MethodDecl(
+    MethodSignature(
+     main
+    ) [MethodSignature]
+    VarMDR(
+      VarMDR(
+        VarMDE(
+        ) [VarMDE]
+        VarL(
+          Type(
+           int
+          ) [Type]
+          VarAL(
+           c
+          ) [VarAL]
+          VarEndEL(
+          ) [VarEndEL]
+        ) [VarL]
+      ) [VarMDR]
+      VarL(
+        Type(
+         char
+        ) [Type]
+        VarVL(
+         k
+        ) [VarVL]
+        VarEndEL(
+        ) [VarEndEL]
+      ) [VarL]
+    ) [VarMDR]
+    StatementMDE(
+    ) [StatementMDE]
+  ) [MethodDecl]
+) [Program]
+INFO  10:15:41,802 - =====================================================================
+ERROR 10:15:41,807 - Neadekvatna dodela konstanti: k na liniji 2
+INFO  10:15:41,807 - =====================================================================
+INFO  10:15:41,808 - Parsiranje NIJE uspesno zavrsseno

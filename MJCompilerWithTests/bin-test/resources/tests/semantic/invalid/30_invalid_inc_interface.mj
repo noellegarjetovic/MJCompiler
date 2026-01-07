@@ -1,0 +1,8 @@
+program p
+interface I{}
+class C extends I{}
+{
+	void main(){
+		I++;
+	}
+}

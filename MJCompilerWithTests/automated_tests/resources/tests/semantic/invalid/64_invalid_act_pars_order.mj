@@ -1,0 +1,6 @@
+program p {
+    void f(int a, bool b, char c) {}
+    void main() { 
+        f(true, 5, 'A'); 
+    }
+}

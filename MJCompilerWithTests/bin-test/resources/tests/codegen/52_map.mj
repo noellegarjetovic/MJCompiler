@@ -1,0 +1,17 @@
+program p
+{
+    int inc(int x) {
+        return x*2 + 1;
+    }
+
+    void main() int a[],r;{
+    
+        a = new int[3];
+        a[0] = 1;
+        a[1] = 2;
+        a[2] = 3;
+
+        r = inc map a;
+        print(r);
+    }
+}
